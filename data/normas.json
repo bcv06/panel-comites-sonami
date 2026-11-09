@@ -1,0 +1,317 @@
+[
+ {
+  "norma": "Norma lumínica (DS 1)",
+  "comites": "CAA, CMM, SSU",
+  "n_comites": 3,
+  "menciones": 5,
+  "ultima": "2026-10-08"
+ },
+ {
+  "norma": "Ley 21.600 (SBAP) y reglamentos",
+  "comites": "CAA, SSU",
+  "n_comites": 2,
+  "menciones": 7,
+  "ultima": "2026-10-08"
+ },
+ {
+  "norma": "Ley de Reconstrucción",
+  "comites": "CAA, CMM",
+  "n_comites": 2,
+  "menciones": 6,
+  "ultima": "2026-10-08"
+ },
+ {
+  "norma": "Ley de Patrimonio Cultural",
+  "comites": "CAA, CMM",
+  "n_comites": 2,
+  "menciones": 5,
+  "ultima": "2026-10-08"
+ },
+ {
+  "norma": "Ley 19.300 y su reforma",
+  "comites": "CAA, SSU",
+  "n_comites": 2,
+  "menciones": 4,
+  "ultima": "2026-10-08"
+ },
+ {
+  "norma": "Ley 21.770 (autorizaciones sectoriales)",
+  "comites": "CAA, SSG",
+  "n_comites": 2,
+  "menciones": 2,
+  "ultima": "2026-10-08"
+ },
+ {
+  "norma": "Estrategia Climática de Largo Plazo",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 3,
+  "ultima": "2026-09-14"
+ },
+ {
+  "norma": "Patentes mineras",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 3,
+  "ultima": "2026-09-14"
+ },
+ {
+  "norma": "Código de Minería",
+  "comites": "CMM",
+  "n_comites": 1,
+  "menciones": 2,
+  "ultima": "2026-06-25"
+ },
+ {
+  "norma": "NDC (contribución climática)",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 2,
+  "ultima": "2026-08-07"
+ },
+ {
+  "norma": "Norma de calidad MP10",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 2,
+  "ultima": "2026-10-08"
+ },
+ {
+  "norma": "Reglamento de compensaciones de biodiversidad",
+  "comites": "SSU",
+  "n_comites": 1,
+  "menciones": 2,
+  "ultima": "2026-09-24"
+ },
+ {
+  "norma": "Reglamento del SEIA (DS 40)",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 2,
+  "ultima": "2026-09-14"
+ },
+ {
+  "norma": "Código de Aguas",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-10-08"
+ },
+ {
+  "norma": "DS 248",
+  "comites": "SSG",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-07-03"
+ },
+ {
+  "norma": "DS 4 (emisiones vehiculares)",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-07-03"
+ },
+ {
+  "norma": "DS 594 (condiciones sanitarias)",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-10-08"
+ },
+ {
+  "norma": "ENAMI (gobierno corporativo)",
+  "comites": "CMM",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-06-25"
+ },
+ {
+  "norma": "Guía de depósitos de relaves",
+  "comites": "SSG",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-07-03"
+ },
+ {
+  "norma": "Guía de plantas hidrometalúrgicas de cobre",
+  "comites": "SSG",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-07-03"
+ },
+ {
+  "norma": "Humedales urbanos",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-07-03"
+ },
+ {
+  "norma": "LOC de Concesiones Mineras",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-07-03"
+ },
+ {
+  "norma": "Ley 20.420",
+  "comites": "CMM",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-06-25"
+ },
+ {
+  "norma": "Ley 20.515",
+  "comites": "CMM",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-06-25"
+ },
+ {
+  "norma": "Ley 21.202",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-07-03"
+ },
+ {
+  "norma": "Ley 21.420",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-09-14"
+ },
+ {
+  "norma": "Ley 21.455 (cambio climático)",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-08-07"
+ },
+ {
+  "norma": "Ley 21.549",
+  "comites": "CMM",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-06-25"
+ },
+ {
+  "norma": "Ley General de Urbanismo y Construcciones (Art. 55)",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-08-07"
+ },
+ {
+  "norma": "Ley REP (Ley 20.920)",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-07-03"
+ },
+ {
+  "norma": "Ley de Seguridad Privada",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-08-07"
+ },
+ {
+  "norma": "Norma de Calidad MP2,5",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-10-08"
+ },
+ {
+  "norma": "PAS 146",
+  "comites": "SSU",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-09-24"
+ },
+ {
+  "norma": "Plan Nacional de Erradicación de la Silicosis",
+  "comites": "CMM",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-06-24"
+ },
+ {
+  "norma": "Plan Sectorial de Cambio Climático de Minería",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-08-07"
+ },
+ {
+  "norma": "Planes RECOGE",
+  "comites": "SSU",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-09-24"
+ },
+ {
+  "norma": "Política Nacional Minera 2050",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-08-07"
+ },
+ {
+  "norma": "Proyecto de Ley de Fortalecimiento del SEIA",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-07-03"
+ },
+ {
+  "norma": "Reglamento Interno de Orden, Higiene y Seguridad",
+  "comites": "SSG",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-07-03"
+ },
+ {
+  "norma": "Reglamento de Seguridad Minera (DS 132)",
+  "comites": "SSG",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-07-03"
+ },
+ {
+  "norma": "Reglamento de ecosistemas amenazados",
+  "comites": "SSU",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-09-24"
+ },
+ {
+  "norma": "Reglamento de sitios prioritarios",
+  "comites": "SSU",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-09-24"
+ },
+ {
+  "norma": "Reglamento de áreas degradadas y restauración ecológica",
+  "comites": "SSU",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-09-24"
+ },
+ {
+  "norma": "Reglamento del Comité Científico Asesor",
+  "comites": "SSU",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-09-24"
+ },
+ {
+  "norma": "Reglamento del Registro Público de Sanciones",
+  "comites": "SSU",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-09-24"
+ }
+]

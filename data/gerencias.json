@@ -1,0 +1,65 @@
+[
+ {
+  "gerencia": "SONAMI (sin asignar)",
+  "presencias": 6,
+  "compromisos": 31,
+  "abiertos": 31,
+  "vencidos": 4,
+  "comites": "CAA, CMM, SSG, SSU",
+  "n_comites": 4
+ },
+ {
+  "gerencia": "Mediana Minería (coordinación)",
+  "presencias": 3,
+  "compromisos": 14,
+  "abiertos": 14,
+  "vencidos": 1,
+  "comites": "CAA, CMM, SSG",
+  "n_comites": 3
+ },
+ {
+  "gerencia": "Medio Ambiente",
+  "presencias": 7,
+  "compromisos": 3,
+  "abiertos": 3,
+  "vencidos": 0,
+  "comites": "CAA, SSU",
+  "n_comites": 2
+ },
+ {
+  "gerencia": "Legal y Compliance",
+  "presencias": 8,
+  "compromisos": 2,
+  "abiertos": 2,
+  "vencidos": 0,
+  "comites": "CAA, CMM, SSU",
+  "n_comites": 3
+ },
+ {
+  "gerencia": "Pequeña Minería",
+  "presencias": 4,
+  "compromisos": 2,
+  "abiertos": 2,
+  "vencidos": 0,
+  "comites": "CAA, CMM, SSG",
+  "n_comites": 3
+ },
+ {
+  "gerencia": "Estudios (CEMS)",
+  "presencias": 2,
+  "compromisos": 1,
+  "abiertos": 1,
+  "vencidos": 0,
+  "comites": "CAA, CMM, SSG",
+  "n_comites": 3
+ },
+ {
+  "gerencia": "Administración y Finanzas",
+  "presencias": 3,
+  "compromisos": 0,
+  "abiertos": 0,
+  "vencidos": 0,
+  "comites": "CAA, SSG",
+  "n_comites": 2
+ }
+]

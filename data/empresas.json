@@ -1,0 +1,446 @@
+[
+ {
+  "empresa": "SONAMI",
+  "sigla": "CAA",
+  "sesiones": 4,
+  "asistencias": 24
+ },
+ {
+  "empresa": "Sin dato",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 8
+ },
+ {
+  "empresa": "SQM",
+  "sigla": "CAA",
+  "sesiones": 3,
+  "asistencias": 5
+ },
+ {
+  "empresa": "Sin dato",
+  "sigla": "SSU",
+  "sesiones": 1,
+  "asistencias": 5
+ },
+ {
+  "empresa": "EY",
+  "sigla": "CMM",
+  "sesiones": 2,
+  "asistencias": 4
+ },
+ {
+  "empresa": "SONAMI",
+  "sigla": "SSG",
+  "sesiones": 1,
+  "asistencias": 4
+ },
+ {
+  "empresa": "CMTV",
+  "sigla": "CMM",
+  "sesiones": 2,
+  "asistencias": 3
+ },
+ {
+  "empresa": "Capstone Copper",
+  "sigla": "CAA",
+  "sesiones": 3,
+  "asistencias": 3
+ },
+ {
+  "empresa": "Compañía Minera (nombre truncado)",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 3
+ },
+ {
+  "empresa": "Puga Ortiz Abogados",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 3
+ },
+ {
+  "empresa": "SONAMI",
+  "sigla": "CMM",
+  "sesiones": 2,
+  "asistencias": 3
+ },
+ {
+  "empresa": "Sin identificar (videoconferencia)",
+  "sigla": "SSU",
+  "sesiones": 1,
+  "asistencias": 3
+ },
+ {
+  "empresa": "Anglo American",
+  "sigla": "CAA",
+  "sesiones": 2,
+  "asistencias": 2
+ },
+ {
+  "empresa": "Antofagasta Minerals",
+  "sigla": "CAA",
+  "sesiones": 2,
+  "asistencias": 2
+ },
+ {
+  "empresa": "Cemin",
+  "sigla": "CAA",
+  "sesiones": 2,
+  "asistencias": 2
+ },
+ {
+  "empresa": "Freeport",
+  "sigla": "CAA",
+  "sesiones": 2,
+  "asistencias": 2
+ },
+ {
+  "empresa": "Minera Carola",
+  "sigla": "CAA",
+  "sesiones": 2,
+  "asistencias": 2
+ },
+ {
+  "empresa": "Minera Crees",
+  "sigla": "CMM",
+  "sesiones": 2,
+  "asistencias": 2
+ },
+ {
+  "empresa": "Minera Omint",
+  "sigla": "CMM",
+  "sesiones": 2,
+  "asistencias": 2
+ },
+ {
+  "empresa": "Minera San Pedro",
+  "sigla": "CMM",
+  "sesiones": 2,
+  "asistencias": 2
+ },
+ {
+  "empresa": "Newmont",
+  "sigla": "CAA",
+  "sesiones": 2,
+  "asistencias": 2
+ },
+ {
+  "empresa": "Puga & Ortiz",
+  "sigla": "SSG",
+  "sesiones": 1,
+  "asistencias": 2
+ },
+ {
+  "empresa": "Rio Tinto",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 2
+ },
+ {
+  "empresa": "SCM Atacama Kozan",
+  "sigla": "CMM",
+  "sesiones": 2,
+  "asistencias": 2
+ },
+ {
+  "empresa": "SCM Carola",
+  "sigla": "CMM",
+  "sesiones": 2,
+  "asistencias": 2
+ },
+ {
+  "empresa": "SGM",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 2
+ },
+ {
+  "empresa": "SONAMI",
+  "sigla": "SSU",
+  "sesiones": 1,
+  "asistencias": 2
+ },
+ {
+  "empresa": "80/20",
+  "sigla": "SSG",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "AM",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "ANSA",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Albemarle",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Alxar",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Asociación minera (sin especificar)",
+  "sigla": "SSG",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Bluinto",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "CATV.CZ",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "CMLP",
+  "sigla": "SSG",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "CT Lithium",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Cía. Minera Carmen Bajo",
+  "sigla": "CMM",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Cía. Minera San Juan",
+  "sigla": "CMM",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Cía. Minera Tres Valles",
+  "sigla": "CMM",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "ERP Mining",
+  "sigla": "CMM",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "ERP Soluciones",
+  "sigla": "CMM",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Entel",
+  "sigla": "CMM",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Flagship Minerals",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Fuimgolel",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Fénix Gold",
+  "sigla": "SSU",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Gldpeds",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Goldfast",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Grupo Minero Las Cenizas",
+  "sigla": "SSG",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Kura Resources",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "La Patagua",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "MVC",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Minera Aurífera Centro",
+  "sigla": "CMM",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Minera La Roca",
+  "sigla": "CMM",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Minera Las Lomas",
+  "sigla": "CMM",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Minera Los Andes",
+  "sigla": "CMM",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Minera Valle (nombre truncado)",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Motino",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Novandino",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Pampa Camar",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Pan American Silver",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Richinto",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "SCM Cordillera",
+  "sigla": "CMM",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "SCM El Cobre",
+  "sigla": "CMM",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "SCM La Blanca",
+  "sigla": "CMM",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "SCM La Esperanza",
+  "sigla": "CMM",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "SCM Norte Grande",
+  "sigla": "CMM",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "SCM Pacífico",
+  "sigla": "CMM",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "SGN",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "SQM",
+  "sigla": "SSU",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Sanaw",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Sandes Arsys",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Sernageomin",
+  "sigla": "SSG",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Vale",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ }
+]

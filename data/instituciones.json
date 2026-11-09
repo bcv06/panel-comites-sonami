@@ -1,0 +1,224 @@
+[
+ {
+  "institucion": "Ministerio del Medio Ambiente",
+  "comites": "CAA, CMM, SSU",
+  "n_comites": 3,
+  "menciones": 4
+ },
+ {
+  "institucion": "Sernageomin",
+  "comites": "CAA, SSG",
+  "n_comites": 2,
+  "menciones": 5
+ },
+ {
+  "institucion": "Ministerio de Hacienda",
+  "comites": "CAA, CMM",
+  "n_comites": 2,
+  "menciones": 2
+ },
+ {
+  "institucion": "Contraloría",
+  "comites": "CAA, SSU",
+  "n_comites": 2,
+  "menciones": 2
+ },
+ {
+  "institucion": "CPC",
+  "comites": "CAA, SSU",
+  "n_comites": 2,
+  "menciones": 2
+ },
+ {
+  "institucion": "Comité de Clasificación de Especies",
+  "comites": "CAA, SSU",
+  "n_comites": 2,
+  "menciones": 2
+ },
+ {
+  "institucion": "SEA",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 4
+ },
+ {
+  "institucion": "Senado",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 2
+ },
+ {
+  "institucion": "OAC",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 2
+ },
+ {
+  "institucion": "SBAP",
+  "comites": "SSU",
+  "n_comites": 1,
+  "menciones": 2
+ },
+ {
+  "institucion": "DGA",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "DOH",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "Subsecretaría de Cultura",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "Cámara de Diputados",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "Subsecretaría de Minería",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "Consejo Minero",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "Ministerio de Seguridad Pública",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "Tribunal Constitucional",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "Tribunales Ambientales",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "División de Planes y Normas",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "Consejo de Monumentos Nacionales",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "OIT",
+  "comites": "CMM",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "Mesa Nacional del Plan Nacional de Erradicación de la Silicosis",
+  "comites": "CMM",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "Plusmining",
+  "comites": "CMM",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "Chile Registros",
+  "comites": "CMM",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "ENAMI",
+  "comites": "CMM",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "Ministerio de Minería",
+  "comites": "CMM",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "Alta Dirección Pública",
+  "comites": "CMM",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "OCDE",
+  "comites": "CMM",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "Dirección del Trabajo",
+  "comites": "SSG",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "Consejo de Ministros para la Sustentabilidad",
+  "comites": "SSU",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "Oficina de Permisos Sectoriales e Inversión (Ministerio de Economía)",
+  "comites": "SSU",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "SOFOFA",
+  "comites": "SSU",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "UICN",
+  "comites": "SSU",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "CONAF",
+  "comites": "SSU",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "SERNAFOR",
+  "comites": "SSU",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "SAG",
+  "comites": "SSU",
+  "n_comites": 1,
+  "menciones": 1
+ }
+]

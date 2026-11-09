@@ -1,0 +1,326 @@
+[
+ {
+  "origen": "CAA",
+  "destino": "Comité de Circularidad (propuesto)",
+  "tipo": "comite",
+  "motivo": "Propuesta de nuevo comité de economía circular, relaves y Ley REP",
+  "codigo": "SONAMI-CAA-ACT-2026-009",
+  "fecha": "2026-07-03",
+  "id": "con-0001"
+ },
+ {
+  "origen": "CAA",
+  "destino": "Ministerio de Hacienda",
+  "tipo": "externa",
+  "motivo": "Reunión sobre la propuesta de SONAMI de patentes mineras",
+  "codigo": "SONAMI-CAA-ACT-2026-009",
+  "fecha": "2026-07-03",
+  "id": "con-0002"
+ },
+ {
+  "origen": "CAA",
+  "destino": "Consejo Minero",
+  "tipo": "externa",
+  "motivo": "Grupo de trabajo conjunto sobre economía circular",
+  "codigo": "SONAMI-CAA-ACT-2026-011",
+  "fecha": "2026-08-07",
+  "id": "con-0003"
+ },
+ {
+  "origen": "CAA",
+  "destino": "CAL",
+  "tipo": "comite",
+  "motivo": "El comité legislativo sigue patentes, patrimonio cultural, Art. 55 LGUC y seguridad privada",
+  "codigo": "SONAMI-CAA-ACT-2026-011",
+  "fecha": "2026-08-07",
+  "id": "con-0004"
+ },
+ {
+  "origen": "CAA",
+  "destino": "Mesa de seguridad del Ministerio de Seguridad Pública",
+  "tipo": "externa",
+  "motivo": "Delincuencia organizada que afecta a faenas mineras",
+  "codigo": "SONAMI-CAA-ACT-2026-011",
+  "fecha": "2026-08-07",
+  "id": "con-0005"
+ },
+ {
+  "origen": "CAA",
+  "destino": "SSU",
+  "tipo": "comite",
+  "motivo": "El Subcomité de Biodiversidad crea un grupo de trabajo sobre la golondrina de mar y aporta a los reglamentos SBAP",
+  "codigo": "SONAMI-CAA-ACT-2026-014",
+  "fecha": "2026-09-14",
+  "id": "con-0006"
+ },
+ {
+  "origen": "CAA",
+  "destino": "CPC",
+  "tipo": "externa",
+  "motivo": "Grupo de trabajo sobre la Ley de Patrimonio Cultural",
+  "codigo": "SONAMI-CAA-ACT-2026-014",
+  "fecha": "2026-09-14",
+  "id": "con-0007"
+ },
+ {
+  "origen": "CAA",
+  "destino": "EXPOMIN",
+  "tipo": "externa",
+  "motivo": "Posible sesión del comité durante la feria en octubre",
+  "codigo": "SONAMI-CAA-ACT-2026-014",
+  "fecha": "2026-09-14",
+  "id": "con-0008"
+ },
+ {
+  "origen": "CAA",
+  "destino": "CAL",
+  "tipo": "comite",
+  "motivo": "Sesión conjunta sobre procedimiento arqueológico y reforma de la Ley 19.300",
+  "codigo": "SONAMI-CAA-ACT-2026-019",
+  "fecha": "2026-10-08",
+  "id": "con-0009"
+ },
+ {
+  "origen": "CAA",
+  "destino": "SSU",
+  "tipo": "comite",
+  "motivo": "El Comité de Biodiversidad prepara observaciones a los reglamentos de la Ley SBAP",
+  "codigo": "SONAMI-CAA-ACT-2026-019",
+  "fecha": "2026-10-08",
+  "id": "con-0010"
+ },
+ {
+  "origen": "CAA",
+  "destino": "GES",
+  "tipo": "comite",
+  "motivo": "Criterios de contabilización de plataformas de exploración",
+  "codigo": "SONAMI-CAA-ACT-2026-019",
+  "fecha": "2026-10-08",
+  "id": "con-0011"
+ },
+ {
+  "origen": "CAA",
+  "destino": "CPC",
+  "tipo": "externa",
+  "motivo": "Mesas de trabajo sobre la Ley SBAP y sus reglamentos",
+  "codigo": "SONAMI-CAA-ACT-2026-019",
+  "fecha": "2026-10-08",
+  "id": "con-0012"
+ },
+ {
+  "origen": "CAA",
+  "destino": "OAC",
+  "tipo": "externa",
+  "motivo": "Permisos sectoriales pendientes y pronunciamientos del SEA",
+  "codigo": "SONAMI-CAA-ACT-2026-019",
+  "fecha": "2026-10-08",
+  "id": "con-0013"
+ },
+ {
+  "origen": "CMM",
+  "destino": "Pequeña Minería",
+  "tipo": "gerencia",
+  "motivo": "Se suma al subcomité de trabajo y propone charlas de gestión de seguridad para la pequeña minería",
+  "codigo": "SONAMI-CMM-ACT-2026-001",
+  "fecha": "2026-06-24",
+  "id": "con-0014"
+ },
+ {
+  "origen": "CMM",
+  "destino": "Estudios (CEMS)",
+  "tipo": "gerencia",
+  "motivo": "Entrega de los informes de seguridad, horas hombre y fatalidades",
+  "codigo": "SONAMI-CMM-ACT-2026-001",
+  "fecha": "2026-06-24",
+  "id": "con-0015"
+ },
+ {
+  "origen": "CMM",
+  "destino": "Mesa Nacional del Plan Nacional de Erradicación de la Silicosis",
+  "tipo": "externa",
+  "motivo": "Participación de SONAMI en el plan y posible exposición en el comité",
+  "codigo": "SONAMI-CMM-ACT-2026-001",
+  "fecha": "2026-06-24",
+  "id": "con-0016"
+ },
+ {
+  "origen": "CMM",
+  "destino": "Legal y Compliance",
+  "tipo": "gerencia",
+  "motivo": "Actualización legislativa y evaluación de impugnar sitios prioritarios",
+  "codigo": "SONAMI-CMM-ACT-2026-003",
+  "fecha": "2026-06-25",
+  "id": "con-0017"
+ },
+ {
+  "origen": "CMM",
+  "destino": "CAL",
+  "tipo": "comite",
+  "motivo": "Agenda legislativa compartida: patentes, patrimonio cultural y gobierno corporativo de ENAMI",
+  "codigo": "SONAMI-CMM-ACT-2026-003",
+  "fecha": "2026-06-25",
+  "id": "con-0018"
+ },
+ {
+  "origen": "CMM",
+  "destino": "CAA",
+  "tipo": "comite",
+  "motivo": "Sitios prioritarios y patrimonio cultural",
+  "codigo": "SONAMI-CMM-ACT-2026-003",
+  "fecha": "2026-06-25",
+  "id": "con-0019"
+ },
+ {
+  "origen": "CMM",
+  "destino": "ENAMI",
+  "tipo": "externa",
+  "motivo": "Propuesta de eliminar la representación de SONAMI en su directorio",
+  "codigo": "SONAMI-CMM-ACT-2026-003",
+  "fecha": "2026-06-25",
+  "id": "con-0020"
+ },
+ {
+  "origen": "CMM",
+  "destino": "Plusmining",
+  "tipo": "externa",
+  "motivo": "Ejecuta el Estudio de Caracterización de la Mediana Minería",
+  "codigo": "SONAMI-CMM-ACT-2026-003",
+  "fecha": "2026-06-25",
+  "id": "con-0021"
+ },
+ {
+  "origen": "SSG",
+  "destino": "Sernageomin",
+  "tipo": "externa",
+  "motivo": "Presentación de guías y colaboración en su actualización; volverá a la próxima sesión",
+  "codigo": "SONAMI-SSG-ACT-2026-005",
+  "fecha": "2026-07-03",
+  "id": "con-0022"
+ },
+ {
+  "origen": "SSG",
+  "destino": "Mediana Minería (coordinación)",
+  "tipo": "gerencia",
+  "motivo": "Secretaría técnica del subcomité: agenda de sesiones y canalización de consultas a Sernageomin",
+  "codigo": "SONAMI-SSG-ACT-2026-005",
+  "fecha": "2026-07-03",
+  "id": "con-0023"
+ },
+ {
+  "origen": "SSU",
+  "destino": "CPC",
+  "tipo": "externa",
+  "motivo": "Mesas de trabajo reactivadas para un documento gremial sobre los reglamentos retirados de la Ley SBAP",
+  "codigo": "SONAMI-SSU-ACT-2026-004",
+  "fecha": "2026-09-24",
+  "id": "con-0024"
+ },
+ {
+  "origen": "SSU",
+  "destino": "Oficina de Permisos Sectoriales e Inversión (Ministerio de Economía)",
+  "tipo": "externa",
+  "motivo": "Convocó a las empresas a aportar información al proceso de clasificación de especies",
+  "codigo": "SONAMI-SSU-ACT-2026-004",
+  "fecha": "2026-09-24",
+  "id": "con-0025"
+ },
+ {
+  "origen": "SSU",
+  "destino": "Grupo de Trabajo Golondrina de mar",
+  "tipo": "comite",
+  "motivo": "Grupo de trabajo del subcomité sobre la especie y la norma lumínica",
+  "codigo": "SONAMI-SSU-ACT-2026-004",
+  "fecha": "2026-09-24",
+  "id": "con-0026"
+ },
+ {
+  "origen": "SSU",
+  "destino": "CAL",
+  "tipo": "comite",
+  "motivo": "Coordinación de horario: el comité Legal sesiona en la mañana",
+  "codigo": "SONAMI-SSU-ACT-2026-004",
+  "fecha": "2026-09-24",
+  "id": "con-0027"
+ },
+ {
+  "origen": "SSU",
+  "destino": "CAA",
+  "tipo": "comite",
+  "motivo": "Coordinación de horario: el comité de Medio Ambiente sesiona en la mañana",
+  "codigo": "SONAMI-SSU-ACT-2026-004",
+  "fecha": "2026-09-24",
+  "id": "con-0028"
+ },
+ {
+  "origen": "CAA",
+  "destino": "CMM",
+  "tipo": "tema compartido",
+  "motivo": "Ley de Patrimonio Cultural",
+  "codigo": null,
+  "fecha": "2026-10-08",
+  "id": "con-0029"
+ },
+ {
+  "origen": "CAA",
+  "destino": "CMM",
+  "tipo": "tema compartido",
+  "motivo": "Ley de Reconstrucción",
+  "codigo": null,
+  "fecha": "2026-10-08",
+  "id": "con-0030"
+ },
+ {
+  "origen": "CAA",
+  "destino": "SSU",
+  "tipo": "tema compartido",
+  "motivo": "Ley 19.300 y su reforma",
+  "codigo": null,
+  "fecha": "2026-10-08",
+  "id": "con-0031"
+ },
+ {
+  "origen": "CAA",
+  "destino": "SSU",
+  "tipo": "tema compartido",
+  "motivo": "Ley 21.600 (SBAP) y reglamentos",
+  "codigo": null,
+  "fecha": "2026-10-08",
+  "id": "con-0032"
+ },
+ {
+  "origen": "CAA",
+  "destino": "CMM",
+  "tipo": "tema compartido",
+  "motivo": "Norma lumínica (DS 1)",
+  "codigo": null,
+  "fecha": "2026-10-08",
+  "id": "con-0033"
+ },
+ {
+  "origen": "CAA",
+  "destino": "SSU",
+  "tipo": "tema compartido",
+  "motivo": "Norma lumínica (DS 1)",
+  "codigo": null,
+  "fecha": "2026-10-08",
+  "id": "con-0034"
+ },
+ {
+  "origen": "CMM",
+  "destino": "SSU",
+  "tipo": "tema compartido",
+  "motivo": "Norma lumínica (DS 1)",
+  "codigo": null,
+  "fecha": "2026-10-08",
+  "id": "con-0035"
+ },
+ {
+  "origen": "CAA",
+  "destino": "SSG",
+  "tipo": "tema compartido",
+  "motivo": "Ley 21.770 (autorizaciones sectoriales)",
+  "codigo": null,
+  "fecha": "2026-10-08",
+  "id": "con-0036"
+ }
+]

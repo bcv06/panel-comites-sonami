@@ -1,0 +1,122 @@
+[
+ {
+  "sigla": "CAA",
+  "eje": "Biodiversidad y áreas protegidas",
+  "temas": 3
+ },
+ {
+  "sigla": "CAA",
+  "eje": "Energía y cambio climático",
+  "temas": 5
+ },
+ {
+  "sigla": "CAA",
+  "eje": "Evaluación ambiental y permisos",
+  "temas": 10
+ },
+ {
+  "sigla": "CAA",
+  "eje": "Exploración y propiedad minera",
+  "temas": 5
+ },
+ {
+  "sigla": "CAA",
+  "eje": "Gestión del comité",
+  "temas": 5
+ },
+ {
+  "sigla": "CAA",
+  "eje": "Legislación y regulación sectorial",
+  "temas": 5
+ },
+ {
+  "sigla": "CAA",
+  "eje": "Normas de calidad y emisión",
+  "temas": 6
+ },
+ {
+  "sigla": "CAA",
+  "eje": "Relaves y cierre de faenas",
+  "temas": 1
+ },
+ {
+  "sigla": "CAA",
+  "eje": "Sostenibilidad y estándares",
+  "temas": 2
+ },
+ {
+  "sigla": "CMM",
+  "eje": "Biodiversidad y áreas protegidas",
+  "temas": 1
+ },
+ {
+  "sigla": "CMM",
+  "eje": "Evaluación ambiental y permisos",
+  "temas": 1
+ },
+ {
+  "sigla": "CMM",
+  "eje": "Exploración y propiedad minera",
+  "temas": 1
+ },
+ {
+  "sigla": "CMM",
+  "eje": "Fomento y ENAMI",
+  "temas": 1
+ },
+ {
+  "sigla": "CMM",
+  "eje": "Gestión del comité",
+  "temas": 5
+ },
+ {
+  "sigla": "CMM",
+  "eje": "Legislación y regulación sectorial",
+  "temas": 3
+ },
+ {
+  "sigla": "CMM",
+  "eje": "Mercado, precios y comercio",
+  "temas": 1
+ },
+ {
+  "sigla": "CMM",
+  "eje": "Seguridad y salud ocupacional",
+  "temas": 3
+ },
+ {
+  "sigla": "SSG",
+  "eje": "Gestión del comité",
+  "temas": 2
+ },
+ {
+  "sigla": "SSG",
+  "eje": "Legislación y regulación sectorial",
+  "temas": 1
+ },
+ {
+  "sigla": "SSG",
+  "eje": "Relaves y cierre de faenas",
+  "temas": 1
+ },
+ {
+  "sigla": "SSG",
+  "eje": "Seguridad y salud ocupacional",
+  "temas": 2
+ },
+ {
+  "sigla": "SSU",
+  "eje": "Biodiversidad y áreas protegidas",
+  "temas": 4
+ },
+ {
+  "sigla": "SSU",
+  "eje": "Gestión del comité",
+  "temas": 1
+ },
+ {
+  "sigla": "SSU",
+  "eje": "Normas de calidad y emisión",
+  "temas": 1
+ }
+]

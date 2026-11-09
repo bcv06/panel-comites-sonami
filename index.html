@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Comités SONAMI</title>
+<style>
+:root{
+  color-scheme:light;
+  --color-bg:#F7F6F3; --color-panel:#FFFFFF; --color-fg:#2A2726; --color-fg-muted:#6B6563;
+  --color-border-line:#DEDAD6; --color-ok:#2F7D4A; --color-warn:#B87700; --color-bad:#A61B1B;
+  --cds-border:#DEDAD6; --cds-surface-popover:#FFFFFF; --cds-text-secondary:#6B6563;
+  --cds-shadow-popover:0 4px 16px rgba(0,0,0,.12);
+  --cds-chart-axis:#8A8482; --cds-chart-grid:#E8E5E1; --cds-chart-muted:#B8B2AF; --cds-chart-reference:#5A73C4;
+  --cds-gap-xs:4px; --cds-gap-sm:8px; --cds-gap-md:14px; --cds-gap-lg:22px;
+  --cds-pad-xs:4px; --cds-pad-sm:8px; --cds-pad-md:12px; --cds-pad-lg:18px;
+  --cds-radius:6px; --cds-dur-slow:.3s;
+  --cds-font-size-caption:13px; --cds-font-size-body:14.5px; --cds-font-size-heading:17px; --cds-font-size-title:30px;
+  --cds-font-weight-medium:600;
+  --font-anthropic-sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  --font-anthropic-serif:Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    color-scheme:dark;
+    --color-bg:#151312; --color-panel:#1F1C1B; --color-fg:#EEEAE8; --color-fg-muted:#A9A19D;
+    --color-border-line:#37322F; --color-ok:#6CC48A; --color-warn:#F2B445; --color-bad:#FF7B72;
+    --cds-border:#37322F; --cds-surface-popover:#272322; --cds-text-secondary:#A9A19D;
+    --cds-chart-axis:#8C8480; --cds-chart-grid:#2C2826; --cds-chart-muted:#6E6764; --cds-chart-reference:#8FA3E8;
+  }
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0; background:var(--color-bg); color:var(--color-fg); font-family:var(--font-anthropic-sans); font-size:var(--cds-font-size-body); line-height:1.45}
+.cm-pagina{max-width:1360px; margin:0 auto; padding:24px 16px 48px}
+.cm-pie{max-width:1360px; margin:0 auto; padding:0 16px 32px; font-size:12px; color:var(--color-fg-muted)}
+a{color:inherit}
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="dash-standalone.js"></script>
+</head>
+<body>
+<main class="cm-pagina">
+<meta name="dash-one-writer">
+<style>
+  .cm { display: grid; gap: var(--cds-gap-lg); font-family: var(--font-anthropic-sans); }
+  .cm-head h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
+  .cm-head p { margin: var(--cds-gap-xs) 0 0; color: var(--color-fg-muted); max-width: 70ch; }
+  .cm .cm-head b, .cm .cm-tile b, .cm .cm-note b { font-weight: 600; color: var(--color-fg); }
+  .cm-aviso { border: 1px solid var(--color-warn); border-left-width: 4px; border-radius: var(--cds-radius); padding: var(--cds-pad-sm) var(--cds-pad-md); background: var(--color-panel); font-size: var(--cds-font-size-body); line-height: 1.5; max-width: 90ch; }
+  .cm .cm-aviso strong { color: var(--color-warn); font-weight: 600; }
+  .cm-tabs { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs); border-bottom: 1px solid var(--color-border-line); }
+  .cm-tabs button { font: inherit; background: none; border: 0; border-bottom: 2px solid transparent; padding: var(--cds-pad-xs) var(--cds-pad-sm); color: var(--color-fg-muted); cursor: pointer; }
+  .cm-tabs button[aria-selected="true"] { color: var(--color-fg); border-bottom-color: currentColor; }
+  .cm-tabs button:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
+  .cm-section { display: grid; gap: var(--cds-gap-md); }
+  .cm-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr)); gap: var(--cds-gap-md); }
+  .cm-tile { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md); display: grid; gap: var(--cds-gap-xs); }
+  .cm-tile span { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .cm-tile strong { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; }
+  .cm-tile.cm-bad strong { color: var(--color-bad); }
+  .cm-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: var(--cds-gap-md); }
+  .cm-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: grid; gap: var(--cds-gap-sm); min-width: 0; align-content: start; }
+  .cm-card h2 { margin: 0; font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); }
+  .cm-card > p { margin: 0; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .cm-scroll { overflow: auto; max-height: 30rem; }
+  .cm table { width: 100%; border-collapse: collapse; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+  .cm th { text-align: left; font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); position: sticky; top: 0; background: var(--color-panel); padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+  .cm td { padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+  .cm td.cm-num, .cm th.cm-num { text-align: right; }
+  .cm td.cm-wide { min-width: 16rem; }
+  .cm-pill { display: inline-block; padding: 0 var(--cds-pad-xs); border: 1px solid currentColor; border-radius: 999px; white-space: nowrap; }
+  .cm-ok { color: var(--color-ok); } .cm-warn { color: var(--color-warn); } .cm-bad { color: var(--color-bad); } .cm-muted { color: var(--color-fg-muted); }
+  .cm-tools { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); align-items: end; }
+  .cm-tools label { display: grid; gap: 2px; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .cm-tools select, .cm-tools input { font: inherit; font-size: var(--cds-font-size-body); padding: var(--cds-pad-xs) var(--cds-pad-sm); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); background: var(--color-bg); color: var(--color-fg); min-width: 0; }
+  .cm-chart { position: relative; min-height: 22rem; }
+  .cm-chart.cm-short { min-height: 16rem; }
+  .cm-chart svg { display: block; }
+  .cm-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); border-radius: var(--cds-radius); box-shadow: var(--cds-shadow-popover); padding: var(--cds-pad-xs) var(--cds-pad-sm); font-size: var(--cds-font-size-caption); max-width: 18rem; }
+  .cm-tip .cm-tip-k { color: var(--cds-text-secondary); }
+  .cm-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .cm-legend i { display: inline-block; width: 0.75rem; height: 0.2rem; border-radius: 2px; vertical-align: middle; margin-right: 4px; }
+  .cm-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0; }
+  .cm a { color: inherit; }
+  [data-dash-source-state=empty] { color: transparent; }
+  [data-dash-source-state=refreshing] { opacity: .5; transition: opacity var(--cds-dur-slow); }
+</style>
+
+<div class="cm">
+  <header class="cm-head" id="encabezado">
+    <h1>Comités SONAMI</h1>
+    <p>Desde junio de 2026 hay <b data-draw="k-sesiones" data-source="kpis" data-field="sesiones" data-row="0">—</b> sesiones con minuta en <b data-draw="k-activos" data-source="kpis" data-field="comites_activos" data-row="0">—</b> de 7 comités. Quedan <b data-draw="k-abiertos" data-source="kpis" data-field="abiertos" data-row="0">—</b> compromisos abiertos, <b data-draw="k-vencidos" data-source="kpis" data-field="vencidos" data-row="0">—</b> de ellos vencidos, y <b data-draw="k-sinsesion" data-source="kpis" data-field="sin_sesion_reciente" data-row="0">—</b> comités sin sesión en el último mes y medio. El Radar Medio Ambiental marca <b data-draw="k-llevar" data-source="radar_kpis" data-field="llevar" data-row="0">—</b> temas para llevar a un comité y <b data-draw="k-ciegos" data-source="radar_kpis" data-field="ciegos" data-row="0">—</b> que ningún comité está viendo.</p>
+  </header>
+
+  <aside class="cm-aviso" id="aviso-pruebas" role="note">
+    <strong>Etapa de pruebas.</strong> Las minutas de este panel corresponden a sesiones reales de los comités, procesadas entre junio y octubre de 2026 como pruebas del sistema de minutas. Son borradores de prueba, no actas oficiales: ninguna está aprobada por su comité, pueden tener errores de transcripción, fecha o asistencia, y algunas sesiones se procesaron más de una vez (aquí se cuentan una sola vez). Las alertas del Radar Medio Ambiental sí provienen de documentos oficiales. Para cualquier decisión, la referencia es el acta aprobada de cada comité.
+  </aside>
+
+  <nav class="cm-tabs" role="tablist" aria-label="Vistas del panel">
+    <button type="button" role="tab" data-tab="resumen" aria-selected="true">Resumen</button>
+    <button type="button" role="tab" data-tab="radar" aria-selected="false">Radar</button>
+    <button type="button" role="tab" data-tab="conexiones" aria-selected="false">Conexiones</button>
+    <button type="button" role="tab" data-tab="temas" aria-selected="false">Temas</button>
+    <button type="button" role="tab" data-tab="compromisos" aria-selected="false">Compromisos</button>
+    <button type="button" role="tab" data-tab="sesiones" aria-selected="false">Sesiones</button>
+  </nav>
+
+  <section class="cm-section" id="resumen" role="tabpanel">
+    <div class="cm-tiles">
+      <div class="cm-tile"><span>Sesiones con minuta</span><strong data-draw="t-sesiones" data-source="kpis" data-field="sesiones" data-row="0">—</strong></div>
+      <div class="cm-tile"><span>Temas tratados</span><strong data-draw="t-temas" data-source="kpis" data-field="temas" data-row="0">—</strong></div>
+      <div class="cm-tile"><span>Compromisos abiertos</span><strong data-draw="t-abiertos" data-source="kpis" data-field="abiertos" data-row="0">—</strong></div>
+      <div class="cm-tile cm-bad"><span>Compromisos vencidos</span><strong data-draw="t-vencidos" data-source="kpis" data-field="vencidos" data-row="0">—</strong></div>
+      <div class="cm-tile"><span>Empresas que participan</span><strong data-draw="t-empresas" data-source="kpis" data-field="empresas" data-row="0">—</strong></div>
+      <div class="cm-tile"><span>Cruces entre comités</span><strong data-draw="t-cruces" data-source="kpis" data-field="cruces" data-row="0">—</strong></div>
+    </div>
+
+    <div class="cm-card" id="estado-comites">
+      <h2>Estado de cada comité</h2>
+      <p>«Al día» si sesionó dentro de su ritmo mensual; «atrasado» si pasó una semana de su ritmo; «detenido» si lleva más del doble sin minuta.</p>
+      <div class="cm-scroll">
+        <table data-source="comites" data-row-key="sigla">
+          <thead><tr>
+            <th data-field="sigla">Sigla</th><th data-field="comite">Comité</th><th data-field="gerencia">Gerencia líder</th>
+            <th data-field="semaforo">Estado</th><th data-field="ultima">Última sesión</th><th class="cm-num" data-field="dias">Días</th>
+            <th class="cm-num" data-field="sesiones">Sesiones</th><th class="cm-num" data-field="asistencia_prom">Asistentes prom.</th>
+            <th class="cm-num" data-field="temas">Temas</th><th class="cm-num" data-field="abiertos">Comp. abiertos</th>
+            <th class="cm-num" data-field="vencidos">Vencidos</th><th class="cm-num" data-field="borradores">Minutas en borrador</th>
+          </tr></thead>
+          <tbody data-draw="tabla-comites"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="cm-card" id="intergerencial">
+      <h2>Vista intergerencial</h2>
+      <p>Qué gerencias de SONAMI participan en cada comité y cuántos compromisos tienen a cargo.</p>
+      <div class="cm-scroll">
+        <table data-source="gerencias" data-row-key="gerencia">
+          <thead><tr>
+            <th data-field="gerencia">Gerencia</th><th data-field="comites">Comités donde participa</th>
+            <th class="cm-num" data-field="presencias">Presencias en sesiones</th><th class="cm-num" data-field="compromisos">Compromisos</th>
+            <th class="cm-num" data-field="abiertos">Abiertos</th><th class="cm-num" data-field="vencidos">Vencidos</th>
+          </tr></thead>
+          <tbody data-draw="tabla-gerencias"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="cm-section" id="radar" role="tabpanel" hidden>
+    <div class="cm-card" id="cruce-radar">
+      <h2>Comités frente al Radar Medio Ambiental</h2>
+      <p>Cada tema de los comités cruzado con las alertas oficiales del Radar Medio Ambiental. «Llevar al comité»: hubo alertas críticas o altas después de la última sesión que lo trató. «Punto ciego»: el radar lo muestra y ningún comité lo ha visto. Haga clic en una fila para ver sus alertas.</p>
+      <div class="cm-scroll">
+        <table class="cm-cruce" data-source="cruce_radar" data-row-key="concepto">
+          <thead><tr>
+            <th data-field="senal">Señal</th><th data-field="concepto">Tema</th><th data-field="comites">Comités que lo tratan</th>
+            <th class="cm-num" data-field="nuevas_importantes">Alertas importantes nuevas</th><th class="cm-num" data-field="alertas">Alertas en total</th>
+            <th data-field="ultima_sesion">Última sesión</th><th data-field="ultima_alerta">Última alerta</th><th data-field="proximo_plazo">Próximo plazo</th>
+            <th data-field="accion">Qué hacer</th>
+          </tr></thead>
+          <tbody data-draw="tabla-cruce"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="cm-card" id="alertas-radar">
+      <h2>Alertas del radar ligadas a los comités</h2>
+      <div class="cm-tools">
+        <button type="button" class="cm-limpiar-concepto" hidden>Ver las alertas de todos los temas</button>
+      </div>
+      <p>Cada alerta enlaza a su documento oficial. Las marcadas «sí» son posteriores a la última sesión que trató el tema.</p>
+      <div class="cm-scroll">
+        <table data-source="cruce_detalle" data-row-key="id">
+          <thead><tr><th data-field="fecha">Fecha</th><th data-field="criticidad">Criticidad</th><th data-field="titulo">Alerta</th><th data-field="organismo">Organismo</th><th data-field="concepto">Tema</th><th data-field="comites">Comités</th><th data-field="plazo">Plazo</th><th data-field="posterior_a_sesion">Nueva</th><th data-field="id">Ref.</th></tr></thead>
+          <tbody data-draw="tabla-alertas"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="cm-section" id="conexiones" role="tabpanel" hidden>
+    <div class="cm-card" id="red">
+      <h2>Cómo se conectan los comités</h2>
+      <p>Cada línea es un vínculo que aparece en una minuta: una sesión conjunta, una instancia externa o una misma norma tratada por dos comités. Pase el cursor sobre un nodo o una línea para ver el motivo.</p>
+      <div class="cm-legend">
+        <span><i style="background: var(--cds-chart-axis)"></i>Entre comités</span>
+        <span><i style="background: var(--cds-chart-muted)"></i>Instancia externa</span>
+        <span><i style="background: var(--cds-chart-reference)"></i>Misma norma</span>
+        <span><i data-draw="leyenda-gerencia"></i>Gerencia de SONAMI</span>
+      </div>
+      <div class="cm-chart" data-draw="red" data-source="conexiones comites"></div>
+    </div>
+    <div class="cm-grid">
+      <div class="cm-card" id="lista-conexiones">
+        <h2>Vínculos registrados</h2>
+        <p>Lo que cada minuta dice de otros comités e instancias.</p>
+        <div class="cm-scroll">
+          <table data-source="conexiones" data-row-key="id">
+            <thead><tr><th data-field="id">Ref.</th><th data-field="fecha">Fecha</th><th data-field="origen">Comité</th><th data-field="destino">Con</th><th data-field="tipo">Tipo</th><th data-field="motivo">Motivo</th></tr></thead>
+            <tbody data-draw="tabla-conexiones"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="cm-card" id="instituciones">
+        <h2>Instituciones que aparecen</h2>
+        <p>Organismos externos nombrados en los temas, por cuántos comités los tratan.</p>
+        <div class="cm-scroll">
+          <table data-source="instituciones" data-row-key="institucion">
+            <thead><tr><th data-field="institucion">Institución</th><th data-field="comites">Comités</th><th class="cm-num" data-field="menciones">Menciones</th></tr></thead>
+            <tbody data-draw="tabla-instituciones"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cm-section" id="temas" role="tabpanel" hidden>
+    <div class="cm-card" id="matriz-temas">
+      <h2>Radar de temas por comité</h2>
+      <p>Cuántos temas trató cada comité en cada eje. Un eje con color en varias columnas es un tema que cruza comités.</p>
+      <div class="cm-chart" data-draw="matriz" data-source="matriz"></div>
+    </div>
+    <div class="cm-grid">
+      <div class="cm-card" id="normas-compartidas">
+        <h2>Normas y regulaciones en agenda</h2>
+        <p>Las que tratan dos o más comités van primero: ahí conviene una posición común.</p>
+        <div class="cm-scroll">
+          <table data-source="normas" data-row-key="norma">
+            <thead><tr><th data-field="norma">Norma o regulación</th><th data-field="comites">Comités</th><th class="cm-num" data-field="menciones">Menciones</th><th data-field="ultima">Última vez</th></tr></thead>
+            <tbody data-draw="tabla-normas"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="cm-card" id="lista-temas">
+        <h2>Temas tratados</h2>
+        <div class="cm-tools">
+          <label for="cm-buscar-tema">Buscar<input id="cm-buscar-tema" class="cm-buscar-tema" type="search" placeholder="Ley SPA, relaves, SEA…"></label>
+        </div>
+        <div class="cm-scroll">
+          <table data-source="temas" data-row-key="id">
+            <thead><tr><th data-field="fecha">Fecha</th><th data-field="sigla">Comité</th><th data-field="titulo">Tema</th><th data-field="eje">Eje</th><th data-field="estado">Estado</th><th data-field="id">Ref.</th></tr></thead>
+            <tbody data-draw="tabla-temas"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cm-section" id="compromisos" role="tabpanel" hidden>
+    <div class="cm-card" id="lista-compromisos">
+      <h2>Compromisos de los comités</h2>
+      <p>Lo que cada sesión dejó a cargo de SONAMI o de los socios, con su plazo cuando la minuta lo dice. Los vencidos van primero.</p>
+      <div class="cm-tools">
+        <label for="cm-f-sigla">Comité<select id="cm-f-sigla" data-draw="f-sigla" data-source="comites"></select></label>
+        <label for="cm-f-gerencia">Gerencia<select id="cm-f-gerencia" data-draw="f-gerencia" data-source="gerencias"></select></label>
+      </div>
+      <div class="cm-scroll">
+        <table data-source="compromisos" data-row-key="id">
+          <thead><tr><th data-field="estado">Estado</th><th data-field="sigla">Comité</th><th data-field="texto">Compromiso</th><th data-field="gerencia">Gerencia</th><th data-field="plazo_texto">Plazo</th><th data-field="fecha">Sesión</th><th data-field="id">Ref.</th></tr></thead>
+          <tbody data-draw="tabla-compromisos"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="cm-section" id="sesiones" role="tabpanel" hidden>
+    <div class="cm-card" id="linea-tiempo">
+      <h2>Línea de tiempo</h2>
+      <p>Cada punto es una sesión con minuta; su tamaño, cuántas personas asistieron. Relleno: minuta aprobada; contorno: borrador.</p>
+      <div class="cm-chart cm-short" data-draw="linea" data-source="sesiones"></div>
+    </div>
+    <div class="cm-card" id="lista-sesiones">
+      <h2>Sesiones y minutas</h2>
+      <div class="cm-scroll">
+        <table data-source="sesiones" data-row-key="codigo">
+          <thead><tr><th data-field="fecha">Fecha</th><th data-field="sigla">Comité</th><th data-field="codigo">Minuta</th><th data-field="estado">Estado</th><th class="cm-num" data-field="asistentes">Asistentes</th><th class="cm-num" data-field="empresas">Empresas</th><th class="cm-num" data-field="temas">Temas</th><th class="cm-num" data-field="compromisos">Compromisos</th><th data-field="resumen">Resumen</th><th data-field="observacion">Observación</th></tr></thead>
+          <tbody data-draw="tabla-sesiones"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="cm-grid">
+      <div class="cm-card" id="presentaciones">
+        <h2>Presentaciones</h2>
+        <p>Exposiciones hechas en las sesiones y quién las presentó.</p>
+        <div class="cm-scroll">
+          <table data-source="presentaciones" data-row-key="id">
+            <thead><tr><th data-field="fecha">Fecha</th><th data-field="sigla">Comité</th><th data-field="titulo">Presentación</th><th data-field="institucion">Institución</th><th data-field="id">Ref.</th></tr></thead>
+            <tbody data-draw="tabla-presentaciones"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="cm-card" id="empresas">
+        <h2>Participación por empresa</h2>
+        <p>Asistencias de cada empresa socia a cada comité, sin nombres de personas.</p>
+        <div class="cm-scroll">
+          <table data-source="empresas" data-row-key="empresa,sigla">
+            <thead><tr><th data-field="empresa">Empresa</th><th data-field="sigla">Comité</th><th class="cm-num" data-field="sesiones">Sesiones</th><th class="cm-num" data-field="asistencias">Asistencias</th></tr></thead>
+            <tbody data-draw="tabla-empresas"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <p class="cm-note">Las minutas que GaPa generó dos o más veces para la misma reunión se cuentan una sola vez: quedaron fuera <b data-draw="k-duplicados" data-source="kpis" data-field="duplicados" data-row="0">—</b> minutas repetidas. Los comités sin minutas registradas aparecen como «sin registro» en el Resumen.</p>
+  </section>
+</div>
+
+<script>
+  dash.calc('kpis', {
+    title: 'Cifras del encabezado',
+    description: 'Totales de sesiones, temas, compromisos, empresas y cruces entre comités.',
+    inputs: ['sesiones', 'comites', 'compromisos', 'conexiones', 'empresas'],
+    fn: (sesiones, comites, compromisos, conexiones, empresas) => {
+      const siglas = new Set(comites.map((c) => c.sigla));
+      const pares = new Set(conexiones
+        .filter((x) => siglas.has(x.origen) && siglas.has(x.destino) && x.origen !== x.destino)
+        .map((x) => [x.origen, x.destino].sort().join('-')));
+      return [{
+        sesiones: sesiones.length,
+        comites_activos: comites.filter((c) => c.sesiones > 0).length,
+        temas: sesiones.reduce((s, r) => s + (r.temas || 0), 0),
+        abiertos: compromisos.filter((c) => c.estado === 'abierto' || c.estado === 'vencido').length,
+        vencidos: compromisos.filter((c) => c.estado === 'vencido').length,
+        sin_sesion_reciente: comites.filter((c) => c.dias === null || c.dias > 45).length,
+        empresas: new Set(empresas.filter((e) => e.empresa !== 'SONAMI').map((e) => e.empresa)).size,
+        cruces: pares.size,
+        duplicados: sesiones.reduce((s, r) => s + (r.duplicados || 0), 0),
+      }];
+    },
+  });
+
+  dash.calc('radar_kpis', {
+    title: 'Señales del radar',
+    description: 'Cuántos temas hay que llevar a un comité y cuántos son puntos ciegos, según el cruce con el Radar Medio Ambiental.',
+    inputs: ['cruce_radar'],
+    fn: (cruce_radar) => [{
+      llevar: cruce_radar.filter((r) => r.senal === 'llevar al comité').length,
+      ciegos: cruce_radar.filter((r) => r.senal === 'punto ciego').length,
+    }],
+  });
+
+  window.cmFmt = {
+    n: (v) => (v === null || v === undefined || v === '' ? '' : d3.format(',')(v).replace(/,/g, '.')),
+    dec: (v) => (v === null || v === undefined ? '' : String(v).replace('.', ',')),
+    fecha: (s) => (s ? d3.utcFormat('%d-%m-%Y')(new Date(s + 'T00:00:00Z')) : ''),
+    estado: { 'al día': 'cm-ok', 'atrasado': 'cm-warn', 'detenido': 'cm-bad', 'sin registro': 'cm-muted', 'vencido': 'cm-bad', 'abierto': 'cm-warn', 'cumplido': 'cm-ok', 'borrador': 'cm-warn', 'aprobada': 'cm-ok',
+      'llevar al comité': 'cm-bad', 'punto ciego': 'cm-warn', 'seguimiento': 'cm-muted', 'sin novedad': 'cm-ok', 'solo contexto': 'cm-muted', 'critica': 'cm-bad', 'alta': 'cm-warn', 'media': 'cm-muted', 'info': 'cm-muted' },
+    td(text, cls) { const td = document.createElement('td'); td.textContent = text ?? ''; if (cls) td.className = cls; return td; },
+    pill(text) { const td = document.createElement('td'); const s = document.createElement('span'); s.className = 'cm-pill ' + (this.estado[text] || 'cm-muted'); s.textContent = text ?? ''; td.append(s); return td; },
+  };
+
+  // Cifras del encabezado y de las tarjetas.
+  const kpiDraw = (field, fmt) => (el) => {
+    const d = dash.data('kpis');
+    el.textContent = d.status === 'ok' && d.data[0] ? fmt(d.data[0][field]) : '—';
+  };
+  [['k-sesiones', 'sesiones'], ['k-activos', 'comites_activos'], ['k-abiertos', 'abiertos'], ['k-vencidos', 'vencidos'],
+   ['k-sinsesion', 'sin_sesion_reciente'], ['t-sesiones', 'sesiones'], ['t-temas', 'temas'], ['t-abiertos', 'abiertos'],
+   ['t-vencidos', 'vencidos'], ['t-empresas', 'empresas'], ['t-cruces', 'cruces'], ['k-duplicados', 'duplicados']]
+    .forEach(([name, field]) => dash.draw(name, kpiDraw(field, cmFmt.n)));
+  [['k-llevar', 'llevar'], ['k-ciegos', 'ciegos']].forEach(([name, field]) => dash.draw(name, (el) => {
+    const d = dash.data('radar_kpis');
+    el.textContent = d.status === 'ok' && d.data[0] ? cmFmt.n(d.data[0][field]) : '—';
+  }));
+
+  // Pestañas.
+  const tabs = document.querySelectorAll('.cm-tabs [data-tab]');
+  const show = (id) => {
+    tabs.forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === id)));
+    document.querySelectorAll('.cm > .cm-section').forEach((s) => { s.hidden = s.id !== id; });
+  };
+  tabs.forEach((b) => b.addEventListener('click', () => { show(b.dataset.tab); dash.setLink(b.dataset.tab); }));
+  const inicial = location.hash.slice(1);
+  if ([...tabs].some((b) => b.dataset.tab === inicial)) show(inicial);
+</script>
+
+<script>
+  // Tablas.
+  const filas = (tbody, id, cells, filter, sort) => {
+    const d = dash.data(id);
+    if (d.status !== 'ok') { tbody.replaceChildren(); return; }
+    let rows = d.data.slice();
+    if (filter) rows = rows.filter(filter);
+    if (sort) rows.sort(sort);
+    tbody.replaceChildren(...rows.map((r) => { const tr = document.createElement('tr'); tr.append(...cells(r)); return tr; }));
+  };
+  const F = window.cmFmt;
+  const ordenSemaforo = { 'detenido': 0, 'atrasado': 1, 'sin registro': 2, 'al día': 3 };
+
+  dash.draw('tabla-comites', (tb) => filas(tb, 'comites', (r) => [
+    F.td(r.sigla), F.td(r.comite), F.td(r.gerencia), F.pill(r.semaforo), F.td(F.fecha(r.ultima)), F.td(F.n(r.dias), 'cm-num'),
+    F.td(F.n(r.sesiones), 'cm-num'), F.td(F.dec(r.asistencia_prom), 'cm-num'), F.td(F.n(r.temas), 'cm-num'),
+    F.td(F.n(r.abiertos), 'cm-num'), F.td(F.n(r.vencidos), 'cm-num' + (r.vencidos ? ' cm-bad' : '')), F.td(F.n(r.borradores), 'cm-num'),
+  ], null, (a, b) => (ordenSemaforo[a.semaforo] - ordenSemaforo[b.semaforo]) || a.sigla.localeCompare(b.sigla)));
+
+  dash.draw('tabla-gerencias', (tb) => filas(tb, 'gerencias', (r) => [
+    F.td(r.gerencia), F.td(r.comites), F.td(F.n(r.presencias), 'cm-num'), F.td(F.n(r.compromisos), 'cm-num'),
+    F.td(F.n(r.abiertos), 'cm-num'), F.td(F.n(r.vencidos), 'cm-num' + (r.vencidos ? ' cm-bad' : '')),
+  ]));
+
+  dash.draw('tabla-conexiones', (tb) => filas(tb, 'conexiones', (r) => [
+    F.td(r.id), F.td(F.fecha(r.fecha)), F.td(r.origen), F.td(r.destino), F.td(r.tipo), F.td(r.motivo, 'cm-wide'),
+  ], null, (a, b) => (b.fecha || '').localeCompare(a.fecha || '')));
+
+  dash.draw('tabla-instituciones', (tb) => filas(tb, 'instituciones', (r) => [F.td(r.institucion), F.td(r.comites), F.td(F.n(r.menciones), 'cm-num')]));
+
+  dash.draw('tabla-normas', (tb) => filas(tb, 'normas', (r) => [F.td(r.norma), F.td(r.comites), F.td(F.n(r.menciones), 'cm-num'), F.td(F.fecha(r.ultima))]));
+
+  window.cmBusca = '';
+  document.querySelectorAll('.cm-buscar-tema').forEach((inp) => inp.addEventListener('input', () => { window.cmBusca = inp.value; dash.draw('tabla-temas'); }));
+  const sinTilde = (s) => (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  dash.draw('tabla-temas', (tb) => {
+    const q = sinTilde(window.cmBusca);
+    filas(tb, 'temas', (r) => [F.td(F.fecha(r.fecha)), F.td(r.sigla), F.td(r.titulo, 'cm-wide'), F.td(r.eje), F.td(r.estado), F.td(r.id)],
+      q ? (r) => sinTilde([r.titulo, r.eje, r.normas, r.instituciones, r.resumen, r.sigla].join(' ')).includes(q) : null,
+      (a, b) => b.fecha.localeCompare(a.fecha));
+  });
+
+  const ordenComp = { 'vencido': 0, 'abierto': 1, 'cumplido': 2 };
+  dash.draw('tabla-compromisos', (tb) => {
+    const p = dash.params();
+    filas(tb, 'compromisos', (r) => [F.pill(r.estado), F.td(r.sigla), F.td(r.texto, 'cm-wide'), F.td(r.gerencia), F.td(r.plazo_texto || (r.plazo ? F.fecha(r.plazo) : 'Sin plazo')), F.td(F.fecha(r.fecha)), F.td(r.id)],
+      (r) => (!p.sigla || r.sigla === p.sigla) && (!p.gerencia || r.gerencia === p.gerencia),
+      (a, b) => ((ordenComp[a.estado] ?? 3) - (ordenComp[b.estado] ?? 3)) || b.fecha.localeCompare(a.fecha));
+  });
+
+  const selectDraw = (id, campo, todos, param) => (sel) => {
+    const d = dash.data(id);
+    const vals = d.status === 'ok' ? [...new Set(d.data.map((r) => r[campo]))].sort() : [];
+    sel.replaceChildren(new Option(todos, ''), ...vals.map((v) => new Option(v, v)));
+    sel.value = dash.params()[param] ?? '';
+    sel.onchange = () => dash.setParams({ [param]: sel.value || null });
+  };
+  dash.draw('f-sigla', selectDraw('comites', 'sigla', 'Todos los comités', 'sigla'));
+  dash.draw('f-gerencia', selectDraw('gerencias', 'gerencia', 'Todas las gerencias', 'gerencia'));
+
+  dash.draw('tabla-sesiones', (tb) => filas(tb, 'sesiones', (r) => {
+    const tdc = document.createElement('td');
+    if (r.url) { const a = document.createElement('a'); a.href = r.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = r.codigo; tdc.append(a); } else tdc.textContent = r.codigo;
+    return [F.td(F.fecha(r.fecha)), F.td(r.sigla), tdc, F.pill(r.estado), F.td(F.n(r.asistentes), 'cm-num'), F.td(F.n(r.empresas), 'cm-num'),
+      F.td(F.n(r.temas), 'cm-num'), F.td(F.n(r.compromisos), 'cm-num'), F.td(r.resumen, 'cm-wide'), F.td(r.observacion, r.observacion ? 'cm-warn' : '')];
+  }, null, (a, b) => b.fecha.localeCompare(a.fecha)));
+
+  dash.draw('tabla-cruce', (tb) => filas(tb, 'cruce_radar', (r) => [
+    F.pill(r.senal), F.td(r.concepto), F.td(r.comites || 'Ninguno'), F.td(F.n(r.nuevas_importantes), 'cm-num' + (r.nuevas_importantes ? ' cm-bad' : '')),
+    F.td(F.n(r.alertas), 'cm-num'), F.td(F.fecha(r.ultima_sesion)), F.td(F.fecha(r.ultima_alerta)), F.td(F.fecha(r.proximo_plazo)), F.td(r.accion, 'cm-wide'),
+  ]));
+  document.querySelectorAll('.cm-cruce').forEach((t) => t.addEventListener('click', (ev) => {
+    const tr = ev.target.closest('tbody tr');
+    if (!tr) return;
+    const c = tr.cells[1] && tr.cells[1].textContent;
+    if (c) dash.setParams({ concepto: c });
+  }));
+  document.querySelectorAll('.cm-limpiar-concepto').forEach((b) => b.addEventListener('click', () => dash.setParams({ concepto: null })));
+  dash.onData(() => {
+    const c = dash.params().concepto;
+    document.querySelectorAll('.cm-limpiar-concepto').forEach((b) => { b.hidden = !c; });
+  });
+  dash.draw('tabla-alertas', (tb) => {
+    const c = dash.params().concepto;
+    filas(tb, 'cruce_detalle', (r) => {
+      const ta = document.createElement('td'); ta.className = 'cm-wide';
+      if (r.url) { const a = document.createElement('a'); a.href = r.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = r.titulo; ta.append(a); } else ta.textContent = r.titulo;
+      return [F.td(F.fecha(r.fecha)), F.pill(r.criticidad), ta, F.td(r.organismo), F.td(r.concepto), F.td(r.comites || 'Ninguno'), F.td(r.plazo ? F.fecha(r.plazo) : ''), F.td(r.posterior_a_sesion ? 'sí' : 'no', r.posterior_a_sesion ? 'cm-bad' : ''), F.td(r.id)];
+    }, c ? (r) => r.concepto === c : null, (a, b) => b.fecha.localeCompare(a.fecha));
+  });
+
+  dash.draw('tabla-presentaciones', (tb) => filas(tb, 'presentaciones', (r) => [F.td(F.fecha(r.fecha)), F.td(r.sigla), F.td(r.titulo, 'cm-wide'), F.td(r.institucion), F.td(r.id)],
+    null, (a, b) => b.fecha.localeCompare(a.fecha)));
+
+  dash.draw('tabla-empresas', (tb) => filas(tb, 'empresas', (r) => [F.td(r.empresa), F.td(r.sigla), F.td(F.n(r.sesiones), 'cm-num'), F.td(F.n(r.asistencias), 'cm-num')],
+    (r) => r.empresa !== 'SONAMI'));
+</script>
+
+<script>
+  // Gráficos: red de conexiones, matriz de temas y línea de tiempo.
+  const tip = (box) => {
+    let t = box.querySelector('.cm-tip');
+    if (!t) { t = document.createElement('div'); t.className = 'cm-tip'; t.hidden = true; box.append(t); }
+    return {
+      show(ev, k, lines) {
+        t.replaceChildren();
+        const h = document.createElement('div'); h.className = 'cm-tip-k'; h.textContent = k; t.append(h);
+        lines.slice(0, 6).forEach((l) => { const p = document.createElement('div'); p.textContent = l; t.append(p); });
+        t.hidden = false;
+        const r = box.getBoundingClientRect();
+        let x = ev.clientX - r.left + 12, y = ev.clientY - r.top + 12;
+        x = Math.min(x, r.width - t.offsetWidth - 4); y = Math.min(y, r.height - t.offsetHeight - 4);
+        t.style.left = Math.max(0, x) + 'px'; t.style.top = Math.max(0, y) + 'px';
+      },
+      hide() { t.hidden = true; },
+    };
+  };
+
+  dash.draw('leyenda-gerencia', (el) => { el.style.background = dash.colors[2]; });
+
+  dash.draw('red', (box) => {
+    const cx = dash.data('conexiones'), cm = dash.data('comites');
+    box.replaceChildren();
+    if (cx.status !== 'ok' || cm.status !== 'ok') { box.textContent = '—'; return; }
+    const W = Math.max(320, box.clientWidth), H = Math.max(360, Math.min(560, W * 0.62));
+    const siglas = new Set(cm.data.map((c) => c.sigla));
+    const nodos = new Map();
+    cm.data.forEach((c) => nodos.set(c.sigla, { id: c.sigla, label: c.sigla, kind: 'comite', info: c.comite, peso: c.sesiones }));
+    const enlaces = new Map();
+    cx.data.forEach((x) => {
+      if (!nodos.has(x.destino)) nodos.set(x.destino, { id: x.destino, label: x.destino.length > 22 ? x.destino.slice(0, 21) + '…' : x.destino, kind: siglas.has(x.destino) ? 'comite' : (x.tipo === 'comite' ? 'otro' : x.tipo === 'gerencia' ? 'gerencia' : 'externa'), info: x.destino, peso: 0 });
+      const tipo = x.tipo === 'tema compartido' ? 'norma' : x.tipo === 'gerencia' ? 'gerencia' : (siglas.has(x.destino) || x.tipo === 'comite' ? 'comite' : 'externa');
+      const k = [x.origen, x.destino].sort().join('|') + '|' + tipo;
+      if (!enlaces.has(k)) enlaces.set(k, { source: x.origen, target: x.destino, tipo, motivos: [] });
+      enlaces.get(k).motivos.push(x.motivo);
+    });
+    const nodes = [...nodos.values()], links = [...enlaces.values()];
+    const sim = d3.forceSimulation(nodes)
+      .force('link', d3.forceLink(links).id((d) => d.id).distance((l) => (l.tipo === 'externa' ? 90 : 120)).strength(0.4))
+      .force('charge', d3.forceManyBody().strength(-260))
+      .force('center', d3.forceCenter(W / 2, H / 2))
+      .force('collide', d3.forceCollide().radius((d) => (d.kind === 'comite' ? 34 : 22)))
+      .stop();
+    for (let i = 0; i < 320; i++) sim.tick();
+    nodes.forEach((d) => { d.x = Math.max(40, Math.min(W - 40, d.x)); d.y = Math.max(24, Math.min(H - 24, d.y)); });
+    const color = { comite: 'var(--cds-chart-axis)', externa: 'var(--cds-chart-muted)', norma: 'var(--cds-chart-reference)', gerencia: dash.colors[2] };
+    const svg = d3.select(box).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Red de conexiones entre comités');
+    const t = tip(box);
+    svg.append('g').selectAll('line').data(links).join('line')
+      .attr('x1', (d) => d.source.x).attr('y1', (d) => d.source.y).attr('x2', (d) => d.target.x).attr('y2', (d) => d.target.y)
+      .attr('stroke', (d) => color[d.tipo]).attr('stroke-width', (d) => Math.min(6, 1.5 + d.motivos.length))
+      .attr('stroke-dasharray', (d) => (d.tipo === 'norma' ? '4 3' : null)).attr('stroke-linecap', 'round')
+      .on('mousemove', (ev, d) => t.show(ev, `${d.source.id} ↔ ${d.target.id}`, d.motivos))
+      .on('mouseleave', () => t.hide());
+    const g = svg.append('g').selectAll('g').data(nodes).join('g').attr('transform', (d) => `translate(${d.x},${d.y})`);
+    g.append('circle')
+      .attr('r', (d) => (d.kind === 'comite' ? 14 + Math.min(10, d.peso * 2) : 7))
+      .attr('fill', (d) => (d.kind === 'comite' ? (d.peso ? dash.colors[0] : 'var(--color-panel)') : d.kind === 'otro' ? dash.colors[1] : d.kind === 'gerencia' ? dash.colors[2] : 'var(--cds-chart-muted)'))
+      .attr('stroke', (d) => (d.kind === 'comite' ? dash.colors[0] : 'none')).attr('stroke-width', 2)
+      .on('mousemove', (ev, d) => t.show(ev, d.info, links.filter((l) => l.source.id === d.id || l.target.id === d.id).map((l) => (l.source.id === d.id ? l.target.id : l.source.id) + ': ' + l.motivos[0])))
+      .on('mouseleave', () => t.hide());
+    g.append('text').text((d) => d.label)
+      .attr('y', (d) => (d.kind === 'comite' ? 0 : -11)).attr('dy', (d) => (d.kind === 'comite' ? '0.35em' : 0))
+      .attr('text-anchor', 'middle').attr('font-size', (d) => (d.kind === 'comite' ? 12 : 10))
+      .attr('font-weight', (d) => (d.kind === 'comite' ? 600 : 400))
+      .attr('fill', (d) => (d.kind === 'comite' && d.peso ? 'var(--color-bg)' : 'var(--color-fg-muted)'))
+      .style('pointer-events', 'none');
+  });
+
+  dash.draw('matriz', (box) => {
+    const m = dash.data('matriz');
+    box.replaceChildren();
+    if (m.status !== 'ok') { box.textContent = '—'; return; }
+    const siglas = ['CAA', 'SSU', 'CAL', 'CPM', 'CMM', 'SSG', 'CAR'];
+    const ejes = [...d3.rollup(m.data, (v) => d3.sum(v, (r) => r.temas), (r) => r.eje)].sort((a, b) => b[1] - a[1]).map((e) => e[0]);
+    const W = Math.max(320, box.clientWidth);
+    const svg = d3.select(box).append('svg').attr('width', '100%').attr('role', 'img').attr('aria-label', 'Temas por eje y comité');
+    const probe = svg.append('g').attr('font-size', 11);
+    const left = Math.min(W * 0.45, 8 + d3.max(ejes, (e) => probe.append('text').text(e).node().getComputedTextLength()) || 120);
+    probe.remove();
+    const cell = Math.max(26, Math.min(56, (W - left - 8) / siglas.length));
+    const H = 28 + ejes.length * 26 + 4;
+    svg.attr('viewBox', `0 0 ${W} ${H}`);
+    const x = d3.scaleBand(siglas, [left, left + cell * siglas.length]).padding(0.08);
+    const y = d3.scaleBand(ejes, [28, 28 + ejes.length * 26]).padding(0.1);
+    const max = d3.max(m.data, (r) => r.temas) || 1;
+    const get = new Map(m.data.map((r) => [r.sigla + '|' + r.eje, r.temas]));
+    svg.append('g').selectAll('text').data(siglas).join('text').text((s) => s)
+      .attr('x', (s) => x(s) + x.bandwidth() / 2).attr('y', 18).attr('text-anchor', 'middle').attr('font-size', 11).attr('fill', 'var(--color-fg-muted)');
+    svg.append('g').selectAll('text').data(ejes).join('text').text((e) => e)
+      .attr('x', left - 8).attr('y', (e) => y(e) + y.bandwidth() / 2).attr('dy', '0.35em').attr('text-anchor', 'end').attr('font-size', 11).attr('fill', 'var(--color-fg)');
+    const t = tip(box);
+    const cells = ejes.flatMap((e) => siglas.map((s) => ({ e, s, n: get.get(s + '|' + e) || 0 })));
+    const gc = svg.append('g').selectAll('g').data(cells).join('g');
+    gc.append('rect').attr('x', (d) => x(d.s)).attr('y', (d) => y(d.e)).attr('width', x.bandwidth()).attr('height', y.bandwidth()).attr('rx', 3)
+      .attr('fill', (d) => (d.n ? dash.colors[0] : 'var(--cds-chart-grid)')).attr('fill-opacity', (d) => (d.n ? 0.2 + 0.8 * d.n / max : 0.5))
+      .on('mousemove', (ev, d) => t.show(ev, `${d.s} · ${d.e}`, [`${d.n} ${d.n === 1 ? 'tema' : 'temas'}`])).on('mouseleave', () => t.hide());
+    gc.filter((d) => d.n).append('text').text((d) => d.n).attr('x', (d) => x(d.s) + x.bandwidth() / 2).attr('y', (d) => y(d.e) + y.bandwidth() / 2)
+      .attr('dy', '0.35em').attr('text-anchor', 'middle').attr('font-size', 11)
+      .attr('fill', (d) => (d.n / max > 0.55 ? 'var(--color-bg)' : 'var(--color-fg)')).style('pointer-events', 'none');
+  });
+
+  dash.draw('linea', (box) => {
+    const s = dash.data('sesiones');
+    box.replaceChildren();
+    if (s.status !== 'ok') { box.textContent = '—'; return; }
+    const siglas = ['CAA', 'SSU', 'CAL', 'CPM', 'CMM', 'SSG', 'CAR'];
+    const W = Math.max(320, box.clientWidth), H = 40 + siglas.length * 28;
+    const rows = s.data.filter((r) => r.fecha).map((r) => ({ ...r, d: new Date(r.fecha + 'T12:00:00Z') }));
+    const ini = new Date('2026-06-01T00:00:00Z');
+    const fin = d3.utcMonth.offset(d3.utcMonth.floor(d3.max(rows, (r) => r.d) || ini), 2);
+    const svg = d3.select(box).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Sesiones por comité en el tiempo');
+    const x = d3.scaleUtc([ini, fin], [44, W - 12]);
+    const y = d3.scaleBand(siglas, [8, 8 + siglas.length * 28]).padding(0.2);
+    const r = d3.scaleSqrt([0, d3.max(rows, (d) => d.asistentes || 0) || 1], [3, 11]);
+    const meses = d3.utcFormat('%b');
+    const nombres = { Jan: 'ene', Feb: 'feb', Mar: 'mar', Apr: 'abr', May: 'may', Jun: 'jun', Jul: 'jul', Aug: 'ago', Sep: 'sep', Oct: 'oct', Nov: 'nov', Dec: 'dic' };
+    svg.append('g').selectAll('line').data(x.ticks(d3.utcMonth.every(1))).join('line')
+      .attr('x1', (d) => x(d)).attr('x2', (d) => x(d)).attr('y1', 8).attr('y2', H - 22).attr('stroke', 'var(--cds-chart-grid)');
+    svg.append('g').selectAll('text').data(x.ticks(d3.utcMonth.every(1))).join('text')
+      .text((d) => nombres[meses(d)] || meses(d)).attr('x', (d) => x(d) + 4).attr('y', H - 6).attr('font-size', 11).attr('fill', 'var(--color-fg-muted)');
+    svg.append('g').selectAll('text').data(siglas).join('text').text((d) => d)
+      .attr('x', 0).attr('y', (d) => y(d) + y.bandwidth() / 2).attr('dy', '0.35em').attr('font-size', 11).attr('fill', 'var(--color-fg)');
+    const t = tip(box);
+    svg.append('g').selectAll('circle').data(rows).join('circle')
+      .attr('cx', (d) => x(d.d)).attr('cy', (d) => y(d.sigla) + y.bandwidth() / 2).attr('r', (d) => r(d.asistentes || 0))
+      .attr('fill', (d) => (d.estado === 'aprobada' ? dash.colors[0] : 'var(--color-panel)')).attr('stroke', dash.colors[0]).attr('stroke-width', 2)
+      .on('mousemove', (ev, d) => t.show(ev, `${d.sigla} · ${window.cmFmt.fecha(d.fecha)}`, [d.codigo, `Minuta: ${d.estado}`, `${d.asistentes ?? 's/d'} asistentes, ${d.temas} temas, ${d.compromisos} compromisos`]))
+      .on('mouseleave', () => t.hide());
+  });
+</script>
+
+</main>
+<footer class="cm-pie"><span id="cm-actualizado"></span> Panel de Comités SONAMI · Gestión Corporativa. Etapa de pruebas: las minutas son borradores, no actas aprobadas.</footer>
+</body>
+</html>
