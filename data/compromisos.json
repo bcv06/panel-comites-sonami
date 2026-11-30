@@ -420,130 +420,130 @@
   "id": "com-0035"
  },
  {
-  "codigo": "SONAMI-CMM-ACT-2026-001",
-  "sigla": "CMM",
-  "fecha": "2026-06-24",
-  "texto": "Enviar correo a los participantes para la elección del Presidente del comité",
-  "gerencia": "Mediana Minería (coordinación)",
-  "plazo": null,
-  "plazo_texto": "Próximamente",
+  "codigo": "SONAMI-CAA-ACT-2026-020",
+  "sigla": "CAA",
+  "fecha": "2026-11-26",
+  "texto": "Presentar una propuesta de agenda y plan de acción con los temas priorizados",
+  "gerencia": "Medio Ambiente",
+  "plazo": "2026-12-10",
+  "plazo_texto": "Próxima sesión (10 de diciembre)",
   "estado": "abierto",
-  "dias_abierto": 159,
+  "dias_abierto": 4,
   "id": "com-0036"
  },
  {
-  "codigo": "SONAMI-CMM-ACT-2026-001",
-  "sigla": "CMM",
-  "fecha": "2026-06-24",
-  "texto": "Actualizar la lista de representantes del comité y contactar a más empresas interesadas",
-  "gerencia": "Mediana Minería (coordinación)",
-  "plazo": null,
-  "plazo_texto": "Próximamente",
+  "codigo": "SONAMI-CAA-ACT-2026-020",
+  "sigla": "CAA",
+  "fecha": "2026-11-26",
+  "texto": "Preparar casos concretos sobre guías y criterios del SEA para la visita de la División de Evaluación Ambiental",
+  "gerencia": "Empresa socia",
+  "plazo": "2026-12-10",
+  "plazo_texto": "10 de diciembre",
   "estado": "abierto",
-  "dias_abierto": 159,
+  "dias_abierto": 4,
   "id": "com-0037"
  },
  {
-  "codigo": "SONAMI-CMM-ACT-2026-001",
-  "sigla": "CMM",
-  "fecha": "2026-06-24",
-  "texto": "Elaborar una propuesta de gobernanza del comité (objetivos, alcance, cargos, roles, proceso de elección y duración del Presidente)",
-  "gerencia": "Mediana Minería (coordinación)",
+  "codigo": "SONAMI-CAA-ACT-2026-020",
+  "sigla": "CAA",
+  "fecha": "2026-11-26",
+  "texto": "Coordinar con el Consejo Minero una sesión conjunta con el Director Nacional del SBAP",
+  "gerencia": "SONAMI (sin asignar)",
   "plazo": null,
-  "plazo_texto": "Próximamente",
+  "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 159,
+  "dias_abierto": 4,
   "id": "com-0038"
  },
  {
-  "codigo": "SONAMI-CMM-ACT-2026-001",
-  "sigla": "CMM",
-  "fecha": "2026-06-24",
-  "texto": "Facilitar un reporte sobre la situación nacional y regional del Plan Nacional de Erradicación de la Silicosis",
-  "gerencia": "Mediana Minería (coordinación)",
-  "plazo": null,
-  "plazo_texto": "Una vez disponible la información",
+  "codigo": "SONAMI-CAA-ACT-2026-020",
+  "sigla": "CAA",
+  "fecha": "2026-11-26",
+  "texto": "Reunión con la División de Recursos Naturales y Biodiversidad del Ministerio del Medio Ambiente sobre los reglamentos SBAP e informar al comité",
+  "gerencia": "Medio Ambiente",
+  "plazo": "2026-12-15",
+  "plazo_texto": "Quincena de diciembre",
   "estado": "abierto",
-  "dias_abierto": 159,
+  "dias_abierto": 4,
   "id": "com-0039"
  },
  {
-  "codigo": "SONAMI-CMM-ACT-2026-001",
-  "sigla": "CMM",
-  "fecha": "2026-06-24",
-  "texto": "Invitar a la Mesa Nacional del Plan Nacional de Erradicación de la Silicosis a exponer en el comité",
-  "gerencia": "Mediana Minería (coordinación)",
+  "codigo": "SONAMI-CAA-ACT-2026-020",
+  "sigla": "CAA",
+  "fecha": "2026-11-26",
+  "texto": "Informar al comité los avances de las mesas de la DGA sobre reglamentos de desalinización",
+  "gerencia": "Medio Ambiente",
   "plazo": null,
-  "plazo_texto": "Próxima sesión (si hay interés)",
+  "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 159,
+  "dias_abierto": 4,
   "id": "com-0040"
  },
  {
-  "codigo": "SONAMI-CMM-ACT-2026-001",
-  "sigla": "CMM",
-  "fecha": "2026-06-24",
-  "texto": "Evaluar el ajuste del horario de las reuniones",
-  "gerencia": "Mediana Minería (coordinación)",
+  "codigo": "SONAMI-CAA-ACT-2026-020",
+  "sigla": "CAA",
+  "fecha": "2026-11-26",
+  "texto": "Gestionar reunión con la Subsecretaría del Medio Ambiente y la División de Planes y Normas sobre MP10 y norma lumínica, y averiguar la participación en el comité operativo de MP10",
+  "gerencia": "Medio Ambiente",
   "plazo": null,
-  "plazo_texto": "Próximas sesiones",
+  "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 159,
+  "dias_abierto": 4,
   "id": "com-0041"
  },
  {
-  "codigo": "SONAMI-CMM-ACT-2026-001",
-  "sigla": "CMM",
-  "fecha": "2026-06-24",
-  "texto": "Integrar a un representante de la gran minería al subcomité de trabajo",
-  "gerencia": "Mediana Minería (coordinación)",
+  "codigo": "SONAMI-CAA-ACT-2026-020",
+  "sigla": "CAA",
+  "fecha": "2026-11-26",
+  "texto": "Enviar a los miembros la presentación de la sesión",
+  "gerencia": "Medio Ambiente",
   "plazo": null,
-  "plazo_texto": "Próximamente",
+  "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 159,
+  "dias_abierto": 4,
   "id": "com-0042"
  },
  {
-  "codigo": "SONAMI-CMM-ACT-2026-001",
-  "sigla": "CMM",
-  "fecha": "2026-06-24",
-  "texto": "Retomar las sesiones de actualización de normativas legales",
-  "gerencia": "Mediana Minería (coordinación)",
+  "codigo": "SONAMI-CAA-ACT-2026-020",
+  "sigla": "CAA",
+  "fecha": "2026-11-26",
+  "texto": "Consultar al Ministerio de Minería los próximos pasos de la Política Nacional Minera 2050",
+  "gerencia": "SONAMI (sin asignar)",
   "plazo": null,
-  "plazo_texto": "Próximas sesiones",
+  "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 159,
+  "dias_abierto": 4,
   "id": "com-0043"
  },
  {
-  "codigo": "SONAMI-CMM-ACT-2026-001",
-  "sigla": "CMM",
-  "fecha": "2026-06-24",
-  "texto": "Retomar el resumen de estadísticas de accidentabilidad",
-  "gerencia": "Mediana Minería (coordinación)",
-  "plazo": null,
-  "plazo_texto": "Próximas sesiones",
+  "codigo": "SONAMI-CAA-ACT-2026-020",
+  "sigla": "CAA",
+  "fecha": "2026-11-26",
+  "texto": "Revisar la propuesta del Plan de Acción Tecnológico y participar en la consulta",
+  "gerencia": "Empresa socia",
+  "plazo": "2026-12-01",
+  "plazo_texto": "1 de diciembre",
   "estado": "abierto",
-  "dias_abierto": 159,
+  "dias_abierto": 4,
   "id": "com-0044"
  },
  {
-  "codigo": "SONAMI-CMM-ACT-2026-001",
-  "sigla": "CMM",
-  "fecha": "2026-06-24",
-  "texto": "Enviar el acta con asistencia y temas tratados para revisión y comentarios",
-  "gerencia": "Mediana Minería (coordinación)",
-  "plazo": null,
-  "plazo_texto": "Próximamente",
+  "codigo": "SONAMI-CAA-ACT-2026-020",
+  "sigla": "CAA",
+  "fecha": "2026-11-26",
+  "texto": "Elaborar observaciones al PARCC Valparaíso con aportes de las empresas de la región",
+  "gerencia": "Medio Ambiente",
+  "plazo": "2026-12-24",
+  "plazo_texto": "Antes del 24 de diciembre",
   "estado": "abierto",
-  "dias_abierto": 159,
+  "dias_abierto": 4,
   "id": "com-0045"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-001",
   "sigla": "CMM",
   "fecha": "2026-06-24",
-  "texto": "Explorar la creación de un sitio compartido con el historial de actas",
+  "texto": "Enviar correo a los participantes para la elección del Presidente del comité",
   "gerencia": "Mediana Minería (coordinación)",
   "plazo": null,
   "plazo_texto": "Próximamente",
@@ -555,13 +555,133 @@
   "codigo": "SONAMI-CMM-ACT-2026-001",
   "sigla": "CMM",
   "fecha": "2026-06-24",
+  "texto": "Actualizar la lista de representantes del comité y contactar a más empresas interesadas",
+  "gerencia": "Mediana Minería (coordinación)",
+  "plazo": null,
+  "plazo_texto": "Próximamente",
+  "estado": "abierto",
+  "dias_abierto": 159,
+  "id": "com-0047"
+ },
+ {
+  "codigo": "SONAMI-CMM-ACT-2026-001",
+  "sigla": "CMM",
+  "fecha": "2026-06-24",
+  "texto": "Elaborar una propuesta de gobernanza del comité (objetivos, alcance, cargos, roles, proceso de elección y duración del Presidente)",
+  "gerencia": "Mediana Minería (coordinación)",
+  "plazo": null,
+  "plazo_texto": "Próximamente",
+  "estado": "abierto",
+  "dias_abierto": 159,
+  "id": "com-0048"
+ },
+ {
+  "codigo": "SONAMI-CMM-ACT-2026-001",
+  "sigla": "CMM",
+  "fecha": "2026-06-24",
+  "texto": "Facilitar un reporte sobre la situación nacional y regional del Plan Nacional de Erradicación de la Silicosis",
+  "gerencia": "Mediana Minería (coordinación)",
+  "plazo": null,
+  "plazo_texto": "Una vez disponible la información",
+  "estado": "abierto",
+  "dias_abierto": 159,
+  "id": "com-0049"
+ },
+ {
+  "codigo": "SONAMI-CMM-ACT-2026-001",
+  "sigla": "CMM",
+  "fecha": "2026-06-24",
+  "texto": "Invitar a la Mesa Nacional del Plan Nacional de Erradicación de la Silicosis a exponer en el comité",
+  "gerencia": "Mediana Minería (coordinación)",
+  "plazo": null,
+  "plazo_texto": "Próxima sesión (si hay interés)",
+  "estado": "abierto",
+  "dias_abierto": 159,
+  "id": "com-0050"
+ },
+ {
+  "codigo": "SONAMI-CMM-ACT-2026-001",
+  "sigla": "CMM",
+  "fecha": "2026-06-24",
+  "texto": "Evaluar el ajuste del horario de las reuniones",
+  "gerencia": "Mediana Minería (coordinación)",
+  "plazo": null,
+  "plazo_texto": "Próximas sesiones",
+  "estado": "abierto",
+  "dias_abierto": 159,
+  "id": "com-0051"
+ },
+ {
+  "codigo": "SONAMI-CMM-ACT-2026-001",
+  "sigla": "CMM",
+  "fecha": "2026-06-24",
+  "texto": "Integrar a un representante de la gran minería al subcomité de trabajo",
+  "gerencia": "Mediana Minería (coordinación)",
+  "plazo": null,
+  "plazo_texto": "Próximamente",
+  "estado": "abierto",
+  "dias_abierto": 159,
+  "id": "com-0052"
+ },
+ {
+  "codigo": "SONAMI-CMM-ACT-2026-001",
+  "sigla": "CMM",
+  "fecha": "2026-06-24",
+  "texto": "Retomar las sesiones de actualización de normativas legales",
+  "gerencia": "Mediana Minería (coordinación)",
+  "plazo": null,
+  "plazo_texto": "Próximas sesiones",
+  "estado": "abierto",
+  "dias_abierto": 159,
+  "id": "com-0053"
+ },
+ {
+  "codigo": "SONAMI-CMM-ACT-2026-001",
+  "sigla": "CMM",
+  "fecha": "2026-06-24",
+  "texto": "Retomar el resumen de estadísticas de accidentabilidad",
+  "gerencia": "Mediana Minería (coordinación)",
+  "plazo": null,
+  "plazo_texto": "Próximas sesiones",
+  "estado": "abierto",
+  "dias_abierto": 159,
+  "id": "com-0054"
+ },
+ {
+  "codigo": "SONAMI-CMM-ACT-2026-001",
+  "sigla": "CMM",
+  "fecha": "2026-06-24",
+  "texto": "Enviar el acta con asistencia y temas tratados para revisión y comentarios",
+  "gerencia": "Mediana Minería (coordinación)",
+  "plazo": null,
+  "plazo_texto": "Próximamente",
+  "estado": "abierto",
+  "dias_abierto": 159,
+  "id": "com-0055"
+ },
+ {
+  "codigo": "SONAMI-CMM-ACT-2026-001",
+  "sigla": "CMM",
+  "fecha": "2026-06-24",
+  "texto": "Explorar la creación de un sitio compartido con el historial de actas",
+  "gerencia": "Mediana Minería (coordinación)",
+  "plazo": null,
+  "plazo_texto": "Próximamente",
+  "estado": "abierto",
+  "dias_abierto": 159,
+  "id": "com-0056"
+ },
+ {
+  "codigo": "SONAMI-CMM-ACT-2026-001",
+  "sigla": "CMM",
+  "fecha": "2026-06-24",
   "texto": "Enviar la citación a la próxima reunión del 29 de abril a las 9:30",
   "gerencia": "Mediana Minería (coordinación)",
   "plazo": "2026-04-29",
   "plazo_texto": "Antes de la reunión del 29 de abril",
   "estado": "vencido",
   "dias_abierto": 159,
-  "id": "com-0047"
+  "id": "com-0057"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-001",
@@ -573,7 +693,7 @@
   "plazo_texto": "Junio",
   "estado": "abierto",
   "dias_abierto": 159,
-  "id": "com-0048"
+  "id": "com-0058"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-001",
@@ -585,7 +705,7 @@
   "plazo_texto": "Próximamente",
   "estado": "abierto",
   "dias_abierto": 159,
-  "id": "com-0049"
+  "id": "com-0059"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-001",
@@ -597,7 +717,7 @@
   "plazo_texto": "Próximamente",
   "estado": "abierto",
   "dias_abierto": 159,
-  "id": "com-0050"
+  "id": "com-0060"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-001",
@@ -609,7 +729,7 @@
   "plazo_texto": "Próximamente",
   "estado": "abierto",
   "dias_abierto": 159,
-  "id": "com-0051"
+  "id": "com-0061"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-003",
@@ -621,7 +741,7 @@
   "plazo_texto": "En la etapa de diseño de encuestas",
   "estado": "abierto",
   "dias_abierto": 158,
-  "id": "com-0052"
+  "id": "com-0062"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-003",
@@ -633,7 +753,7 @@
   "plazo_texto": "Lo antes posible",
   "estado": "abierto",
   "dias_abierto": 158,
-  "id": "com-0053"
+  "id": "com-0063"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-003",
@@ -645,7 +765,7 @@
   "plazo_texto": "Lo antes posible",
   "estado": "abierto",
   "dias_abierto": 158,
-  "id": "com-0054"
+  "id": "com-0064"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-003",
@@ -657,7 +777,7 @@
   "plazo_texto": "No especificada",
   "estado": "abierto",
   "dias_abierto": 158,
-  "id": "com-0055"
+  "id": "com-0065"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-003",
@@ -669,7 +789,7 @@
   "plazo_texto": "No especificada",
   "estado": "abierto",
   "dias_abierto": 158,
-  "id": "com-0056"
+  "id": "com-0066"
  },
  {
   "codigo": "SONAMI-SSG-ACT-2026-005",
@@ -681,7 +801,7 @@
   "plazo_texto": null,
   "estado": "abierto",
   "dias_abierto": 150,
-  "id": "com-0057"
+  "id": "com-0067"
  },
  {
   "codigo": "SONAMI-SSG-ACT-2026-005",
@@ -693,7 +813,7 @@
   "plazo_texto": null,
   "estado": "abierto",
   "dias_abierto": 150,
-  "id": "com-0058"
+  "id": "com-0068"
  },
  {
   "codigo": "SONAMI-SSG-ACT-2026-005",
@@ -705,7 +825,7 @@
   "plazo_texto": null,
   "estado": "abierto",
   "dias_abierto": 150,
-  "id": "com-0059"
+  "id": "com-0069"
  },
  {
   "codigo": "SONAMI-SSG-ACT-2026-005",
@@ -717,7 +837,7 @@
   "plazo_texto": "Próxima sesión (29 de julio), una vez más desarrollados",
   "estado": "vencido",
   "dias_abierto": 150,
-  "id": "com-0060"
+  "id": "com-0070"
  },
  {
   "codigo": "SONAMI-SSG-ACT-2026-005",
@@ -729,7 +849,7 @@
   "plazo_texto": "Miércoles 29 de julio",
   "estado": "vencido",
   "dias_abierto": 150,
-  "id": "com-0061"
+  "id": "com-0071"
  },
  {
   "codigo": "SONAMI-SSG-ACT-2026-005",
@@ -741,7 +861,7 @@
   "plazo_texto": "Al menos tres semanas antes de cada sesión",
   "estado": "abierto",
   "dias_abierto": 150,
-  "id": "com-0062"
+  "id": "com-0072"
  },
  {
   "codigo": "SONAMI-SSG-ACT-2026-005",
@@ -753,7 +873,7 @@
   "plazo_texto": null,
   "estado": "abierto",
   "dias_abierto": 150,
-  "id": "com-0063"
+  "id": "com-0073"
  },
  {
   "codigo": "SONAMI-SSU-ACT-2026-004",
@@ -765,7 +885,7 @@
   "plazo_texto": null,
   "estado": "abierto",
   "dias_abierto": 67,
-  "id": "com-0064"
+  "id": "com-0074"
  },
  {
   "codigo": "SONAMI-SSU-ACT-2026-004",
@@ -777,7 +897,7 @@
   "plazo_texto": null,
   "estado": "abierto",
   "dias_abierto": 67,
-  "id": "com-0065"
+  "id": "com-0075"
  },
  {
   "codigo": "SONAMI-SSU-ACT-2026-004",
@@ -789,7 +909,7 @@
   "plazo_texto": "Sesión del Consejo esperada en octubre",
   "estado": "abierto",
   "dias_abierto": 67,
-  "id": "com-0066"
+  "id": "com-0076"
  },
  {
   "codigo": "SONAMI-SSU-ACT-2026-004",
@@ -801,7 +921,7 @@
   "plazo_texto": null,
   "estado": "abierto",
   "dias_abierto": 67,
-  "id": "com-0067"
+  "id": "com-0077"
  },
  {
   "codigo": "SONAMI-SSU-ACT-2026-004",
@@ -813,7 +933,7 @@
   "plazo_texto": null,
   "estado": "abierto",
   "dias_abierto": 67,
-  "id": "com-0068"
+  "id": "com-0078"
  },
  {
   "codigo": "SONAMI-SSU-ACT-2026-004",
@@ -825,7 +945,7 @@
   "plazo_texto": null,
   "estado": "abierto",
   "dias_abierto": 67,
-  "id": "com-0069"
+  "id": "com-0079"
  },
  {
   "codigo": "SONAMI-SSU-ACT-2026-004",
@@ -837,6 +957,6 @@
   "plazo_texto": null,
   "estado": "abierto",
   "dias_abierto": 67,
-  "id": "com-0070"
+  "id": "com-0080"
  }
 ]

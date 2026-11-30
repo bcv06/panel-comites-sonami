@@ -2,8 +2,8 @@
  {
   "empresa": "SONAMI",
   "sigla": "CAA",
-  "sesiones": 4,
-  "asistencias": 24
+  "sesiones": 5,
+  "asistencias": 30
  },
  {
   "empresa": "Sin dato",
@@ -14,14 +14,20 @@
  {
   "empresa": "SQM",
   "sigla": "CAA",
-  "sesiones": 3,
-  "asistencias": 5
+  "sesiones": 4,
+  "asistencias": 6
  },
  {
   "empresa": "Sin dato",
   "sigla": "SSU",
   "sesiones": 1,
   "asistencias": 5
+ },
+ {
+  "empresa": "Capstone Copper",
+  "sigla": "CAA",
+  "sesiones": 4,
+  "asistencias": 4
  },
  {
   "empresa": "EY",
@@ -42,7 +48,7 @@
   "asistencias": 3
  },
  {
-  "empresa": "Capstone Copper",
+  "empresa": "Cemin",
   "sigla": "CAA",
   "sesiones": 3,
   "asistencias": 3
@@ -79,12 +85,6 @@
  },
  {
   "empresa": "Antofagasta Minerals",
-  "sigla": "CAA",
-  "sesiones": 2,
-  "asistencias": 2
- },
- {
-  "empresa": "Cemin",
   "sigla": "CAA",
   "sesiones": 2,
   "asistencias": 2
@@ -271,6 +271,12 @@
  },
  {
   "empresa": "Fénix Gold",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Fénix Gold",
   "sigla": "SSU",
   "sesiones": 1,
   "asistencias": 1
@@ -301,6 +307,12 @@
  },
  {
   "empresa": "La Patagua",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "Lundin Mining",
   "sigla": "CAA",
   "sesiones": 1,
   "asistencias": 1
@@ -367,6 +379,12 @@
  },
  {
   "empresa": "Richinto",
+  "sigla": "CAA",
+  "sesiones": 1,
+  "asistencias": 1
+ },
+ {
+  "empresa": "SCM Carola",
   "sigla": "CAA",
   "sesiones": 1,
   "asistencias": 1

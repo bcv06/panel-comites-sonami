@@ -38,7 +38,7 @@
   "estado": "",
   "url": "https://sbap.gob.cl/sala-de-prensa/noticias-y-comunicados/detalle/2026/11/26/informar--dialogar-y-coordinar--servicio-se-reune-con-funcionarios-publicos-de-magallanes",
   "comites": "CAA, SSU",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "6c96f6fa23b7"
  },
  {
@@ -66,7 +66,7 @@
   "estado": "Consulta indígena terminada; EIA en evaluación",
   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/25/44608/01/2906946.pdf",
   "comites": "CAA, SSG",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "49e1b9af3c88"
  },
  {
@@ -108,7 +108,7 @@
   "estado": "Segundo trámite (Cámara) · primer informe Comisión de Medio Ambiente · urgencia suma vigente",
   "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=16552-12",
   "comites": "CAA, SSU",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "d74f92646a16"
  },
  {
@@ -136,7 +136,7 @@
   "estado": "Información pública abierta",
   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/24/44607/01/2906778.pdf",
   "comites": "CAA, SSU",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "48676f394f61"
  },
  {
@@ -150,7 +150,7 @@
   "estado": "",
   "url": "https://mma.gob.cl/ministra-toledo-por-cop31-resultados-globales-fueron-insuficientes-pero-destaca-avances-concretos-de-chile/",
   "comites": "CAA",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "2b4a9d8cf484"
  },
  {
@@ -164,7 +164,7 @@
   "estado": "",
   "url": "https://mma.gob.cl/ministra-toledo-por-cop31-resultados-globales-fueron-insuficientes-pero-destaca-avances-concretos-de-chile/",
   "comites": "CAA",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "2b4a9d8cf484"
  },
  {
@@ -178,7 +178,7 @@
   "estado": "Acuerdo adoptado; falta el decreto",
   "url": "https://mma.gob.cl/wp-content/uploads/2026/10/Acuerdo-10-CMS-CC.pdf",
   "comites": "CAA, CMM, SSU",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "79b6f6bc14c0"
  },
  {
@@ -192,7 +192,7 @@
   "estado": "Acuerdo adoptado; falta el decreto",
   "url": "https://mma.gob.cl/wp-content/uploads/2026/10/Acuerdo-10-CMS-CC.pdf",
   "comites": "CAA",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "79b6f6bc14c0"
  },
  {
@@ -248,7 +248,7 @@
   "estado": "Cargos formulados; PdC Talabre aprobado (procedimiento suspendido)",
   "url": "https://portal.sma.gob.cl/index.php/calama-sma-formula-cargos-contra-codelco-ministro-hales-por-incumplimientos-en-control-de-emisiones/",
   "comites": "CAA, SSG",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "871bf3d7815f"
  },
  {
@@ -276,7 +276,7 @@
   "estado": "Segundo trámite constitucional, Cámara de Diputados",
   "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=16552-12",
   "comites": "CAA, SSU",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "4f219eb0ee32"
  },
  {
@@ -318,7 +318,7 @@
   "estado": "Sesión celebrada",
   "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=asistencia_sesion&idcomision=196&idsesion=23216&idpunto=30485&sesion=16/11/2026",
   "comites": "CAA, CMM, SSG",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "c4852355fb2f"
  },
  {
@@ -332,7 +332,7 @@
   "estado": "Invalidación parcial publicada",
   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/01/2899685.pdf",
   "comites": "CAA, CMM, SSU",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "2b1ffaf78ad3"
  },
  {
@@ -346,7 +346,7 @@
   "estado": "Invalidación parcial publicada",
   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/01/2899685.pdf",
   "comites": "CAA",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "2b1ffaf78ad3"
  },
  {
@@ -360,7 +360,7 @@
   "estado": "Invalidación parcial publicada",
   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/01/2899685.pdf",
   "comites": "CAA, SSU",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "2b1ffaf78ad3"
  },
  {
@@ -374,7 +374,7 @@
   "estado": "Invalidación parcial publicada",
   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/01/2899685.pdf",
   "comites": "CAA, SSU",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "2b1ffaf78ad3"
  },
  {
@@ -388,7 +388,7 @@
   "estado": "Participación ciudadana en curso",
   "url": "https://dga.mop.gob.cl/talleres-de-participacion-ciudadana-en-socaire-camar-y-peine-para-perh-de-cuenca-del-salar-de-atacama/",
   "comites": "CAA",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "161879220288"
  },
  {
@@ -416,7 +416,7 @@
   "estado": "Calendario aprobado",
   "url": "https://sbap.gob.cl/sala-de-prensa/noticias-y-comunicados/detalle/2026/11/11/mesa-nacional-acuerda-plazos-y-responsables-para-los-decretos-que-concretarán-el-traspaso-de-áreas-protegidas",
   "comites": "CAA, SSU",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "cccf954cf6b2"
  },
  {
@@ -486,7 +486,7 @@
   "estado": "Resolución dictada; autorizaciones en etapa final",
   "url": "https://mma.gob.cl/chile-avanza-en-la-implementacion-de-los-mercados-de-carbono-con-nuevas-reglas-y-acuerdos-de-cooperacion-internacional/",
   "comites": "CAA",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "4e29a38e5007"
  },
  {
@@ -514,7 +514,7 @@
   "estado": "Fiscalización en curso",
   "url": "https://portal.sma.gob.cl/index.php/sma-requiere-informacion-a-la-division-andina-de-codelco-e-inicia-fiscalizacion-en-terreno-tras-incidente-con-relaves-en-faena-minera/",
   "comites": "CAA, SSG",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "d6b46a246807"
  },
  {
@@ -528,7 +528,7 @@
   "estado": "Fiscalización en curso",
   "url": "https://portal.sma.gob.cl/index.php/sma-requiere-informacion-a-la-division-andina-de-codelco-e-inicia-fiscalizacion-en-terreno-tras-incidente-con-relaves-en-faena-minera/",
   "comites": "CAA",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "d6b46a246807"
  },
  {
@@ -556,7 +556,7 @@
   "estado": "cerrada",
   "url": "https://www.sea.gob.cl/noticias/e-seia-incorpora-mejoras-y-precisiones-tecnicas-para-fortalecer-la-geoinformacion-en-la",
   "comites": "CAA, CMM",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "736fbfc4b8d1"
  },
  {
@@ -584,7 +584,7 @@
   "estado": "Pronunciamiento con observaciones",
   "url": "https://www.monumentos.gob.cl/sites/default/files/2026-11/20261104%20Acta%20Sesi%C3%B3n%20EXT%20ENV%20F.pdf",
   "comites": "CAA, CMM",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "51a28360dbac"
  },
  {
@@ -598,7 +598,7 @@
   "estado": "Conforme",
   "url": "https://www.monumentos.gob.cl/sites/default/files/2026-11/20261104%20Acta%20Sesi%C3%B3n%20EXT%20ENV%20F.pdf",
   "comites": "CAA, CMM",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "419b50757f6a"
  },
  {
@@ -626,7 +626,7 @@
   "estado": "Pronunciamiento con observaciones",
   "url": "https://www.monumentos.gob.cl/sites/default/files/2026-11/20261104%20Acta%20Sesi%C3%B3n%20EXT%20ENV%20F.pdf",
   "comites": "CAA, CMM",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "d751562dbf10"
  },
  {
@@ -640,7 +640,7 @@
   "estado": "Pronunciamiento con observaciones",
   "url": "https://www.monumentos.gob.cl/sites/default/files/2026-11/20261104%20Acta%20Sesi%C3%B3n%20EXT%20ENV%20F.pdf",
   "comites": "CAA, CMM",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "ef8c81788617"
  },
  {
@@ -654,7 +654,7 @@
   "estado": "Presentado",
   "url": "https://sbap.gob.cl/sala-de-prensa/noticias-y-comunicados/detalle/2026/11/04/sbap-presenta-el-listado-%C3%BAnico-de-especies--herramienta-que--integra-informaci%C3%B3n-de-las-principales-bases-de-datos-de-especies-del-pa%C3%ADs",
   "comites": "CAA, SSU",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "421f3ca00b7d"
  },
  {
@@ -696,7 +696,7 @@
   "estado": "Reclamación rechazada; RCA se mantiene",
   "url": "https://1ta.cl/primer-tribunal-ambiental-resuelve-reclamacion-interpuesta-por-junta-de-vecinos-el-molle-contra-proyecto-minero-arqueros/",
   "comites": "CAA, SSG",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "89be72939f7b"
  },
  {
@@ -738,7 +738,7 @@
   "estado": "En estudio; medidas para mejor resolver",
   "url": "https://1ta.cl/primer-tribunal-ambiental-escucha-alegatos-en-reclamaciones-de-sindicatos-contra-la-aprobacion-de-modificaciones-operacionales-de-la-minera-escondida/",
   "comites": "CAA",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "1b5a2efd6e6a"
  },
  {
@@ -780,7 +780,7 @@
   "estado": "Listado publicado",
   "url": "https://mma.gob.cl/ministerio-del-medio-ambiente-publica-listado-de-establecimientos-obligados-a-reportar-sus-emisiones/",
   "comites": "CAA",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "afaee4b365c0"
  },
  {
@@ -794,7 +794,7 @@
   "estado": "Planes presentados; traspaso previsto el 01-03-2027",
   "url": "https://sbap.gob.cl/sala-de-prensa/noticias-y-comunicados/detalle/2026/10/29/servicio-y-conaf-presentan-planes-de-continuidad-operacional-en-todo-el-pa%C3%ADs-para-la-integraci%C3%B3n-de-las-%C3%A1reas-protegidas",
   "comites": "CAA, SSU",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "953a0cbaef1b"
  },
  {
@@ -850,7 +850,7 @@
   "estado": "Primer trámite (Senado), primer informe de la Comisión de Medio Ambiente",
   "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18832-12",
   "comites": "CAA, SSU",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "fd8f2c0a071d"
  },
  {
@@ -864,7 +864,7 @@
   "estado": "Acuerdo firmado",
   "url": "https://mma.gob.cl/cop17-chile-y-banco-interamericano-de-desarrollo-firman-acuerdo-para-disenar-fondo-patrimonial-que-fortalecera-proteccion-de-areas-protegidas/",
   "comites": "CAA, SSU",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "8c645d4668dc"
  },
  {
@@ -878,7 +878,7 @@
   "estado": "Acuerdo favorable; decreto pendiente",
   "url": "https://www.monumentos.gob.cl/documentos/actas/acta-sesion-ordinaria-miercoles-28-de-octubre-2026",
   "comites": "CAA, CMM",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "39a9286d2cd2"
  },
  {
@@ -892,7 +892,7 @@
   "estado": "Segundo trámite constitucional (Cámara), urgencia simple",
   "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=16552-12",
   "comites": "CAA, SSU",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "b80892e10a5b"
  },
  {
@@ -906,7 +906,7 @@
   "estado": "En investigación",
   "url": "https://www.monumentos.gob.cl/sites/default/files/2026-10/20260930%20Acta%20Sesi%C3%B3n%20EXT%20ENV%20F.pdf",
   "comites": "CAA, CMM",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "608005634550"
  },
  {
@@ -920,7 +920,7 @@
   "estado": "cerrada",
   "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=citacionesComision&tipo_consulta=2",
   "comites": "CAA, CMM, SSG",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "468007f6d51d"
  },
  {
@@ -948,7 +948,7 @@
   "estado": "Oficio enviado",
   "url": "https://www.camara.cl/verDoc.aspx?prmID=283669&prmTipo=DOCUMENTOOFICIOCOMISION",
   "comites": "CAA, SSG",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "18f70d3616e7"
  },
  {
@@ -1004,7 +1004,7 @@
   "estado": "",
   "url": "https://www.sea.gob.cl/noticias/sea-antofagasta-director-regional-destaca-evaluacion-de-proyectos-por-mas-de-us28-mil",
   "comites": "CAA",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "fec9495d7e14"
  },
  {
@@ -1074,7 +1074,7 @@
   "estado": "Sesión celebrada",
   "url": "https://www.camara.cl/legislacion/comisiones/resultado_detalle.aspx?prmId=4892&prmIdSesion=82318",
   "comites": "CAA",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "622e73d85583"
  },
  {
@@ -1088,7 +1088,7 @@
   "estado": "RCA favorable; abierto plazo de reclamación PAC",
   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/20/44578/01/2887225.pdf",
   "comites": "CAA, SSU",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "f0dcadd5bf5d"
  },
  {
@@ -1102,7 +1102,7 @@
   "estado": "cerrada",
   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/20/44578/01/2884946.pdf",
   "comites": "CAA, SSU",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "aac93be9dbd2"
  },
  {
@@ -1144,7 +1144,7 @@
   "estado": "cerrada",
   "url": "https://www.camara.cl/legislacion/comisiones/resultado_detalle.aspx?prmId=4909&prmIdSesion=82317",
   "comites": "CAA, CMM, SSG",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "7d7e7103d4b8"
  },
  {
@@ -1158,7 +1158,7 @@
   "estado": "cerrada",
   "url": "https://www.camara.cl/legislacion/comisiones/resultado_detalle.aspx?prmId=4909&prmIdSesion=82317",
   "comites": "CAA",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "7d7e7103d4b8"
  },
  {
@@ -1186,7 +1186,7 @@
   "estado": "cerrada",
   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576/01/2888180.pdf",
   "comites": "CAA, CMM, SSU",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "7def7221f832"
  },
  {
@@ -1200,7 +1200,7 @@
   "estado": "cerrada",
   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576/01/2888180.pdf",
   "comites": "CAA, SSU",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "7def7221f832"
  },
  {
@@ -1214,7 +1214,7 @@
   "estado": "Publicado",
   "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18216-05",
   "comites": "CAA, CMM",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "58fefc6107d1"
  },
  {
@@ -1256,7 +1256,7 @@
   "estado": "",
   "url": "https://portal.sma.gob.cl/index.php/sma-extiende-advertencia-a-267-unidades-fiscalizables-mineras-para-reforzar-medidas-preventivas-ante-el-desierto-florido/",
   "comites": "CAA, SSU",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "bd572cd977e5"
  },
  {
@@ -1284,7 +1284,7 @@
   "estado": "",
   "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18216-05",
   "comites": "CAA, CMM",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "fa16ea9bf45e"
  },
  {
@@ -1312,7 +1312,7 @@
   "estado": "",
   "url": "https://www.senado.cl/comunicaciones/noticias/senado-aprueba-reforma-al-codigo-de-mineria-y-proyecto-avanza-su-tercer",
   "comites": "CAA, CMM",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "5c9db40e1842"
  },
  {
@@ -1326,7 +1326,7 @@
   "estado": "",
   "url": "https://www.camara.cl/legislacion/comisiones/resultado_detalle.aspx?prmId=4892&prmIdSesion=82270",
   "comites": "CAA, CMM, SSG",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "772a70590f3e"
  },
  {
@@ -1410,7 +1410,7 @@
   "estado": "",
   "url": "https://www.camara.cl/verDoc.aspx?prmID=282757&prmTipo=DOCUMENTO_COMISIONSESIONACTA",
   "comites": "CAA, CMM, SSG",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "bb00a3571797"
  },
  {
@@ -1424,7 +1424,7 @@
   "estado": "cerrada",
   "url": "https://www.camara.cl/verDoc.aspx?prmID=282757&prmTipo=DOCUMENTO_COMISIONSESIONACTA",
   "comites": "CAA, CMM, SSG",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "196cc1dacc07"
  },
  {
@@ -1466,7 +1466,7 @@
   "estado": "",
   "url": "https://www.senado.cl/actividad-legislativa/comisiones/196/23086",
   "comites": "CAA, CMM, SSG",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "f142d094c573"
  },
  {
@@ -1522,7 +1522,7 @@
   "estado": "",
   "url": "https://www.camara.cl/legislacion/comisiones/resultados.aspx?prmID=1719",
   "comites": "CAA, CMM, SSG",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "a743f123d14f"
  },
  {
@@ -1578,7 +1578,7 @@
   "estado": "",
   "url": "https://www.camara.cl/verDoc.aspx?prmTipo=DOCUMENTOOFICIOCOMISION&prmID=281597",
   "comites": "CAA, CMM, SSG",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "a64c844222ea"
  },
  {
@@ -1606,7 +1606,7 @@
   "estado": "",
   "url": "https://www.senado.cl/actividad-legislativa/comisiones/196/23037",
   "comites": "CAA, CMM, SSG",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "0daf853ef89a"
  },
  {
@@ -1648,7 +1648,7 @@
   "estado": "",
   "url": "https://www.camara.cl/verDoc.aspx?prmTipo=DOCUMENTOOFICIOCOMISION&prmID=280956",
   "comites": "CAA, CMM",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "f136ec3ee3d5"
  },
  {
@@ -1802,7 +1802,7 @@
   "estado": "",
   "url": "https://www.camara.cl/verDoc.aspx?prmTipo=DOCUMENTOOFICIOCOMISION&prmID=279896",
   "comites": "CAA, CMM, SSG",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "94378b7bc0d2"
  },
  {
@@ -1858,7 +1858,7 @@
   "estado": "cerrada",
   "url": "https://www.senado.cl/actividad-legislativa/comisiones/196/22962",
   "comites": "CAA, CMM, SSG",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "403ed540ac6b"
  },
  {
@@ -1872,7 +1872,7 @@
   "estado": "cerrada",
   "url": "https://www.senado.cl/actividad-legislativa/comisiones/196/22962",
   "comites": "CAA, CMM",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "403ed540ac6b"
  },
  {
@@ -2026,7 +2026,7 @@
   "estado": "cerrada",
   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/08/28/44536/01/2862367.pdf",
   "comites": "CAA, CMM",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "df5512b0200b"
  },
  {
@@ -2180,7 +2180,7 @@
   "estado": "",
   "url": "https://www.senado.cl/actividad-legislativa/comisiones/196/22888",
   "comites": "CAA, CMM, SSG",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "afd85b0c0950"
  },
  {

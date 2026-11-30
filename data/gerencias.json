@@ -1,9 +1,9 @@
 [
  {
   "gerencia": "SONAMI (sin asignar)",
-  "presencias": 6,
-  "compromisos": 31,
-  "abiertos": 31,
+  "presencias": 8,
+  "compromisos": 33,
+  "abiertos": 33,
   "vencidos": 4,
   "comites": "CAA, CMM, SSG, SSU",
   "n_comites": 4
@@ -19,16 +19,16 @@
  },
  {
   "gerencia": "Medio Ambiente",
-  "presencias": 7,
-  "compromisos": 3,
-  "abiertos": 3,
+  "presencias": 8,
+  "compromisos": 9,
+  "abiertos": 9,
   "vencidos": 0,
   "comites": "CAA, SSU",
   "n_comites": 2
  },
  {
   "gerencia": "Legal y Compliance",
-  "presencias": 8,
+  "presencias": 9,
   "compromisos": 2,
   "abiertos": 2,
   "vencidos": 0,
@@ -37,7 +37,7 @@
  },
  {
   "gerencia": "Pequeña Minería",
-  "presencias": 4,
+  "presencias": 6,
   "compromisos": 2,
   "abiertos": 2,
   "vencidos": 0,

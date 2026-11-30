@@ -4,17 +4,17 @@
   "comite": "Comité de Asuntos Medioambientales",
   "gerencia": "Medio Ambiente",
   "cadencia": 31,
-  "sesiones": 4,
-  "ultima": "2026-10-08",
-  "dias": 53,
-  "semaforo": "atrasado",
+  "sesiones": 5,
+  "ultima": "2026-11-26",
+  "dias": 4,
+  "semaforo": "al día",
   "asistencia_prom": 21.5,
-  "temas": 42,
-  "abiertos": 35,
+  "temas": 54,
+  "abiertos": 45,
   "vencidos": 7,
-  "borradores": 4,
+  "borradores": 5,
   "duplicados": 15,
-  "conexiones": 12
+  "conexiones": 14
  },
  {
   "sigla": "SSU",
@@ -65,7 +65,7 @@
   "vencidos": 0,
   "borradores": 0,
   "duplicados": 0,
-  "conexiones": 0
+  "conexiones": 1
  },
  {
   "sigla": "CMM",
