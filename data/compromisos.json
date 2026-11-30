@@ -8,7 +8,7 @@
   "plazo": "2026-07-08",
   "plazo_texto": "Hasta el 08 de julio",
   "estado": "vencido",
-  "dias_abierto": 129,
+  "dias_abierto": 150,
   "id": "com-0001"
  },
  {
@@ -20,7 +20,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 129,
+  "dias_abierto": 150,
   "id": "com-0002"
  },
  {
@@ -32,7 +32,7 @@
   "plazo": "2026-07-10",
   "plazo_texto": "Antes del 10 de julio",
   "estado": "vencido",
-  "dias_abierto": 129,
+  "dias_abierto": 150,
   "id": "com-0003"
  },
  {
@@ -44,7 +44,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 129,
+  "dias_abierto": 150,
   "id": "com-0004"
  },
  {
@@ -56,7 +56,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 129,
+  "dias_abierto": 150,
   "id": "com-0005"
  },
  {
@@ -68,7 +68,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 129,
+  "dias_abierto": 150,
   "id": "com-0006"
  },
  {
@@ -80,7 +80,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 129,
+  "dias_abierto": 150,
   "id": "com-0007"
  },
  {
@@ -92,7 +92,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 129,
+  "dias_abierto": 150,
   "id": "com-0008"
  },
  {
@@ -104,7 +104,7 @@
   "plazo": "2026-09-22",
   "plazo_texto": "Hasta el 22 de septiembre",
   "estado": "vencido",
-  "dias_abierto": 94,
+  "dias_abierto": 115,
   "id": "com-0009"
  },
  {
@@ -116,7 +116,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 94,
+  "dias_abierto": 115,
   "id": "com-0010"
  },
  {
@@ -128,7 +128,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 94,
+  "dias_abierto": 115,
   "id": "com-0011"
  },
  {
@@ -140,7 +140,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 94,
+  "dias_abierto": 115,
   "id": "com-0012"
  },
  {
@@ -152,7 +152,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 94,
+  "dias_abierto": 115,
   "id": "com-0013"
  },
  {
@@ -164,7 +164,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 56,
+  "dias_abierto": 77,
   "id": "com-0014"
  },
  {
@@ -176,7 +176,7 @@
   "plazo": "2026-09-18",
   "plazo_texto": "Antes de la fecha límite (este viernes)",
   "estado": "vencido",
-  "dias_abierto": 56,
+  "dias_abierto": 77,
   "id": "com-0015"
  },
  {
@@ -188,7 +188,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 56,
+  "dias_abierto": 77,
   "id": "com-0016"
  },
  {
@@ -200,7 +200,7 @@
   "plazo": "2026-09-15",
   "plazo_texto": "Primera sesión el martes 15 de septiembre a las 11:00",
   "estado": "vencido",
-  "dias_abierto": 56,
+  "dias_abierto": 77,
   "id": "com-0017"
  },
  {
@@ -212,7 +212,7 @@
   "plazo": null,
   "plazo_texto": "Próxima sesión",
   "estado": "abierto",
-  "dias_abierto": 56,
+  "dias_abierto": 77,
   "id": "com-0018"
  },
  {
@@ -224,7 +224,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 56,
+  "dias_abierto": 77,
   "id": "com-0019"
  },
  {
@@ -236,7 +236,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 56,
+  "dias_abierto": 77,
   "id": "com-0020"
  },
  {
@@ -248,7 +248,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 32,
+  "dias_abierto": 53,
   "id": "com-0021"
  },
  {
@@ -260,7 +260,7 @@
   "plazo": "2026-10-19",
   "plazo_texto": "Antes del 22 de octubre (Norma Lumínica) y 19 de octubre (Norma MP10)",
   "estado": "vencido",
-  "dias_abierto": 32,
+  "dias_abierto": 53,
   "id": "com-0022"
  },
  {
@@ -272,7 +272,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 32,
+  "dias_abierto": 53,
   "id": "com-0023"
  },
  {
@@ -284,7 +284,7 @@
   "plazo": "2026-11-08",
   "plazo_texto": "Un mes (para evaluar avance de CPC)",
   "estado": "vencido",
-  "dias_abierto": 32,
+  "dias_abierto": 53,
   "id": "com-0024"
  },
  {
@@ -296,7 +296,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 32,
+  "dias_abierto": 53,
   "id": "com-0025"
  },
  {
@@ -308,7 +308,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 32,
+  "dias_abierto": 53,
   "id": "com-0026"
  },
  {
@@ -320,7 +320,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 32,
+  "dias_abierto": 53,
   "id": "com-0027"
  },
  {
@@ -332,7 +332,7 @@
   "plazo": null,
   "plazo_texto": "Próximo Comité Legal",
   "estado": "abierto",
-  "dias_abierto": 32,
+  "dias_abierto": 53,
   "id": "com-0028"
  },
  {
@@ -344,7 +344,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 32,
+  "dias_abierto": 53,
   "id": "com-0029"
  },
  {
@@ -356,7 +356,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 32,
+  "dias_abierto": 53,
   "id": "com-0030"
  },
  {
@@ -368,7 +368,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 32,
+  "dias_abierto": 53,
   "id": "com-0031"
  },
  {
@@ -380,7 +380,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 32,
+  "dias_abierto": 53,
   "id": "com-0032"
  },
  {
@@ -392,7 +392,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 32,
+  "dias_abierto": 53,
   "id": "com-0033"
  },
  {
@@ -404,7 +404,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 32,
+  "dias_abierto": 53,
   "id": "com-0034"
  },
  {
@@ -416,7 +416,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 32,
+  "dias_abierto": 53,
   "id": "com-0035"
  },
  {
@@ -428,7 +428,7 @@
   "plazo": null,
   "plazo_texto": "Próximamente",
   "estado": "abierto",
-  "dias_abierto": 138,
+  "dias_abierto": 159,
   "id": "com-0036"
  },
  {
@@ -440,7 +440,7 @@
   "plazo": null,
   "plazo_texto": "Próximamente",
   "estado": "abierto",
-  "dias_abierto": 138,
+  "dias_abierto": 159,
   "id": "com-0037"
  },
  {
@@ -452,7 +452,7 @@
   "plazo": null,
   "plazo_texto": "Próximamente",
   "estado": "abierto",
-  "dias_abierto": 138,
+  "dias_abierto": 159,
   "id": "com-0038"
  },
  {
@@ -464,7 +464,7 @@
   "plazo": null,
   "plazo_texto": "Una vez disponible la información",
   "estado": "abierto",
-  "dias_abierto": 138,
+  "dias_abierto": 159,
   "id": "com-0039"
  },
  {
@@ -476,7 +476,7 @@
   "plazo": null,
   "plazo_texto": "Próxima sesión (si hay interés)",
   "estado": "abierto",
-  "dias_abierto": 138,
+  "dias_abierto": 159,
   "id": "com-0040"
  },
  {
@@ -488,7 +488,7 @@
   "plazo": null,
   "plazo_texto": "Próximas sesiones",
   "estado": "abierto",
-  "dias_abierto": 138,
+  "dias_abierto": 159,
   "id": "com-0041"
  },
  {
@@ -500,7 +500,7 @@
   "plazo": null,
   "plazo_texto": "Próximamente",
   "estado": "abierto",
-  "dias_abierto": 138,
+  "dias_abierto": 159,
   "id": "com-0042"
  },
  {
@@ -512,7 +512,7 @@
   "plazo": null,
   "plazo_texto": "Próximas sesiones",
   "estado": "abierto",
-  "dias_abierto": 138,
+  "dias_abierto": 159,
   "id": "com-0043"
  },
  {
@@ -524,7 +524,7 @@
   "plazo": null,
   "plazo_texto": "Próximas sesiones",
   "estado": "abierto",
-  "dias_abierto": 138,
+  "dias_abierto": 159,
   "id": "com-0044"
  },
  {
@@ -536,7 +536,7 @@
   "plazo": null,
   "plazo_texto": "Próximamente",
   "estado": "abierto",
-  "dias_abierto": 138,
+  "dias_abierto": 159,
   "id": "com-0045"
  },
  {
@@ -548,7 +548,7 @@
   "plazo": null,
   "plazo_texto": "Próximamente",
   "estado": "abierto",
-  "dias_abierto": 138,
+  "dias_abierto": 159,
   "id": "com-0046"
  },
  {
@@ -560,7 +560,7 @@
   "plazo": "2026-04-29",
   "plazo_texto": "Antes de la reunión del 29 de abril",
   "estado": "vencido",
-  "dias_abierto": 138,
+  "dias_abierto": 159,
   "id": "com-0047"
  },
  {
@@ -572,7 +572,7 @@
   "plazo": null,
   "plazo_texto": "Junio",
   "estado": "abierto",
-  "dias_abierto": 138,
+  "dias_abierto": 159,
   "id": "com-0048"
  },
  {
@@ -584,7 +584,7 @@
   "plazo": null,
   "plazo_texto": "Próximamente",
   "estado": "abierto",
-  "dias_abierto": 138,
+  "dias_abierto": 159,
   "id": "com-0049"
  },
  {
@@ -596,7 +596,7 @@
   "plazo": null,
   "plazo_texto": "Próximamente",
   "estado": "abierto",
-  "dias_abierto": 138,
+  "dias_abierto": 159,
   "id": "com-0050"
  },
  {
@@ -608,7 +608,7 @@
   "plazo": null,
   "plazo_texto": "Próximamente",
   "estado": "abierto",
-  "dias_abierto": 138,
+  "dias_abierto": 159,
   "id": "com-0051"
  },
  {
@@ -620,7 +620,7 @@
   "plazo": null,
   "plazo_texto": "En la etapa de diseño de encuestas",
   "estado": "abierto",
-  "dias_abierto": 137,
+  "dias_abierto": 158,
   "id": "com-0052"
  },
  {
@@ -632,7 +632,7 @@
   "plazo": null,
   "plazo_texto": "Lo antes posible",
   "estado": "abierto",
-  "dias_abierto": 137,
+  "dias_abierto": 158,
   "id": "com-0053"
  },
  {
@@ -644,7 +644,7 @@
   "plazo": null,
   "plazo_texto": "Lo antes posible",
   "estado": "abierto",
-  "dias_abierto": 137,
+  "dias_abierto": 158,
   "id": "com-0054"
  },
  {
@@ -656,7 +656,7 @@
   "plazo": null,
   "plazo_texto": "No especificada",
   "estado": "abierto",
-  "dias_abierto": 137,
+  "dias_abierto": 158,
   "id": "com-0055"
  },
  {
@@ -668,7 +668,7 @@
   "plazo": null,
   "plazo_texto": "No especificada",
   "estado": "abierto",
-  "dias_abierto": 137,
+  "dias_abierto": 158,
   "id": "com-0056"
  },
  {
@@ -680,7 +680,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 129,
+  "dias_abierto": 150,
   "id": "com-0057"
  },
  {
@@ -692,7 +692,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 129,
+  "dias_abierto": 150,
   "id": "com-0058"
  },
  {
@@ -704,7 +704,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 129,
+  "dias_abierto": 150,
   "id": "com-0059"
  },
  {
@@ -716,7 +716,7 @@
   "plazo": "2026-07-29",
   "plazo_texto": "Próxima sesión (29 de julio), una vez más desarrollados",
   "estado": "vencido",
-  "dias_abierto": 129,
+  "dias_abierto": 150,
   "id": "com-0060"
  },
  {
@@ -728,7 +728,7 @@
   "plazo": "2026-07-29",
   "plazo_texto": "Miércoles 29 de julio",
   "estado": "vencido",
-  "dias_abierto": 129,
+  "dias_abierto": 150,
   "id": "com-0061"
  },
  {
@@ -740,7 +740,7 @@
   "plazo": null,
   "plazo_texto": "Al menos tres semanas antes de cada sesión",
   "estado": "abierto",
-  "dias_abierto": 129,
+  "dias_abierto": 150,
   "id": "com-0062"
  },
  {
@@ -752,7 +752,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 129,
+  "dias_abierto": 150,
   "id": "com-0063"
  },
  {
@@ -764,7 +764,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 46,
+  "dias_abierto": 67,
   "id": "com-0064"
  },
  {
@@ -776,7 +776,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 46,
+  "dias_abierto": 67,
   "id": "com-0065"
  },
  {
@@ -788,7 +788,7 @@
   "plazo": null,
   "plazo_texto": "Sesión del Consejo esperada en octubre",
   "estado": "abierto",
-  "dias_abierto": 46,
+  "dias_abierto": 67,
   "id": "com-0066"
  },
  {
@@ -800,7 +800,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 46,
+  "dias_abierto": 67,
   "id": "com-0067"
  },
  {
@@ -812,7 +812,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 46,
+  "dias_abierto": 67,
   "id": "com-0068"
  },
  {
@@ -824,7 +824,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 46,
+  "dias_abierto": 67,
   "id": "com-0069"
  },
  {
@@ -836,7 +836,7 @@
   "plazo": null,
   "plazo_texto": null,
   "estado": "abierto",
-  "dias_abierto": 46,
+  "dias_abierto": 67,
   "id": "com-0070"
  }
 ]

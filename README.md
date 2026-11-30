@@ -16,7 +16,7 @@ Abrir `index.html` con doble clic no funciona: el navegador bloquea la lectura d
 
 ## Cómo se actualiza
 
-Los datos los genera cada lunes la tarea `minutas-y-panel-comites` (`consolidar.py` en `C:\dev\panel-comites`). Para llevarlos a GitHub, corre `python -I -X utf8 build_github.py` en `C:\dev\panel-comites\github_export` y sube de nuevo la carpeta `panel-comites-sonami`.
+Los datos los genera cada lunes la tarea `minutas-y-panel-comites` (`consolidar.py` en `C:\dev\panel-comites`), y la misma tarea sube esta copia con `python -I -X utf8 subir_github.py panel` (desde el 16-11-2026). Para subirla a mano, corre ese comando en `C:\dev\panel-comites`. La fecha del pie es la de los datos, no la del armado.
 
 ## Archivos
 

@@ -1,6 +1,776 @@
 [
  {
   "id": "rad-0001",
+  "concepto": "Fiscalización y sanciones (SMA)",
+  "fecha": "2026-11-30",
+  "criticidad": "critica",
+  "titulo": "Reforma a la SMA: la Comisión de Medio Ambiente del Senado votará las últimas indicaciones el 01-12",
+  "organismo": "Senado de Chile — Comisión de Medio Ambiente, Cambio Climático y Bienes Nacionales",
+  "plazo": "2026-12-01",
+  "estado": "Citada · votación de indicaciones",
+  "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=citacionesComision&tipo_consulta=2",
+  "comites": "",
+  "posterior_a_sesion": false,
+  "radar_id": "5e443ca36a66"
+ },
+ {
+  "id": "rad-0002",
+  "concepto": "Patrimonio cultural y arqueología",
+  "fecha": "2026-11-30",
+  "criticidad": "info",
+  "titulo": "CMN da conformidad al reporte de monitoreo arqueológico de Los Pelambres (PAO, sitio PTF-MLP13), con un reparo formal",
+  "organismo": "Consejo de Monumentos Nacionales",
+  "plazo": "",
+  "estado": "Conforme con observación formal (nuevo informe firmado)",
+  "url": "https://www.monumentos.gob.cl/sites/default/files/2026-11/20261104%20Acta%20Sesi%C3%B3n%20EXT%20ENV%20F.pdf",
+  "comites": "CAA, CMM",
+  "posterior_a_sesion": true,
+  "radar_id": "eb0afe5b1f15"
+ },
+ {
+  "id": "rad-0003",
+  "concepto": "SBAP, áreas protegidas y biodiversidad",
+  "fecha": "2026-11-26",
+  "criticidad": "info",
+  "titulo": "SBAP en Magallanes: 14 áreas de CONAF pasan al Servicio en marzo de 2027 y alista la primera de 14 homologaciones",
+  "organismo": "Servicio de Biodiversidad y Áreas Protegidas",
+  "plazo": "",
+  "estado": "",
+  "url": "https://sbap.gob.cl/sala-de-prensa/noticias-y-comunicados/detalle/2026/11/26/informar--dialogar-y-coordinar--servicio-se-reune-con-funcionarios-publicos-de-magallanes",
+  "comites": "CAA, SSU",
+  "posterior_a_sesion": true,
+  "radar_id": "6c96f6fa23b7"
+ },
+ {
+  "id": "rad-0004",
+  "concepto": "Pronunciamientos y proyectos en el SEA",
+  "fecha": "2026-11-25",
+  "criticidad": "alta",
+  "titulo": "SEA Atacama da por terminada la consulta indígena del EIA «Modificación Fase de Cierre Pascua Lama» con acuerdos finales",
+  "organismo": "Servicio de Evaluación Ambiental, Dirección Regional de Atacama",
+  "plazo": "",
+  "estado": "Consulta indígena terminada; EIA en evaluación",
+  "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/25/44608/01/2906946.pdf",
+  "comites": "CAA",
+  "posterior_a_sesion": true,
+  "radar_id": "49e1b9af3c88"
+ },
+ {
+  "id": "rad-0005",
+  "concepto": "Relaves y cierre de faenas",
+  "fecha": "2026-11-25",
+  "criticidad": "alta",
+  "titulo": "SEA Atacama da por terminada la consulta indígena del EIA «Modificación Fase de Cierre Pascua Lama» con acuerdos finales",
+  "organismo": "Servicio de Evaluación Ambiental, Dirección Regional de Atacama",
+  "plazo": "",
+  "estado": "Consulta indígena terminada; EIA en evaluación",
+  "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/25/44608/01/2906946.pdf",
+  "comites": "CAA, SSG",
+  "posterior_a_sesion": true,
+  "radar_id": "49e1b9af3c88"
+ },
+ {
+  "id": "rad-0006",
+  "concepto": "Consulta indígena y comunidades",
+  "fecha": "2026-11-25",
+  "criticidad": "alta",
+  "titulo": "SEA Atacama da por terminada la consulta indígena del EIA «Modificación Fase de Cierre Pascua Lama» con acuerdos finales",
+  "organismo": "Servicio de Evaluación Ambiental, Dirección Regional de Atacama",
+  "plazo": "",
+  "estado": "Consulta indígena terminada; EIA en evaluación",
+  "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/25/44608/01/2906946.pdf",
+  "comites": "",
+  "posterior_a_sesion": false,
+  "radar_id": "49e1b9af3c88"
+ },
+ {
+  "id": "rad-0007",
+  "concepto": "Pronunciamientos y proyectos en el SEA",
+  "fecha": "2026-11-24",
+  "criticidad": "critica",
+  "titulo": "Comité de Ministros cita a sesión 15 (30-11) por 3 reclamaciones PAC contra el proyecto de tierras raras de REE Uno",
+  "organismo": "Servicio de Evaluación Ambiental / Comité de Ministros",
+  "plazo": "2026-11-30",
+  "estado": "Sesión citada para el 30-11-2026; resultado pendiente",
+  "url": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2026/11/24/Citaci%C3%B3n%20CM%2015.pdf",
+  "comites": "CAA",
+  "posterior_a_sesion": true,
+  "radar_id": "5e031b863c69"
+ },
+ {
+  "id": "rad-0008",
+  "concepto": "Evaluación ambiental (Ley 19.300 y SEIA)",
+  "fecha": "2026-11-24",
+  "criticidad": "alta",
+  "titulo": "Evaluación Ambiental 2.0: el Ejecutivo sube a urgencia suma el proyecto en la Cámara",
+  "organismo": "Cámara de Diputadas y Diputados",
+  "plazo": "",
+  "estado": "Segundo trámite (Cámara) · primer informe Comisión de Medio Ambiente · urgencia suma vigente",
+  "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=16552-12",
+  "comites": "CAA, SSU",
+  "posterior_a_sesion": true,
+  "radar_id": "d74f92646a16"
+ },
+ {
+  "id": "rad-0009",
+  "concepto": "Fiscalización y sanciones (SMA)",
+  "fecha": "2026-11-24",
+  "criticidad": "alta",
+  "titulo": "Reforma a la SMA: el Ejecutivo sube a urgencia suma y el Senado abre nuevo plazo de indicaciones hasta el 27-11",
+  "organismo": "Senado de Chile",
+  "plazo": "2026-11-27",
+  "estado": "cerrada",
+  "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=16553-12",
+  "comites": "",
+  "posterior_a_sesion": false,
+  "radar_id": "f03219ba3e1f"
+ },
+ {
+  "id": "rad-0010",
+  "concepto": "SBAP, áreas protegidas y biodiversidad",
+  "fecha": "2026-11-24",
+  "criticidad": "media",
+  "titulo": "MMA abre información pública para homologar (Ley 21.600) los santuarios Horcón de Piedra, Kaikué-Lagartija y El Natri",
+  "organismo": "Ministerio del Medio Ambiente",
+  "plazo": "2026-12-16",
+  "estado": "Información pública abierta",
+  "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/24/44607/01/2906778.pdf",
+  "comites": "CAA, SSU",
+  "posterior_a_sesion": true,
+  "radar_id": "48676f394f61"
+ },
+ {
+  "id": "rad-0011",
+  "concepto": "Calidad del aire y emisiones",
+  "fecha": "2026-11-24",
+  "criticidad": "info",
+  "titulo": "COP31 cierra sin declaración de consenso; Chile adhiere al compromiso de electrificación 35×35",
+  "organismo": "Ministerio del Medio Ambiente",
+  "plazo": "",
+  "estado": "",
+  "url": "https://mma.gob.cl/ministra-toledo-por-cop31-resultados-globales-fueron-insuficientes-pero-destaca-avances-concretos-de-chile/",
+  "comites": "CAA",
+  "posterior_a_sesion": true,
+  "radar_id": "2b4a9d8cf484"
+ },
+ {
+  "id": "rad-0012",
+  "concepto": "Cambio climático",
+  "fecha": "2026-11-24",
+  "criticidad": "info",
+  "titulo": "COP31 cierra sin declaración de consenso; Chile adhiere al compromiso de electrificación 35×35",
+  "organismo": "Ministerio del Medio Ambiente",
+  "plazo": "",
+  "estado": "",
+  "url": "https://mma.gob.cl/ministra-toledo-por-cop31-resultados-globales-fueron-insuficientes-pero-destaca-avances-concretos-de-chile/",
+  "comites": "CAA",
+  "posterior_a_sesion": true,
+  "radar_id": "2b4a9d8cf484"
+ },
+ {
+  "id": "rad-0013",
+  "concepto": "Norma lumínica",
+  "fecha": "2026-11-23",
+  "criticidad": "media",
+  "titulo": "Consejo de Ministros para la Sustentabilidad adopta el Acuerdo 10/2026 sobre la modificación de la norma lumínica",
+  "organismo": "Ministerio del Medio Ambiente",
+  "plazo": "",
+  "estado": "Acuerdo adoptado; falta el decreto",
+  "url": "https://mma.gob.cl/wp-content/uploads/2026/10/Acuerdo-10-CMS-CC.pdf",
+  "comites": "CAA, CMM, SSU",
+  "posterior_a_sesion": true,
+  "radar_id": "79b6f6bc14c0"
+ },
+ {
+  "id": "rad-0014",
+  "concepto": "Calidad del aire y emisiones",
+  "fecha": "2026-11-23",
+  "criticidad": "media",
+  "titulo": "Consejo de Ministros para la Sustentabilidad adopta el Acuerdo 10/2026 sobre la modificación de la norma lumínica",
+  "organismo": "Ministerio del Medio Ambiente",
+  "plazo": "",
+  "estado": "Acuerdo adoptado; falta el decreto",
+  "url": "https://mma.gob.cl/wp-content/uploads/2026/10/Acuerdo-10-CMS-CC.pdf",
+  "comites": "CAA",
+  "posterior_a_sesion": true,
+  "radar_id": "79b6f6bc14c0"
+ },
+ {
+  "id": "rad-0015",
+  "concepto": "Pronunciamientos y proyectos en el SEA",
+  "fecha": "2026-11-23",
+  "criticidad": "media",
+  "titulo": "Consejo de Ministros para la Sustentabilidad adopta el Acuerdo 10/2026 sobre la modificación de la norma lumínica",
+  "organismo": "Ministerio del Medio Ambiente",
+  "plazo": "",
+  "estado": "Acuerdo adoptado; falta el decreto",
+  "url": "https://mma.gob.cl/wp-content/uploads/2026/10/Acuerdo-10-CMS-CC.pdf",
+  "comites": "CAA",
+  "posterior_a_sesion": true,
+  "radar_id": "79b6f6bc14c0"
+ },
+ {
+  "id": "rad-0016",
+  "concepto": "Fiscalización y sanciones (SMA)",
+  "fecha": "2026-11-23",
+  "criticidad": "media",
+  "titulo": "Reforma a la SMA: Comisión de Medio Ambiente del Senado sigue el estudio el 23-11 con la ministra y el superintendente",
+  "organismo": "Senado",
+  "plazo": "2026-11-23",
+  "estado": "cerrada",
+  "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=citacionesComision&tipo_consulta=2",
+  "comites": "",
+  "posterior_a_sesion": false,
+  "radar_id": "e2d8b8d8a5dd"
+ },
+ {
+  "id": "rad-0017",
+  "concepto": "Consulta indígena y comunidades",
+  "fecha": "2026-11-23",
+  "criticidad": "media",
+  "titulo": "SEA presenta al COSOC un plan 2026-2030 para reducir en 30% los tiempos de evaluación ambiental",
+  "organismo": "Servicio de Evaluación Ambiental",
+  "plazo": "",
+  "estado": "Plan presentado al COSOC",
+  "url": "https://www.sea.gob.cl/noticias/director-ejecutivo-del-sea-presenta-plan-de-excelencia-tecnica-institucional-al-cosoc",
+  "comites": "",
+  "posterior_a_sesion": false,
+  "radar_id": "44c8beb2d40d"
+ },
+ {
+  "id": "rad-0018",
+  "concepto": "Relaves y cierre de faenas",
+  "fecha": "2026-11-19",
+  "criticidad": "critica",
+  "titulo": "SMA formula dos cargos graves a Codelco Ministro Hales por polvo y aprueba PdC de $66.915 MM por el tranque Talabre",
+  "organismo": "Superintendencia del Medio Ambiente",
+  "plazo": "",
+  "estado": "Cargos formulados; PdC Talabre aprobado (procedimiento suspendido)",
+  "url": "https://portal.sma.gob.cl/index.php/calama-sma-formula-cargos-contra-codelco-ministro-hales-por-incumplimientos-en-control-de-emisiones/",
+  "comites": "CAA, SSG",
+  "posterior_a_sesion": true,
+  "radar_id": "871bf3d7815f"
+ },
+ {
+  "id": "rad-0019",
+  "concepto": "Fiscalización y sanciones (SMA)",
+  "fecha": "2026-11-19",
+  "criticidad": "critica",
+  "titulo": "SMA formula dos cargos graves a Codelco Ministro Hales por polvo y aprueba PdC de $66.915 MM por el tranque Talabre",
+  "organismo": "Superintendencia del Medio Ambiente",
+  "plazo": "",
+  "estado": "Cargos formulados; PdC Talabre aprobado (procedimiento suspendido)",
+  "url": "https://portal.sma.gob.cl/index.php/calama-sma-formula-cargos-contra-codelco-ministro-hales-por-incumplimientos-en-control-de-emisiones/",
+  "comites": "",
+  "posterior_a_sesion": false,
+  "radar_id": "871bf3d7815f"
+ },
+ {
+  "id": "rad-0020",
+  "concepto": "Evaluación ambiental (Ley 19.300 y SEIA)",
+  "fecha": "2026-11-18",
+  "criticidad": "alta",
+  "titulo": "Evaluación Ambiental 2.0: el Ejecutivo cambia sus indicaciones sobre reclamaciones de RCA, guías del SEA y vigencia",
+  "organismo": "Presidencia de la República / Cámara de Diputados",
+  "plazo": "",
+  "estado": "Segundo trámite constitucional, Cámara de Diputados",
+  "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=16552-12",
+  "comites": "CAA, SSU",
+  "posterior_a_sesion": true,
+  "radar_id": "4f219eb0ee32"
+ },
+ {
+  "id": "rad-0021",
+  "concepto": "Pronunciamientos y proyectos en el SEA",
+  "fecha": "2026-11-18",
+  "criticidad": "alta",
+  "titulo": "Evaluación Ambiental 2.0: el Ejecutivo cambia sus indicaciones sobre reclamaciones de RCA, guías del SEA y vigencia",
+  "organismo": "Presidencia de la República / Cámara de Diputados",
+  "plazo": "",
+  "estado": "Segundo trámite constitucional, Cámara de Diputados",
+  "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=16552-12",
+  "comites": "CAA",
+  "posterior_a_sesion": true,
+  "radar_id": "4f219eb0ee32"
+ },
+ {
+  "id": "rad-0022",
+  "concepto": "Fiscalización y sanciones (SMA)",
+  "fecha": "2026-11-18",
+  "criticidad": "alta",
+  "titulo": "Evaluación Ambiental 2.0: el Ejecutivo cambia sus indicaciones sobre reclamaciones de RCA, guías del SEA y vigencia",
+  "organismo": "Presidencia de la República / Cámara de Diputados",
+  "plazo": "",
+  "estado": "Segundo trámite constitucional, Cámara de Diputados",
+  "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=16552-12",
+  "comites": "",
+  "posterior_a_sesion": false,
+  "radar_id": "4f219eb0ee32"
+ },
+ {
+  "id": "rad-0023",
+  "concepto": "Seguridad minera y Sernageomin",
+  "fecha": "2026-11-16",
+  "criticidad": "media",
+  "titulo": "Senado analiza la Política Nacional de Salud y Seguridad en la Minería con Sernageomin, la DT, el ISL y confederaciones",
+  "organismo": "Senado",
+  "plazo": "",
+  "estado": "Sesión celebrada",
+  "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=asistencia_sesion&idcomision=196&idsesion=23216&idpunto=30485&sesion=16/11/2026",
+  "comites": "CAA, CMM, SSG",
+  "posterior_a_sesion": true,
+  "radar_id": "c4852355fb2f"
+ },
+ {
+  "id": "rad-0024",
+  "concepto": "Norma lumínica",
+  "fecha": "2026-11-13",
+  "criticidad": "alta",
+  "titulo": "MMA invalida en parte las zonas de nidificación de golondrinas de mar solo para efectos de la norma lumínica",
+  "organismo": "Ministerio del Medio Ambiente",
+  "plazo": "",
+  "estado": "Invalidación parcial publicada",
+  "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/01/2899685.pdf",
+  "comites": "CAA, CMM, SSU",
+  "posterior_a_sesion": true,
+  "radar_id": "2b1ffaf78ad3"
+ },
+ {
+  "id": "rad-0025",
+  "concepto": "Calidad del aire y emisiones",
+  "fecha": "2026-11-13",
+  "criticidad": "alta",
+  "titulo": "MMA invalida en parte las zonas de nidificación de golondrinas de mar solo para efectos de la norma lumínica",
+  "organismo": "Ministerio del Medio Ambiente",
+  "plazo": "",
+  "estado": "Invalidación parcial publicada",
+  "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/01/2899685.pdf",
+  "comites": "CAA",
+  "posterior_a_sesion": true,
+  "radar_id": "2b1ffaf78ad3"
+ },
+ {
+  "id": "rad-0026",
+  "concepto": "SBAP, áreas protegidas y biodiversidad",
+  "fecha": "2026-11-13",
+  "criticidad": "alta",
+  "titulo": "MMA invalida en parte las zonas de nidificación de golondrinas de mar solo para efectos de la norma lumínica",
+  "organismo": "Ministerio del Medio Ambiente",
+  "plazo": "",
+  "estado": "Invalidación parcial publicada",
+  "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/01/2899685.pdf",
+  "comites": "CAA, SSU",
+  "posterior_a_sesion": true,
+  "radar_id": "2b1ffaf78ad3"
+ },
+ {
+  "id": "rad-0027",
+  "concepto": "Evaluación ambiental (Ley 19.300 y SEIA)",
+  "fecha": "2026-11-13",
+  "criticidad": "alta",
+  "titulo": "MMA invalida en parte las zonas de nidificación de golondrinas de mar solo para efectos de la norma lumínica",
+  "organismo": "Ministerio del Medio Ambiente",
+  "plazo": "",
+  "estado": "Invalidación parcial publicada",
+  "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/01/2899685.pdf",
+  "comites": "CAA, SSU",
+  "posterior_a_sesion": true,
+  "radar_id": "2b1ffaf78ad3"
+ },
+ {
+  "id": "rad-0028",
+  "concepto": "Agua y recursos hídricos",
+  "fecha": "2026-11-13",
+  "criticidad": "info",
+  "titulo": "DGA convoca talleres del Plan Estratégico de Recursos Hídricos del Salar de Atacama en Socaire, Camar y Peine",
+  "organismo": "Dirección General de Aguas (MOP)",
+  "plazo": "",
+  "estado": "Participación ciudadana en curso",
+  "url": "https://dga.mop.gob.cl/talleres-de-participacion-ciudadana-en-socaire-camar-y-peine-para-perh-de-cuenca-del-salar-de-atacama/",
+  "comites": "CAA",
+  "posterior_a_sesion": true,
+  "radar_id": "161879220288"
+ },
+ {
+  "id": "rad-0029",
+  "concepto": "Litio",
+  "fecha": "2026-11-13",
+  "criticidad": "info",
+  "titulo": "DGA convoca talleres del Plan Estratégico de Recursos Hídricos del Salar de Atacama en Socaire, Camar y Peine",
+  "organismo": "Dirección General de Aguas (MOP)",
+  "plazo": "",
+  "estado": "Participación ciudadana en curso",
+  "url": "https://dga.mop.gob.cl/talleres-de-participacion-ciudadana-en-socaire-camar-y-peine-para-perh-de-cuenca-del-salar-de-atacama/",
+  "comites": "",
+  "posterior_a_sesion": false,
+  "radar_id": "161879220288"
+ },
+ {
+  "id": "rad-0030",
+  "concepto": "SBAP, áreas protegidas y biodiversidad",
+  "fecha": "2026-11-11",
+  "criticidad": "media",
+  "titulo": "Mesa Nacional fija plazos para los decretos de traspaso de áreas protegidas de CONAF al SBAP (1-3-2027)",
+  "organismo": "Servicio de Biodiversidad y Áreas Protegidas",
+  "plazo": "2027-03-01",
+  "estado": "Calendario aprobado",
+  "url": "https://sbap.gob.cl/sala-de-prensa/noticias-y-comunicados/detalle/2026/11/11/mesa-nacional-acuerda-plazos-y-responsables-para-los-decretos-que-concretarán-el-traspaso-de-áreas-protegidas",
+  "comites": "CAA, SSU",
+  "posterior_a_sesion": true,
+  "radar_id": "cccf954cf6b2"
+ },
+ {
+  "id": "rad-0031",
+  "concepto": "Fiscalización y sanciones (SMA)",
+  "fecha": "2026-11-10",
+  "criticidad": "critica",
+  "titulo": "2TA suspende por 30 días la RCA de la «Prospección Minera El Alto» de Minera Naveda en Alto del Carmen",
+  "organismo": "Segundo Tribunal Ambiental",
+  "plazo": "",
+  "estado": "RCA suspendida por 30 días (prorrogables)",
+  "url": "https://tribunalambiental.cl/tribunal-suspendio-por-30-del-proyecto-prospeccion-minera-el-alto/",
+  "comites": "",
+  "posterior_a_sesion": false,
+  "radar_id": "97f0d2c0d0dd"
+ },
+ {
+  "id": "rad-0032",
+  "concepto": "Consulta indígena y comunidades",
+  "fecha": "2026-11-10",
+  "criticidad": "critica",
+  "titulo": "2TA suspende por 30 días la RCA de la «Prospección Minera El Alto» de Minera Naveda en Alto del Carmen",
+  "organismo": "Segundo Tribunal Ambiental",
+  "plazo": "",
+  "estado": "RCA suspendida por 30 días (prorrogables)",
+  "url": "https://tribunalambiental.cl/tribunal-suspendio-por-30-del-proyecto-prospeccion-minera-el-alto/",
+  "comites": "",
+  "posterior_a_sesion": false,
+  "radar_id": "97f0d2c0d0dd"
+ },
+ {
+  "id": "rad-0033",
+  "concepto": "Fiscalización y sanciones (SMA)",
+  "fecha": "2026-11-10",
+  "criticidad": "alta",
+  "titulo": "Reforma a la SMA: Comisión de Medio Ambiente del Senado sigue el estudio el 10-11 con la Ministra y el Superintendente",
+  "organismo": "Senado de Chile",
+  "plazo": "2026-11-10",
+  "estado": "cerrada",
+  "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=citacionesComision&tipo_consulta=2",
+  "comites": "",
+  "posterior_a_sesion": false,
+  "radar_id": "5d486329e97b"
+ },
+ {
+  "id": "rad-0034",
+  "concepto": "Fiscalización y sanciones (SMA)",
+  "fecha": "2026-11-10",
+  "criticidad": "media",
+  "titulo": "Reforma a la SMA: el Ejecutivo renueva la urgencia simple y el Senado escucha a la ministra y al superintendente",
+  "organismo": "Senado de Chile",
+  "plazo": "",
+  "estado": "Segundo trámite (Senado), segundo informe de comisión; urgencia simple",
+  "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=16553-12",
+  "comites": "",
+  "posterior_a_sesion": false,
+  "radar_id": "cd72955bea97"
+ },
+ {
+  "id": "rad-0035",
+  "concepto": "Cambio climático",
+  "fecha": "2026-11-06",
+  "criticidad": "media",
+  "titulo": "MMA reconoce Verra, Gold Standard y ART TREES para los mercados de carbono del artículo 6 (Res. Ex. 6017/2026)",
+  "organismo": "Ministerio del Medio Ambiente",
+  "plazo": "",
+  "estado": "Resolución dictada; autorizaciones en etapa final",
+  "url": "https://mma.gob.cl/chile-avanza-en-la-implementacion-de-los-mercados-de-carbono-con-nuevas-reglas-y-acuerdos-de-cooperacion-internacional/",
+  "comites": "CAA",
+  "posterior_a_sesion": true,
+  "radar_id": "4e29a38e5007"
+ },
+ {
+  "id": "rad-0036",
+  "concepto": "Patentes y amparo minero",
+  "fecha": "2026-11-05",
+  "criticidad": "critica",
+  "titulo": "Se publica la Ley 21.853 de amparo minero: patente rebajada de 0,1 UTM/ha y pago de la patente 2026 hasta el 28-02-2027",
+  "organismo": "Ministerio de Minería",
+  "plazo": "2027-02-28",
+  "estado": "Publicada y vigente (arts. 142 bis y ter tras modificar el reglamento)",
+  "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/05/44591/01/2898425.pdf",
+  "comites": "CAA, CMM",
+  "posterior_a_sesion": true,
+  "radar_id": "e5be19eeb5ea"
+ },
+ {
+  "id": "rad-0037",
+  "concepto": "Relaves y cierre de faenas",
+  "fecha": "2026-11-05",
+  "criticidad": "critica",
+  "titulo": "SMA requiere información urgente a Codelco Andina e inicia fiscalización en terreno por derrame de relaves",
+  "organismo": "Superintendencia del Medio Ambiente",
+  "plazo": "",
+  "estado": "Fiscalización en curso",
+  "url": "https://portal.sma.gob.cl/index.php/sma-requiere-informacion-a-la-division-andina-de-codelco-e-inicia-fiscalizacion-en-terreno-tras-incidente-con-relaves-en-faena-minera/",
+  "comites": "CAA, SSG",
+  "posterior_a_sesion": true,
+  "radar_id": "d6b46a246807"
+ },
+ {
+  "id": "rad-0038",
+  "concepto": "Agua y recursos hídricos",
+  "fecha": "2026-11-05",
+  "criticidad": "critica",
+  "titulo": "SMA requiere información urgente a Codelco Andina e inicia fiscalización en terreno por derrame de relaves",
+  "organismo": "Superintendencia del Medio Ambiente",
+  "plazo": "",
+  "estado": "Fiscalización en curso",
+  "url": "https://portal.sma.gob.cl/index.php/sma-requiere-informacion-a-la-division-andina-de-codelco-e-inicia-fiscalizacion-en-terreno-tras-incidente-con-relaves-en-faena-minera/",
+  "comites": "CAA",
+  "posterior_a_sesion": true,
+  "radar_id": "d6b46a246807"
+ },
+ {
+  "id": "rad-0039",
+  "concepto": "Fiscalización y sanciones (SMA)",
+  "fecha": "2026-11-05",
+  "criticidad": "critica",
+  "titulo": "SMA requiere información urgente a Codelco Andina e inicia fiscalización en terreno por derrame de relaves",
+  "organismo": "Superintendencia del Medio Ambiente",
+  "plazo": "",
+  "estado": "Fiscalización en curso",
+  "url": "https://portal.sma.gob.cl/index.php/sma-requiere-informacion-a-la-division-andina-de-codelco-e-inicia-fiscalizacion-en-terreno-tras-incidente-con-relaves-en-faena-minera/",
+  "comites": "",
+  "posterior_a_sesion": false,
+  "radar_id": "d6b46a246807"
+ },
+ {
+  "id": "rad-0040",
+  "concepto": "Patrimonio cultural y arqueología",
+  "fecha": "2026-11-05",
+  "criticidad": "media",
+  "titulo": "e-SEIA cambia los formatos de geoinformación para los titulares desde el 09-11-2026",
+  "organismo": "Servicio de Evaluación Ambiental",
+  "plazo": "2026-11-09",
+  "estado": "cerrada",
+  "url": "https://www.sea.gob.cl/noticias/e-seia-incorpora-mejoras-y-precisiones-tecnicas-para-fortalecer-la-geoinformacion-en-la",
+  "comites": "CAA, CMM",
+  "posterior_a_sesion": true,
+  "radar_id": "736fbfc4b8d1"
+ },
+ {
+  "id": "rad-0041",
+  "concepto": "Pronunciamientos y proyectos en el SEA",
+  "fecha": "2026-11-04",
+  "criticidad": "alta",
+  "titulo": "CMN da conformidad a la Adenda complementaria de la DIA de continuidad del Proyecto Minero Sagasca (Tarapacá)",
+  "organismo": "Consejo de Monumentos Nacionales",
+  "plazo": "",
+  "estado": "Conforme",
+  "url": "https://www.monumentos.gob.cl/sites/default/files/2026-11/20261104%20Acta%20Sesi%C3%B3n%20EXT%20ENV%20F.pdf",
+  "comites": "CAA",
+  "posterior_a_sesion": true,
+  "radar_id": "419b50757f6a"
+ },
+ {
+  "id": "rad-0042",
+  "concepto": "Patrimonio cultural y arqueología",
+  "fecha": "2026-11-04",
+  "criticidad": "alta",
+  "titulo": "CMN observa la Adenda 1 del EIA «Proyecto TED: Transición hacia Extracción Directa de Litio» y pide prospección total",
+  "organismo": "Consejo de Monumentos Nacionales",
+  "plazo": "",
+  "estado": "Pronunciamiento con observaciones",
+  "url": "https://www.monumentos.gob.cl/sites/default/files/2026-11/20261104%20Acta%20Sesi%C3%B3n%20EXT%20ENV%20F.pdf",
+  "comites": "CAA, CMM",
+  "posterior_a_sesion": true,
+  "radar_id": "51a28360dbac"
+ },
+ {
+  "id": "rad-0043",
+  "concepto": "Patrimonio cultural y arqueología",
+  "fecha": "2026-11-04",
+  "criticidad": "alta",
+  "titulo": "CMN da conformidad a la Adenda complementaria de la DIA de continuidad del Proyecto Minero Sagasca (Tarapacá)",
+  "organismo": "Consejo de Monumentos Nacionales",
+  "plazo": "",
+  "estado": "Conforme",
+  "url": "https://www.monumentos.gob.cl/sites/default/files/2026-11/20261104%20Acta%20Sesi%C3%B3n%20EXT%20ENV%20F.pdf",
+  "comites": "CAA, CMM",
+  "posterior_a_sesion": true,
+  "radar_id": "419b50757f6a"
+ },
+ {
+  "id": "rad-0044",
+  "concepto": "Litio",
+  "fecha": "2026-11-04",
+  "criticidad": "alta",
+  "titulo": "CMN observa la Adenda 1 del EIA «Proyecto TED: Transición hacia Extracción Directa de Litio» y pide prospección total",
+  "organismo": "Consejo de Monumentos Nacionales",
+  "plazo": "",
+  "estado": "Pronunciamiento con observaciones",
+  "url": "https://www.monumentos.gob.cl/sites/default/files/2026-11/20261104%20Acta%20Sesi%C3%B3n%20EXT%20ENV%20F.pdf",
+  "comites": "",
+  "posterior_a_sesion": false,
+  "radar_id": "51a28360dbac"
+ },
+ {
+  "id": "rad-0045",
+  "concepto": "Patrimonio cultural y arqueología",
+  "fecha": "2026-11-04",
+  "criticidad": "media",
+  "titulo": "CMN observa la Adenda complementaria del EIA de continuidad de la Mina de Yeso Romeral y la Planta San Gabriel",
+  "organismo": "Consejo de Monumentos Nacionales",
+  "plazo": "",
+  "estado": "Pronunciamiento con observaciones",
+  "url": "https://www.monumentos.gob.cl/sites/default/files/2026-11/20261104%20Acta%20Sesi%C3%B3n%20EXT%20ENV%20F.pdf",
+  "comites": "CAA, CMM",
+  "posterior_a_sesion": true,
+  "radar_id": "d751562dbf10"
+ },
+ {
+  "id": "rad-0046",
+  "concepto": "Patrimonio cultural y arqueología",
+  "fecha": "2026-11-04",
+  "criticidad": "media",
+  "titulo": "CMN pide a Minera Centinela un informe completo por un hallazgo arqueológico en obras de Sierra Gorda (RCA 267/2021)",
+  "organismo": "Consejo de Monumentos Nacionales",
+  "plazo": "",
+  "estado": "Pronunciamiento con observaciones",
+  "url": "https://www.monumentos.gob.cl/sites/default/files/2026-11/20261104%20Acta%20Sesi%C3%B3n%20EXT%20ENV%20F.pdf",
+  "comites": "CAA, CMM",
+  "posterior_a_sesion": true,
+  "radar_id": "ef8c81788617"
+ },
+ {
+  "id": "rad-0047",
+  "concepto": "SBAP, áreas protegidas y biodiversidad",
+  "fecha": "2026-11-04",
+  "criticidad": "info",
+  "titulo": "SBAP presenta el Listado Único de Especies, base del Inventario Nacional de Especies (art. 24 Ley 21.600)",
+  "organismo": "Servicio de Biodiversidad y Áreas Protegidas",
+  "plazo": "",
+  "estado": "Presentado",
+  "url": "https://sbap.gob.cl/sala-de-prensa/noticias-y-comunicados/detalle/2026/11/04/sbap-presenta-el-listado-%C3%BAnico-de-especies--herramienta-que--integra-informaci%C3%B3n-de-las-principales-bases-de-datos-de-especies-del-pa%C3%ADs",
+  "comites": "CAA, SSU",
+  "posterior_a_sesion": true,
+  "radar_id": "421f3ca00b7d"
+ },
+ {
+  "id": "rad-0048",
+  "concepto": "Fiscalización y sanciones (SMA)",
+  "fecha": "2026-11-04",
+  "criticidad": "info",
+  "titulo": "DO publica los nombramientos de Emanuel Ibarra como Superintendente del Medio Ambiente y Arturo Farías en la dirección del SEA",
+  "organismo": "Ministerio del Medio Ambiente",
+  "plazo": "",
+  "estado": "Publicados; formalizan nombramientos ya vigentes",
+  "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/04/44590/01/2894820.pdf",
+  "comites": "",
+  "posterior_a_sesion": false,
+  "radar_id": "3ee0b3509dca"
+ },
+ {
+  "id": "rad-0049",
+  "concepto": "Fiscalización y sanciones (SMA)",
+  "fecha": "2026-11-04",
+  "criticidad": "info",
+  "titulo": "SBAP presenta el Listado Único de Especies, base del Inventario Nacional de Especies (art. 24 Ley 21.600)",
+  "organismo": "Servicio de Biodiversidad y Áreas Protegidas",
+  "plazo": "",
+  "estado": "Presentado",
+  "url": "https://sbap.gob.cl/sala-de-prensa/noticias-y-comunicados/detalle/2026/11/04/sbap-presenta-el-listado-%C3%BAnico-de-especies--herramienta-que--integra-informaci%C3%B3n-de-las-principales-bases-de-datos-de-especies-del-pa%C3%ADs",
+  "comites": "",
+  "posterior_a_sesion": false,
+  "radar_id": "421f3ca00b7d"
+ },
+ {
+  "id": "rad-0050",
+  "concepto": "Relaves y cierre de faenas",
+  "fecha": "2026-11-03",
+  "criticidad": "alta",
+  "titulo": "Primer Tribunal Ambiental rechaza la reclamación de la JJVV El Molle y mantiene la RCA del Proyecto Minero Arqueros",
+  "organismo": "Primer Tribunal Ambiental",
+  "plazo": "",
+  "estado": "Reclamación rechazada; RCA se mantiene",
+  "url": "https://1ta.cl/primer-tribunal-ambiental-resuelve-reclamacion-interpuesta-por-junta-de-vecinos-el-molle-contra-proyecto-minero-arqueros/",
+  "comites": "CAA, SSG",
+  "posterior_a_sesion": true,
+  "radar_id": "89be72939f7b"
+ },
+ {
+  "id": "rad-0051",
+  "concepto": "Fiscalización y sanciones (SMA)",
+  "fecha": "2026-11-03",
+  "criticidad": "alta",
+  "titulo": "Primer Tribunal Ambiental rechaza la reclamación de la JJVV El Molle y mantiene la RCA del Proyecto Minero Arqueros",
+  "organismo": "Primer Tribunal Ambiental",
+  "plazo": "",
+  "estado": "Reclamación rechazada; RCA se mantiene",
+  "url": "https://1ta.cl/primer-tribunal-ambiental-resuelve-reclamacion-interpuesta-por-junta-de-vecinos-el-molle-contra-proyecto-minero-arqueros/",
+  "comites": "",
+  "posterior_a_sesion": false,
+  "radar_id": "89be72939f7b"
+ },
+ {
+  "id": "rad-0052",
+  "concepto": "Pronunciamientos y proyectos en el SEA",
+  "fecha": "2026-11-03",
+  "criticidad": "info",
+  "titulo": "SEA publica el acta de la sesión 13 del Comité de Ministros: seis reclamaciones pendientes por más de US$5.000 MM",
+  "organismo": "Comité de Ministros (Ley 19.300)",
+  "plazo": "",
+  "estado": "Acta firmada publicada",
+  "url": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2026/11/03/Acta-CM-Sesion-13%20FIRMADA.pdf",
+  "comites": "CAA",
+  "posterior_a_sesion": true,
+  "radar_id": "5fbe8caeb037"
+ },
+ {
+  "id": "rad-0053",
+  "concepto": "Calidad del aire y emisiones",
+  "fecha": "2026-11-02",
+  "criticidad": "alta",
+  "titulo": "1TA escucha alegatos de sindicatos contra la RCA de las modificaciones de la planta Laguna Seca de Minera Escondida",
+  "organismo": "Primer Tribunal Ambiental",
+  "plazo": "",
+  "estado": "En estudio; medidas para mejor resolver",
+  "url": "https://1ta.cl/primer-tribunal-ambiental-escucha-alegatos-en-reclamaciones-de-sindicatos-contra-la-aprobacion-de-modificaciones-operacionales-de-la-minera-escondida/",
+  "comites": "CAA",
+  "posterior_a_sesion": true,
+  "radar_id": "1b5a2efd6e6a"
+ },
+ {
+  "id": "rad-0054",
+  "concepto": "Fiscalización y sanciones (SMA)",
+  "fecha": "2026-11-02",
+  "criticidad": "alta",
+  "titulo": "1TA escucha alegatos de sindicatos contra la RCA de las modificaciones de la planta Laguna Seca de Minera Escondida",
+  "organismo": "Primer Tribunal Ambiental",
+  "plazo": "",
+  "estado": "En estudio; medidas para mejor resolver",
+  "url": "https://1ta.cl/primer-tribunal-ambiental-escucha-alegatos-en-reclamaciones-de-sindicatos-contra-la-aprobacion-de-modificaciones-operacionales-de-la-minera-escondida/",
+  "comites": "",
+  "posterior_a_sesion": false,
+  "radar_id": "1b5a2efd6e6a"
+ },
+ {
+  "id": "rad-0055",
+  "concepto": "Pronunciamientos y proyectos en el SEA",
+  "fecha": "2026-11-02",
+  "criticidad": "media",
+  "titulo": "Comité de Ministros mantiene las RCA del Parque Eólico Los Portones y del Puerto Exterior de San Antonio",
+  "organismo": "Comité de Ministros (Ley 19.300)",
+  "plazo": "",
+  "estado": "Resuelto; acta N°14 aún no publicada",
+  "url": "https://www.sea.gob.cl/noticias/comite-de-ministros-mantiene-calificacion-favorable-de-proyectos-por-us4250-millones",
+  "comites": "CAA",
+  "posterior_a_sesion": true,
+  "radar_id": "2e1fe620e48d"
+ },
+ {
+  "id": "rad-0056",
   "concepto": "Calidad del aire y emisiones",
   "fecha": "2026-10-29",
   "criticidad": "info",
@@ -14,7 +784,7 @@
   "radar_id": "afaee4b365c0"
  },
  {
-  "id": "rad-0002",
+  "id": "rad-0057",
   "concepto": "SBAP, áreas protegidas y biodiversidad",
   "fecha": "2026-10-29",
   "criticidad": "info",
@@ -28,7 +798,7 @@
   "radar_id": "953a0cbaef1b"
  },
  {
-  "id": "rad-0003",
+  "id": "rad-0058",
   "concepto": "Pronunciamientos y proyectos en el SEA",
   "fecha": "2026-10-29",
   "criticidad": "info",
@@ -42,7 +812,7 @@
   "radar_id": "da2fde7d4929"
  },
  {
-  "id": "rad-0004",
+  "id": "rad-0059",
   "concepto": "Fiscalización y sanciones (SMA)",
   "fecha": "2026-10-29",
   "criticidad": "info",
@@ -56,21 +826,21 @@
   "radar_id": "afaee4b365c0"
  },
  {
-  "id": "rad-0005",
+  "id": "rad-0060",
   "concepto": "Patentes y amparo minero",
   "fecha": "2026-10-28",
   "criticidad": "critica",
   "titulo": "Amparo minero: la Cámara aprueba las modificaciones del Senado y el proyecto se despacha al Ejecutivo",
   "organismo": "Cámara de Diputados",
   "plazo": "",
-  "estado": "Despachado al Ejecutivo; trámite de aprobación presidencial (ingreso de observaciones)",
+  "estado": "Publicado como Ley 21.853 (DO 05-11-2026)",
   "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18259-08",
   "comites": "CAA, CMM",
   "posterior_a_sesion": true,
   "radar_id": "683119715d56"
  },
  {
-  "id": "rad-0006",
+  "id": "rad-0061",
   "concepto": "Evaluación ambiental (Ley 19.300 y SEIA)",
   "fecha": "2026-10-28",
   "criticidad": "media",
@@ -84,7 +854,7 @@
   "radar_id": "fd8f2c0a071d"
  },
  {
-  "id": "rad-0007",
+  "id": "rad-0062",
   "concepto": "SBAP, áreas protegidas y biodiversidad",
   "fecha": "2026-10-28",
   "criticidad": "info",
@@ -98,7 +868,21 @@
   "radar_id": "8c645d4668dc"
  },
  {
-  "id": "rad-0008",
+  "id": "rad-0063",
+  "concepto": "Patrimonio cultural y arqueología",
+  "fecha": "2026-10-28",
+  "criticidad": "info",
+  "titulo": "CMN aprueba declarar Monumento Histórico las ex Guaneras de Mejillones (269,88 ha) y pide el decreto",
+  "organismo": "Consejo de Monumentos Nacionales",
+  "plazo": "",
+  "estado": "Acuerdo favorable; decreto pendiente",
+  "url": "https://www.monumentos.gob.cl/documentos/actas/acta-sesion-ordinaria-miercoles-28-de-octubre-2026",
+  "comites": "CAA, CMM",
+  "posterior_a_sesion": true,
+  "radar_id": "39a9286d2cd2"
+ },
+ {
+  "id": "rad-0064",
   "concepto": "Evaluación ambiental (Ley 19.300 y SEIA)",
   "fecha": "2026-10-27",
   "criticidad": "media",
@@ -112,7 +896,7 @@
   "radar_id": "b80892e10a5b"
  },
  {
-  "id": "rad-0009",
+  "id": "rad-0065",
   "concepto": "Patrimonio cultural y arqueología",
   "fecha": "2026-10-26",
   "criticidad": "media",
@@ -126,7 +910,7 @@
   "radar_id": "608005634550"
  },
  {
-  "id": "rad-0010",
+  "id": "rad-0066",
   "concepto": "Seguridad minera y Sernageomin",
   "fecha": "2026-10-26",
   "criticidad": "media",
@@ -140,21 +924,21 @@
   "radar_id": "468007f6d51d"
  },
  {
-  "id": "rad-0011",
+  "id": "rad-0067",
   "concepto": "Pronunciamientos y proyectos en el SEA",
   "fecha": "2026-10-26",
   "criticidad": "info",
   "titulo": "Comité de Ministros suspende la sesión 14 del 26-10 y la recita como extraordinaria para el 02-11",
   "organismo": "Servicio de Evaluación Ambiental – Comité de Ministros",
   "plazo": "2026-11-02",
-  "estado": "Sesión ordinaria suspendida; sesión extraordinaria citada para el 02-11",
+  "estado": "cerrada",
   "url": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2026/10/26/citaci%C3%B3n%20extraordinaria.pdf",
   "comites": "CAA",
   "posterior_a_sesion": true,
   "radar_id": "307bfab1d87c"
  },
  {
-  "id": "rad-0012",
+  "id": "rad-0068",
   "concepto": "Relaves y cierre de faenas",
   "fecha": "2026-10-23",
   "criticidad": "media",
@@ -168,7 +952,7 @@
   "radar_id": "18f70d3616e7"
  },
  {
-  "id": "rad-0013",
+  "id": "rad-0069",
   "concepto": "ENAMI",
   "fecha": "2026-10-23",
   "criticidad": "media",
@@ -182,7 +966,7 @@
   "radar_id": "18f70d3616e7"
  },
  {
-  "id": "rad-0014",
+  "id": "rad-0070",
   "concepto": "Fiscalización y sanciones (SMA)",
   "fecha": "2026-10-23",
   "criticidad": "media",
@@ -196,7 +980,7 @@
   "radar_id": "18f70d3616e7"
  },
  {
-  "id": "rad-0015",
+  "id": "rad-0071",
   "concepto": "Pronunciamientos y proyectos en el SEA",
   "fecha": "2026-10-22",
   "criticidad": "info",
@@ -210,7 +994,7 @@
   "radar_id": "fec9495d7e14"
  },
  {
-  "id": "rad-0016",
+  "id": "rad-0072",
   "concepto": "Agua y recursos hídricos",
   "fecha": "2026-10-22",
   "criticidad": "info",
@@ -224,7 +1008,7 @@
   "radar_id": "fec9495d7e14"
  },
  {
-  "id": "rad-0017",
+  "id": "rad-0073",
   "concepto": "Pronunciamientos y proyectos en el SEA",
   "fecha": "2026-10-21",
   "criticidad": "alta",
@@ -238,21 +1022,21 @@
   "radar_id": "7e419f869e3b"
  },
  {
-  "id": "rad-0018",
+  "id": "rad-0074",
   "concepto": "Patentes y amparo minero",
   "fecha": "2026-10-21",
   "criticidad": "alta",
   "titulo": "Amparo minero: la Cámara recibe las modificaciones del Senado y el Ejecutivo pone urgencia suma al tercer trámite",
   "organismo": "Cámara de Diputadas y Diputados",
   "plazo": "2026-11-05",
-  "estado": "Tercer trámite constitucional (Cámara), urgencia suma",
+  "estado": "cerrada",
   "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18259-08",
   "comites": "CAA, CMM",
   "posterior_a_sesion": true,
   "radar_id": "963c67b04fa1"
  },
  {
-  "id": "rad-0019",
+  "id": "rad-0075",
   "concepto": "Residuos y economía circular",
   "fecha": "2026-10-21",
   "criticidad": "alta",
@@ -266,7 +1050,7 @@
   "radar_id": "2ef934f050f6"
  },
  {
-  "id": "rad-0020",
+  "id": "rad-0076",
   "concepto": "Fiscalización y sanciones (SMA)",
   "fecha": "2026-10-21",
   "criticidad": "alta",
@@ -280,7 +1064,7 @@
   "radar_id": "7e419f869e3b"
  },
  {
-  "id": "rad-0021",
+  "id": "rad-0077",
   "concepto": "Calidad del aire y emisiones",
   "fecha": "2026-10-21",
   "criticidad": "media",
@@ -294,7 +1078,7 @@
   "radar_id": "622e73d85583"
  },
  {
-  "id": "rad-0022",
+  "id": "rad-0078",
   "concepto": "Evaluación ambiental (Ley 19.300 y SEIA)",
   "fecha": "2026-10-20",
   "criticidad": "alta",
@@ -308,21 +1092,21 @@
   "radar_id": "f0dcadd5bf5d"
  },
  {
-  "id": "rad-0023",
+  "id": "rad-0079",
   "concepto": "SBAP, áreas protegidas y biodiversidad",
   "fecha": "2026-10-20",
   "criticidad": "media",
   "titulo": "MMA reabre la consulta indígena para crear el Parque Nacional Cabo Froward (unas 161.315 ha) en Magallanes",
   "organismo": "Ministerio del Medio Ambiente",
   "plazo": "2026-11-18",
-  "estado": "Consulta indígena iniciada; primera reunión de planificación tentativa el 18-11",
+  "estado": "cerrada",
   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/20/44578/01/2884946.pdf",
   "comites": "CAA, SSU",
   "posterior_a_sesion": true,
   "radar_id": "aac93be9dbd2"
  },
  {
-  "id": "rad-0024",
+  "id": "rad-0080",
   "concepto": "Pronunciamientos y proyectos en el SEA",
   "fecha": "2026-10-20",
   "criticidad": "media",
@@ -336,21 +1120,21 @@
   "radar_id": "1c5bc4a23094"
  },
  {
-  "id": "rad-0025",
+  "id": "rad-0081",
   "concepto": "Consulta indígena y comunidades",
   "fecha": "2026-10-20",
   "criticidad": "media",
   "titulo": "MMA reabre la consulta indígena para crear el Parque Nacional Cabo Froward (unas 161.315 ha) en Magallanes",
   "organismo": "Ministerio del Medio Ambiente",
   "plazo": "2026-11-18",
-  "estado": "Consulta indígena iniciada; primera reunión de planificación tentativa el 18-11",
+  "estado": "cerrada",
   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/20/44578/01/2884946.pdf",
   "comites": "",
   "posterior_a_sesion": false,
   "radar_id": "aac93be9dbd2"
  },
  {
-  "id": "rad-0026",
+  "id": "rad-0082",
   "concepto": "Seguridad minera y Sernageomin",
   "fecha": "2026-10-19",
   "criticidad": "alta",
@@ -364,7 +1148,7 @@
   "radar_id": "7d7e7103d4b8"
  },
  {
-  "id": "rad-0027",
+  "id": "rad-0083",
   "concepto": "Agua y recursos hídricos",
   "fecha": "2026-10-19",
   "criticidad": "alta",
@@ -378,7 +1162,7 @@
   "radar_id": "7d7e7103d4b8"
  },
  {
-  "id": "rad-0028",
+  "id": "rad-0084",
   "concepto": "Fiscalización y sanciones (SMA)",
   "fecha": "2026-10-19",
   "criticidad": "alta",
@@ -392,7 +1176,7 @@
   "radar_id": "7d7e7103d4b8"
  },
  {
-  "id": "rad-0029",
+  "id": "rad-0085",
   "concepto": "Norma lumínica",
   "fecha": "2026-10-17",
   "criticidad": "alta",
@@ -406,7 +1190,7 @@
   "radar_id": "7def7221f832"
  },
  {
-  "id": "rad-0030",
+  "id": "rad-0086",
   "concepto": "SBAP, áreas protegidas y biodiversidad",
   "fecha": "2026-10-17",
   "criticidad": "alta",
@@ -420,7 +1204,7 @@
   "radar_id": "7def7221f832"
  },
  {
-  "id": "rad-0031",
+  "id": "rad-0087",
   "concepto": "Ley de Reconstrucción",
   "fecha": "2026-10-17",
   "criticidad": "alta",
@@ -434,7 +1218,7 @@
   "radar_id": "58fefc6107d1"
  },
  {
-  "id": "rad-0032",
+  "id": "rad-0088",
   "concepto": "Pronunciamientos y proyectos en el SEA",
   "fecha": "2026-10-16",
   "criticidad": "alta",
@@ -448,7 +1232,7 @@
   "radar_id": "a75a106003ff"
  },
  {
-  "id": "rad-0033",
+  "id": "rad-0089",
   "concepto": "Consulta indígena y comunidades",
   "fecha": "2026-10-16",
   "criticidad": "alta",
@@ -462,7 +1246,7 @@
   "radar_id": "a75a106003ff"
  },
  {
-  "id": "rad-0034",
+  "id": "rad-0090",
   "concepto": "SBAP, áreas protegidas y biodiversidad",
   "fecha": "2026-10-13",
   "criticidad": "alta",
@@ -476,7 +1260,7 @@
   "radar_id": "bd572cd977e5"
  },
  {
-  "id": "rad-0035",
+  "id": "rad-0091",
   "concepto": "Fiscalización y sanciones (SMA)",
   "fecha": "2026-10-13",
   "criticidad": "alta",
@@ -490,7 +1274,7 @@
   "radar_id": "bd572cd977e5"
  },
  {
-  "id": "rad-0036",
+  "id": "rad-0092",
   "concepto": "Ley de Reconstrucción",
   "fecha": "2026-10-09",
   "criticidad": "critica",
@@ -504,7 +1288,7 @@
   "radar_id": "fa16ea9bf45e"
  },
  {
-  "id": "rad-0037",
+  "id": "rad-0093",
   "concepto": "Patentes y amparo minero",
   "fecha": "2026-10-08",
   "criticidad": "critica",
@@ -518,7 +1302,7 @@
   "radar_id": "5c9db40e1842"
  },
  {
-  "id": "rad-0038",
+  "id": "rad-0094",
   "concepto": "Pequeña minería",
   "fecha": "2026-10-08",
   "criticidad": "critica",
@@ -532,7 +1316,7 @@
   "radar_id": "5c9db40e1842"
  },
  {
-  "id": "rad-0039",
+  "id": "rad-0095",
   "concepto": "Seguridad minera y Sernageomin",
   "fecha": "2026-10-08",
   "criticidad": "alta",
@@ -546,63 +1330,63 @@
   "radar_id": "772a70590f3e"
  },
  {
-  "id": "rad-0040",
+  "id": "rad-0096",
   "concepto": "SBAP, áreas protegidas y biodiversidad",
   "fecha": "2026-10-08",
   "criticidad": "media",
   "titulo": "Se constituye el Consejo Nacional para la Sustentabilidad 2026-2028; agenda: reforma al SEIA y a la SMA",
   "organismo": "Ministerio del Medio Ambiente",
   "plazo": "2026-11-02",
-  "estado": "",
+  "estado": "cerrada",
   "url": "https://mma.gob.cl/ministerio-del-medio-ambiente-constituyo-el-consejo-nacional-para-la-sustentabilidad-y-el-cambio-climatico-2026-2028/",
   "comites": "CAA, SSU",
   "posterior_a_sesion": false,
   "radar_id": "6d9a154e1235"
  },
  {
-  "id": "rad-0041",
+  "id": "rad-0097",
   "concepto": "Evaluación ambiental (Ley 19.300 y SEIA)",
   "fecha": "2026-10-08",
   "criticidad": "media",
   "titulo": "Se constituye el Consejo Nacional para la Sustentabilidad 2026-2028; agenda: reforma al SEIA y a la SMA",
   "organismo": "Ministerio del Medio Ambiente",
   "plazo": "2026-11-02",
-  "estado": "",
+  "estado": "cerrada",
   "url": "https://mma.gob.cl/ministerio-del-medio-ambiente-constituyo-el-consejo-nacional-para-la-sustentabilidad-y-el-cambio-climatico-2026-2028/",
   "comites": "CAA, SSU",
   "posterior_a_sesion": false,
   "radar_id": "6d9a154e1235"
  },
  {
-  "id": "rad-0042",
+  "id": "rad-0098",
   "concepto": "Residuos y economía circular",
   "fecha": "2026-10-08",
   "criticidad": "media",
   "titulo": "Se constituye el Consejo Nacional para la Sustentabilidad 2026-2028; agenda: reforma al SEIA y a la SMA",
   "organismo": "Ministerio del Medio Ambiente",
   "plazo": "2026-11-02",
-  "estado": "",
+  "estado": "cerrada",
   "url": "https://mma.gob.cl/ministerio-del-medio-ambiente-constituyo-el-consejo-nacional-para-la-sustentabilidad-y-el-cambio-climatico-2026-2028/",
   "comites": "CAA",
   "posterior_a_sesion": true,
   "radar_id": "6d9a154e1235"
  },
  {
-  "id": "rad-0043",
+  "id": "rad-0099",
   "concepto": "Fiscalización y sanciones (SMA)",
   "fecha": "2026-10-08",
   "criticidad": "media",
   "titulo": "Se constituye el Consejo Nacional para la Sustentabilidad 2026-2028; agenda: reforma al SEIA y a la SMA",
   "organismo": "Ministerio del Medio Ambiente",
   "plazo": "2026-11-02",
-  "estado": "",
+  "estado": "cerrada",
   "url": "https://mma.gob.cl/ministerio-del-medio-ambiente-constituyo-el-consejo-nacional-para-la-sustentabilidad-y-el-cambio-climatico-2026-2028/",
   "comites": "",
   "posterior_a_sesion": false,
   "radar_id": "6d9a154e1235"
  },
  {
-  "id": "rad-0044",
+  "id": "rad-0100",
   "concepto": "Calidad del aire y emisiones",
   "fecha": "2026-10-07",
   "criticidad": "alta",
@@ -616,7 +1400,7 @@
   "radar_id": "196cc1dacc07"
  },
  {
-  "id": "rad-0045",
+  "id": "rad-0101",
   "concepto": "Seguridad minera y Sernageomin",
   "fecha": "2026-10-07",
   "criticidad": "alta",
@@ -630,7 +1414,7 @@
   "radar_id": "bb00a3571797"
  },
  {
-  "id": "rad-0046",
+  "id": "rad-0102",
   "concepto": "Seguridad minera y Sernageomin",
   "fecha": "2026-10-07",
   "criticidad": "alta",
@@ -644,7 +1428,7 @@
   "radar_id": "196cc1dacc07"
  },
  {
-  "id": "rad-0047",
+  "id": "rad-0103",
   "concepto": "Residuos y economía circular",
   "fecha": "2026-10-07",
   "criticidad": "media",
@@ -658,7 +1442,7 @@
   "radar_id": "8a8e3cdba65e"
  },
  {
-  "id": "rad-0048",
+  "id": "rad-0104",
   "concepto": "Patentes y amparo minero",
   "fecha": "2026-10-06",
   "criticidad": "critica",
@@ -672,7 +1456,7 @@
   "radar_id": "f142d094c573"
  },
  {
-  "id": "rad-0049",
+  "id": "rad-0105",
   "concepto": "Seguridad minera y Sernageomin",
   "fecha": "2026-10-06",
   "criticidad": "critica",
@@ -686,7 +1470,7 @@
   "radar_id": "f142d094c573"
  },
  {
-  "id": "rad-0050",
+  "id": "rad-0106",
   "concepto": "SBAP, áreas protegidas y biodiversidad",
   "fecha": "2026-10-06",
   "criticidad": "media",
@@ -700,7 +1484,7 @@
   "radar_id": "bbd3a034316d"
  },
  {
-  "id": "rad-0051",
+  "id": "rad-0107",
   "concepto": "Cambio climático",
   "fecha": "2026-10-06",
   "criticidad": "media",
@@ -714,7 +1498,7 @@
   "radar_id": "bbd3a034316d"
  },
  {
-  "id": "rad-0052",
+  "id": "rad-0108",
   "concepto": "Relaves y cierre de faenas",
   "fecha": "2026-10-05",
   "criticidad": "critica",
@@ -728,7 +1512,7 @@
   "radar_id": "a743f123d14f"
  },
  {
-  "id": "rad-0053",
+  "id": "rad-0109",
   "concepto": "Seguridad minera y Sernageomin",
   "fecha": "2026-10-05",
   "criticidad": "critica",
@@ -742,7 +1526,7 @@
   "radar_id": "a743f123d14f"
  },
  {
-  "id": "rad-0054",
+  "id": "rad-0110",
   "concepto": "Agua y recursos hídricos",
   "fecha": "2026-10-05",
   "criticidad": "critica",
@@ -756,7 +1540,7 @@
   "radar_id": "a743f123d14f"
  },
  {
-  "id": "rad-0055",
+  "id": "rad-0111",
   "concepto": "Fiscalización y sanciones (SMA)",
   "fecha": "2026-10-05",
   "criticidad": "critica",
@@ -770,7 +1554,7 @@
   "radar_id": "a743f123d14f"
  },
  {
-  "id": "rad-0056",
+  "id": "rad-0112",
   "concepto": "Calidad del aire y emisiones",
   "fecha": "2026-10-05",
   "criticidad": "alta",
@@ -784,7 +1568,7 @@
   "radar_id": "740e2df60890"
  },
  {
-  "id": "rad-0057",
+  "id": "rad-0113",
   "concepto": "Seguridad minera y Sernageomin",
   "fecha": "2026-09-30",
   "criticidad": "media",
@@ -798,7 +1582,7 @@
   "radar_id": "a64c844222ea"
  },
  {
-  "id": "rad-0058",
+  "id": "rad-0114",
   "concepto": "Fiscalización y sanciones (SMA)",
   "fecha": "2026-09-29",
   "criticidad": "alta",
@@ -812,7 +1596,7 @@
   "radar_id": "b14c2c6efd2c"
  },
  {
-  "id": "rad-0059",
+  "id": "rad-0115",
   "concepto": "Seguridad minera y Sernageomin",
   "fecha": "2026-09-28",
   "criticidad": "media",
@@ -826,7 +1610,7 @@
   "radar_id": "0daf853ef89a"
  },
  {
-  "id": "rad-0060",
+  "id": "rad-0116",
   "concepto": "Pronunciamientos y proyectos en el SEA",
   "fecha": "2026-09-25",
   "criticidad": "info",
@@ -840,7 +1624,7 @@
   "radar_id": "d91321560b7f"
  },
  {
-  "id": "rad-0061",
+  "id": "rad-0117",
   "concepto": "ENAMI",
   "fecha": "2026-09-24",
   "criticidad": "media",
@@ -854,7 +1638,7 @@
   "radar_id": "f136ec3ee3d5"
  },
  {
-  "id": "rad-0062",
+  "id": "rad-0118",
   "concepto": "Pequeña minería",
   "fecha": "2026-09-24",
   "criticidad": "media",
@@ -868,7 +1652,7 @@
   "radar_id": "f136ec3ee3d5"
  },
  {
-  "id": "rad-0063",
+  "id": "rad-0119",
   "concepto": "Patrimonio cultural y arqueología",
   "fecha": "2026-09-23",
   "criticidad": "critica",
@@ -882,7 +1666,7 @@
   "radar_id": "1202aebad8e1"
  },
  {
-  "id": "rad-0064",
+  "id": "rad-0120",
   "concepto": "Permisos sectoriales (Ley 21.770)",
   "fecha": "2026-09-23",
   "criticidad": "alta",
@@ -896,7 +1680,7 @@
   "radar_id": "72b9b6aee946"
  },
  {
-  "id": "rad-0065",
+  "id": "rad-0121",
   "concepto": "Patrimonio cultural y arqueología",
   "fecha": "2026-09-23",
   "criticidad": "alta",
@@ -910,7 +1694,7 @@
   "radar_id": "7a55f8af1f84"
  },
  {
-  "id": "rad-0066",
+  "id": "rad-0122",
   "concepto": "Agua y recursos hídricos",
   "fecha": "2026-09-23",
   "criticidad": "alta",
@@ -924,7 +1708,7 @@
   "radar_id": "867484129483"
  },
  {
-  "id": "rad-0067",
+  "id": "rad-0123",
   "concepto": "Agua y recursos hídricos",
   "fecha": "2026-09-23",
   "criticidad": "alta",
@@ -938,7 +1722,7 @@
   "radar_id": "72b9b6aee946"
  },
  {
-  "id": "rad-0068",
+  "id": "rad-0124",
   "concepto": "Cambio climático",
   "fecha": "2026-09-23",
   "criticidad": "alta",
@@ -952,7 +1736,7 @@
   "radar_id": "867484129483"
  },
  {
-  "id": "rad-0069",
+  "id": "rad-0125",
   "concepto": "Pronunciamientos y proyectos en el SEA",
   "fecha": "2026-09-22",
   "criticidad": "media",
@@ -966,7 +1750,7 @@
   "radar_id": "42ced3716a8a"
  },
  {
-  "id": "rad-0070",
+  "id": "rad-0126",
   "concepto": "Residuos y economía circular",
   "fecha": "2026-09-22",
   "criticidad": "media",
@@ -980,7 +1764,7 @@
   "radar_id": "57581899733a"
  },
  {
-  "id": "rad-0071",
+  "id": "rad-0127",
   "concepto": "Residuos y economía circular",
   "fecha": "2026-09-21",
   "criticidad": "info",
@@ -994,7 +1778,7 @@
   "radar_id": "4f0387f09eb6"
  },
  {
-  "id": "rad-0072",
+  "id": "rad-0128",
   "concepto": "Relaves y cierre de faenas",
   "fecha": "2026-09-09",
   "criticidad": "alta",
@@ -1008,7 +1792,7 @@
   "radar_id": "94378b7bc0d2"
  },
  {
-  "id": "rad-0073",
+  "id": "rad-0129",
   "concepto": "Seguridad minera y Sernageomin",
   "fecha": "2026-09-09",
   "criticidad": "alta",
@@ -1022,7 +1806,7 @@
   "radar_id": "94378b7bc0d2"
  },
  {
-  "id": "rad-0074",
+  "id": "rad-0130",
   "concepto": "Patrimonio cultural y arqueología",
   "fecha": "2026-09-09",
   "criticidad": "media",
@@ -1036,7 +1820,7 @@
   "radar_id": "39a620ade946"
  },
  {
-  "id": "rad-0075",
+  "id": "rad-0131",
   "concepto": "Patentes y amparo minero",
   "fecha": "2026-09-08",
   "criticidad": "alta",
@@ -1050,7 +1834,7 @@
   "radar_id": "403ed540ac6b"
  },
  {
-  "id": "rad-0076",
+  "id": "rad-0132",
   "concepto": "ENAMI",
   "fecha": "2026-09-08",
   "criticidad": "alta",
@@ -1064,7 +1848,7 @@
   "radar_id": "403ed540ac6b"
  },
  {
-  "id": "rad-0077",
+  "id": "rad-0133",
   "concepto": "Seguridad minera y Sernageomin",
   "fecha": "2026-09-08",
   "criticidad": "alta",
@@ -1078,7 +1862,7 @@
   "radar_id": "403ed540ac6b"
  },
  {
-  "id": "rad-0078",
+  "id": "rad-0134",
   "concepto": "Pequeña minería",
   "fecha": "2026-09-08",
   "criticidad": "alta",
@@ -1092,7 +1876,7 @@
   "radar_id": "403ed540ac6b"
  },
  {
-  "id": "rad-0079",
+  "id": "rad-0135",
   "concepto": "SBAP, áreas protegidas y biodiversidad",
   "fecha": "2026-09-08",
   "criticidad": "media",
@@ -1106,7 +1890,7 @@
   "radar_id": "c0d4c872b90a"
  },
  {
-  "id": "rad-0080",
+  "id": "rad-0136",
   "concepto": "Fiscalización y sanciones (SMA)",
   "fecha": "2026-09-07",
   "criticidad": "alta",
@@ -1120,7 +1904,7 @@
   "radar_id": "4327dcac4606"
  },
  {
-  "id": "rad-0081",
+  "id": "rad-0137",
   "concepto": "Agua y recursos hídricos",
   "fecha": "2026-09-04",
   "criticidad": "media",
@@ -1134,7 +1918,7 @@
   "radar_id": "fae4f798bae6"
  },
  {
-  "id": "rad-0082",
+  "id": "rad-0138",
   "concepto": "SBAP, áreas protegidas y biodiversidad",
   "fecha": "2026-09-03",
   "criticidad": "info",
@@ -1148,7 +1932,7 @@
   "radar_id": "b7bc08074267"
  },
  {
-  "id": "rad-0083",
+  "id": "rad-0139",
   "concepto": "Agua y recursos hídricos",
   "fecha": "2026-09-03",
   "criticidad": "info",
@@ -1162,7 +1946,7 @@
   "radar_id": "b7bc08074267"
  },
  {
-  "id": "rad-0084",
+  "id": "rad-0140",
   "concepto": "Pronunciamientos y proyectos en el SEA",
   "fecha": "2026-09-02",
   "criticidad": "critica",
@@ -1176,7 +1960,7 @@
   "radar_id": "051c47a2daf8"
  },
  {
-  "id": "rad-0085",
+  "id": "rad-0141",
   "concepto": "Cambio climático",
   "fecha": "2026-09-02",
   "criticidad": "info",
@@ -1190,7 +1974,7 @@
   "radar_id": "5f5fb43008ae"
  },
  {
-  "id": "rad-0086",
+  "id": "rad-0142",
   "concepto": "SBAP, áreas protegidas y biodiversidad",
   "fecha": "2026-08-28",
   "criticidad": "alta",
@@ -1204,49 +1988,49 @@
   "radar_id": "b84ba9170e5d"
  },
  {
-  "id": "rad-0087",
+  "id": "rad-0143",
   "concepto": "Relaves y cierre de faenas",
   "fecha": "2026-08-28",
   "criticidad": "alta",
   "titulo": "ENAMI ingresa EIA para extender 21 años el Complejo Productivo Sur (ex Planta Delta) en Ovalle",
   "organismo": "SEA · Región de Coquimbo",
   "plazo": "2026-11-24",
-  "estado": "",
+  "estado": "cerrada",
   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/08/28/44536/01/2862367.pdf",
   "comites": "CAA, SSG",
   "posterior_a_sesion": false,
   "radar_id": "df5512b0200b"
  },
  {
-  "id": "rad-0088",
+  "id": "rad-0144",
   "concepto": "ENAMI",
   "fecha": "2026-08-28",
   "criticidad": "alta",
   "titulo": "ENAMI ingresa EIA para extender 21 años el Complejo Productivo Sur (ex Planta Delta) en Ovalle",
   "organismo": "SEA · Región de Coquimbo",
   "plazo": "2026-11-24",
-  "estado": "",
+  "estado": "cerrada",
   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/08/28/44536/01/2862367.pdf",
   "comites": "CMM",
   "posterior_a_sesion": true,
   "radar_id": "df5512b0200b"
  },
  {
-  "id": "rad-0089",
+  "id": "rad-0145",
   "concepto": "Pequeña minería",
   "fecha": "2026-08-28",
   "criticidad": "alta",
   "titulo": "ENAMI ingresa EIA para extender 21 años el Complejo Productivo Sur (ex Planta Delta) en Ovalle",
   "organismo": "SEA · Región de Coquimbo",
   "plazo": "2026-11-24",
-  "estado": "",
+  "estado": "cerrada",
   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/08/28/44536/01/2862367.pdf",
   "comites": "CAA, CMM",
   "posterior_a_sesion": true,
   "radar_id": "df5512b0200b"
  },
  {
-  "id": "rad-0090",
+  "id": "rad-0146",
   "concepto": "Patrimonio cultural y arqueología",
   "fecha": "2026-08-26",
   "criticidad": "critica",
@@ -1260,7 +2044,7 @@
   "radar_id": "8d86251c4c47"
  },
  {
-  "id": "rad-0091",
+  "id": "rad-0147",
   "concepto": "Evaluación ambiental (Ley 19.300 y SEIA)",
   "fecha": "2026-08-26",
   "criticidad": "alta",
@@ -1274,7 +2058,7 @@
   "radar_id": "da3a4fabb70c"
  },
  {
-  "id": "rad-0092",
+  "id": "rad-0148",
   "concepto": "Pronunciamientos y proyectos en el SEA",
   "fecha": "2026-08-26",
   "criticidad": "alta",
@@ -1288,7 +2072,7 @@
   "radar_id": "da3a4fabb70c"
  },
  {
-  "id": "rad-0093",
+  "id": "rad-0149",
   "concepto": "Norma lumínica",
   "fecha": "2026-08-20",
   "criticidad": "media",
@@ -1302,7 +2086,7 @@
   "radar_id": "146302ce9301"
  },
  {
-  "id": "rad-0094",
+  "id": "rad-0150",
   "concepto": "Relaves y cierre de faenas",
   "fecha": "2026-08-19",
   "criticidad": "critica",
@@ -1316,7 +2100,7 @@
   "radar_id": "5ea620b9cc3f"
  },
  {
-  "id": "rad-0095",
+  "id": "rad-0151",
   "concepto": "ENAMI",
   "fecha": "2026-08-19",
   "criticidad": "critica",
@@ -1330,7 +2114,7 @@
   "radar_id": "5ea620b9cc3f"
  },
  {
-  "id": "rad-0096",
+  "id": "rad-0152",
   "concepto": "Fiscalización y sanciones (SMA)",
   "fecha": "2026-08-19",
   "criticidad": "critica",
@@ -1344,7 +2128,7 @@
   "radar_id": "5ea620b9cc3f"
  },
  {
-  "id": "rad-0097",
+  "id": "rad-0153",
   "concepto": "Patrimonio cultural y arqueología",
   "fecha": "2026-08-19",
   "criticidad": "alta",
@@ -1358,7 +2142,7 @@
   "radar_id": "982067b3fe3c"
  },
  {
-  "id": "rad-0098",
+  "id": "rad-0154",
   "concepto": "Patentes y amparo minero",
   "fecha": "2026-08-19",
   "criticidad": "media",
@@ -1372,7 +2156,7 @@
   "radar_id": "afd85b0c0950"
  },
  {
-  "id": "rad-0099",
+  "id": "rad-0155",
   "concepto": "ENAMI",
   "fecha": "2026-08-19",
   "criticidad": "media",
@@ -1386,7 +2170,7 @@
   "radar_id": "afd85b0c0950"
  },
  {
-  "id": "rad-0100",
+  "id": "rad-0156",
   "concepto": "Seguridad minera y Sernageomin",
   "fecha": "2026-08-19",
   "criticidad": "media",
@@ -1400,7 +2184,7 @@
   "radar_id": "afd85b0c0950"
  },
  {
-  "id": "rad-0101",
+  "id": "rad-0157",
   "concepto": "Norma lumínica",
   "fecha": "2026-08-18",
   "criticidad": "alta",
@@ -1414,7 +2198,7 @@
   "radar_id": "42d084b307b6"
  },
  {
-  "id": "rad-0102",
+  "id": "rad-0158",
   "concepto": "Calidad del aire y emisiones",
   "fecha": "2026-08-18",
   "criticidad": "alta",
@@ -1428,7 +2212,7 @@
   "radar_id": "42d084b307b6"
  },
  {
-  "id": "rad-0103",
+  "id": "rad-0159",
   "concepto": "Agua y recursos hídricos",
   "fecha": "2026-08-18",
   "criticidad": "alta",
@@ -1442,7 +2226,7 @@
   "radar_id": "59e7a6a855e1"
  },
  {
-  "id": "rad-0104",
+  "id": "rad-0160",
   "concepto": "Fiscalización y sanciones (SMA)",
   "fecha": "2026-08-18",
   "criticidad": "alta",
@@ -1456,7 +2240,7 @@
   "radar_id": "a44b3f12f684"
  },
  {
-  "id": "rad-0105",
+  "id": "rad-0161",
   "concepto": "Consulta indígena y comunidades",
   "fecha": "2026-08-18",
   "criticidad": "alta",
@@ -1470,7 +2254,7 @@
   "radar_id": "59e7a6a855e1"
  },
  {
-  "id": "rad-0106",
+  "id": "rad-0162",
   "concepto": "Pronunciamientos y proyectos en el SEA",
   "fecha": "2026-08-18",
   "criticidad": "media",
@@ -1484,7 +2268,7 @@
   "radar_id": "d284c73f5e26"
  },
  {
-  "id": "rad-0107",
+  "id": "rad-0163",
   "concepto": "SBAP, áreas protegidas y biodiversidad",
   "fecha": "2026-08-17",
   "criticidad": "media",
@@ -1498,7 +2282,7 @@
   "radar_id": "3e00bff0914b"
  },
  {
-  "id": "rad-0108",
+  "id": "rad-0164",
   "concepto": "SBAP, áreas protegidas y biodiversidad",
   "fecha": "2026-08-17",
   "criticidad": "media",
@@ -1512,7 +2296,7 @@
   "radar_id": "7f6c4b3161b1"
  },
  {
-  "id": "rad-0109",
+  "id": "rad-0165",
   "concepto": "Pronunciamientos y proyectos en el SEA",
   "fecha": "2026-08-17",
   "criticidad": "media",
@@ -1526,7 +2310,7 @@
   "radar_id": "3e00bff0914b"
  },
  {
-  "id": "rad-0110",
+  "id": "rad-0166",
   "concepto": "SBAP, áreas protegidas y biodiversidad",
   "fecha": "2026-08-12",
   "criticidad": "media",
@@ -1540,7 +2324,7 @@
   "radar_id": "2c97b74372cb"
  },
  {
-  "id": "rad-0111",
+  "id": "rad-0167",
   "concepto": "SBAP, áreas protegidas y biodiversidad",
   "fecha": "2026-08-05",
   "criticidad": "alta",
@@ -1554,7 +2338,7 @@
   "radar_id": "a1f21a73c440"
  },
  {
-  "id": "rad-0112",
+  "id": "rad-0168",
   "concepto": "Consulta indígena y comunidades",
   "fecha": "2026-08-05",
   "criticidad": "alta",
