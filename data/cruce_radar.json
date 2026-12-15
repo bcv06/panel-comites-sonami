@@ -16,22 +16,6 @@
   "prioridad": 0
  },
  {
-  "concepto": "Patrimonio cultural y arqueología",
-  "senal": "llevar al comité",
-  "comites": "CAA, CMM",
-  "temas_comite": 7,
-  "ultima_sesion": "2026-11-26",
-  "alertas": 21,
-  "criticas": 3,
-  "altas": 9,
-  "ultima_alerta": "2026-12-03",
-  "alertas_nuevas": 9,
-  "proximo_plazo": null,
-  "accion": "6 alerta(s) crítica(s) o alta(s) después de la última sesión que lo trató (2026-11-26): llevar a la próxima de CAA, CMM.",
-  "nuevas_importantes": 6,
-  "prioridad": 0
- },
- {
   "concepto": "Patentes y amparo minero",
   "senal": "llevar al comité",
   "comites": "CAA, CMM",
@@ -64,22 +48,6 @@
   "prioridad": 0
  },
  {
-  "concepto": "Evaluación ambiental (Ley 19.300 y SEIA)",
-  "senal": "llevar al comité",
-  "comites": "CAA, SSU",
-  "temas_comite": 11,
-  "ultima_sesion": "2026-11-26",
-  "alertas": 14,
-  "criticas": 0,
-  "altas": 10,
-  "ultima_alerta": "2026-12-11",
-  "alertas_nuevas": 5,
-  "proximo_plazo": "2027-01-04",
-  "accion": "4 alerta(s) crítica(s) o alta(s) después de la última sesión que lo trató (2026-11-26): llevar a la próxima de CAA, SSU. Próximo plazo: 2027-01-04.",
-  "nuevas_importantes": 4,
-  "prioridad": 0
- },
- {
   "concepto": "Agua y recursos hídricos",
   "senal": "llevar al comité",
   "comites": "CAA",
@@ -90,8 +58,8 @@
   "altas": 6,
   "ultima_alerta": "2026-12-14",
   "alertas_nuevas": 5,
-  "proximo_plazo": "2026-12-14",
-  "accion": "3 alerta(s) crítica(s) o alta(s) después de la última sesión que lo trató (2026-11-26): llevar a la próxima de CAA. Próximo plazo: 2026-12-14.",
+  "proximo_plazo": "2026-12-31",
+  "accion": "3 alerta(s) crítica(s) o alta(s) después de la última sesión que lo trató (2026-11-26): llevar a la próxima de CAA. Próximo plazo: 2026-12-31.",
   "nuevas_importantes": 3,
   "prioridad": 0
  },
@@ -125,6 +93,22 @@
   "proximo_plazo": "2026-12-16",
   "accion": "2 alerta(s) crítica(s) o alta(s) después de la última sesión que lo trató (2026-11-26): llevar a la próxima de CAA, SSG. Próximo plazo: 2026-12-16.",
   "nuevas_importantes": 2,
+  "prioridad": 0
+ },
+ {
+  "concepto": "Evaluación ambiental (Ley 19.300 y SEIA)",
+  "senal": "llevar al comité",
+  "comites": "CAA, SSU",
+  "temas_comite": 15,
+  "ultima_sesion": "2026-12-10",
+  "alertas": 14,
+  "criticas": 0,
+  "altas": 10,
+  "ultima_alerta": "2026-12-11",
+  "alertas_nuevas": 1,
+  "proximo_plazo": "2027-01-04",
+  "accion": "1 alerta(s) crítica(s) o alta(s) después de la última sesión que lo trató (2026-12-10): llevar a la próxima de CAA, SSU. Próximo plazo: 2027-01-04.",
+  "nuevas_importantes": 1,
   "prioridad": 0
  },
  {
@@ -176,22 +160,6 @@
   "prioridad": 0
  },
  {
-  "concepto": "Fiscalización y sanciones (SMA)",
-  "senal": "punto ciego",
-  "comites": "",
-  "temas_comite": 0,
-  "ultima_sesion": null,
-  "alertas": 29,
-  "criticas": 10,
-  "altas": 11,
-  "ultima_alerta": "2026-12-07",
-  "alertas_nuevas": 0,
-  "proximo_plazo": null,
-  "accion": "Ningún comité lo ha tratado: evaluar a qué comité llevarlo.",
-  "nuevas_importantes": 0,
-  "prioridad": 1
- },
- {
   "concepto": "Consulta indígena y comunidades",
   "senal": "punto ciego",
   "comites": "",
@@ -222,6 +190,38 @@
   "accion": "Ningún comité lo ha tratado: evaluar a qué comité llevarlo.",
   "nuevas_importantes": 0,
   "prioridad": 1
+ },
+ {
+  "concepto": "Fiscalización y sanciones (SMA)",
+  "senal": "sin novedad",
+  "comites": "CAA",
+  "temas_comite": 1,
+  "ultima_sesion": "2026-12-10",
+  "alertas": 29,
+  "criticas": 10,
+  "altas": 11,
+  "ultima_alerta": "2026-12-07",
+  "alertas_nuevas": 0,
+  "proximo_plazo": null,
+  "accion": "El radar no muestra novedades desde la última sesión de CAA.",
+  "nuevas_importantes": 0,
+  "prioridad": 3
+ },
+ {
+  "concepto": "Patrimonio cultural y arqueología",
+  "senal": "sin novedad",
+  "comites": "CAA, CMM",
+  "temas_comite": 8,
+  "ultima_sesion": "2026-12-10",
+  "alertas": 21,
+  "criticas": 3,
+  "altas": 9,
+  "ultima_alerta": "2026-12-03",
+  "alertas_nuevas": 0,
+  "proximo_plazo": null,
+  "accion": "El radar no muestra novedades desde la última sesión de CAA, CMM.",
+  "nuevas_importantes": 0,
+  "prioridad": 3
  },
  {
   "concepto": "Seguridad minera y Sernageomin",
@@ -259,8 +259,8 @@
   "concepto": "Ley de Reconstrucción",
   "senal": "sin novedad",
   "comites": "CAA, CMM",
-  "temas_comite": 7,
-  "ultima_sesion": "2026-11-26",
+  "temas_comite": 8,
+  "ultima_sesion": "2026-12-10",
   "alertas": 2,
   "criticas": 1,
   "altas": 1,

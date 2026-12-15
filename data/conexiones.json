@@ -171,13 +171,40 @@
   "id": "con-0019"
  },
  {
+  "origen": "CAA",
+  "destino": "SEA",
+  "tipo": "externa",
+  "motivo": "Actualización de guías y criterios e instrucciones de la Ley de Reconstrucción",
+  "codigo": "SONAMI-CAA-ACT-2026-021",
+  "fecha": "2026-12-10",
+  "id": "con-0020"
+ },
+ {
+  "origen": "CAA",
+  "destino": "OAC",
+  "tipo": "externa",
+  "motivo": "Reforma de la ley de patrimonio cultural y naturaleza de las guías",
+  "codigo": "SONAMI-CAA-ACT-2026-021",
+  "fecha": "2026-12-10",
+  "id": "con-0021"
+ },
+ {
+  "origen": "CAA",
+  "destino": "CAL",
+  "tipo": "comite",
+  "motivo": "Ley de Reconstrucción, reforma a la Ley 19.300 y proyecto de ley de patrimonio cultural",
+  "codigo": "SONAMI-CAA-ACT-2026-021",
+  "fecha": "2026-12-10",
+  "id": "con-0022"
+ },
+ {
   "origen": "CMM",
   "destino": "Pequeña Minería",
   "tipo": "gerencia",
   "motivo": "Se suma al subcomité de trabajo y propone charlas de gestión de seguridad para la pequeña minería",
   "codigo": "SONAMI-CMM-ACT-2026-001",
   "fecha": "2026-06-24",
-  "id": "con-0020"
+  "id": "con-0023"
  },
  {
   "origen": "CMM",
@@ -186,7 +213,7 @@
   "motivo": "Entrega de los informes de seguridad, horas hombre y fatalidades",
   "codigo": "SONAMI-CMM-ACT-2026-001",
   "fecha": "2026-06-24",
-  "id": "con-0021"
+  "id": "con-0024"
  },
  {
   "origen": "CMM",
@@ -195,7 +222,7 @@
   "motivo": "Participación de SONAMI en el plan y posible exposición en el comité",
   "codigo": "SONAMI-CMM-ACT-2026-001",
   "fecha": "2026-06-24",
-  "id": "con-0022"
+  "id": "con-0025"
  },
  {
   "origen": "CMM",
@@ -204,7 +231,7 @@
   "motivo": "Actualización legislativa y evaluación de impugnar sitios prioritarios",
   "codigo": "SONAMI-CMM-ACT-2026-003",
   "fecha": "2026-06-25",
-  "id": "con-0023"
+  "id": "con-0026"
  },
  {
   "origen": "CMM",
@@ -213,7 +240,7 @@
   "motivo": "Agenda legislativa compartida: patentes, patrimonio cultural y gobierno corporativo de ENAMI",
   "codigo": "SONAMI-CMM-ACT-2026-003",
   "fecha": "2026-06-25",
-  "id": "con-0024"
+  "id": "con-0027"
  },
  {
   "origen": "CMM",
@@ -222,7 +249,7 @@
   "motivo": "Sitios prioritarios y patrimonio cultural",
   "codigo": "SONAMI-CMM-ACT-2026-003",
   "fecha": "2026-06-25",
-  "id": "con-0025"
+  "id": "con-0028"
  },
  {
   "origen": "CMM",
@@ -231,7 +258,7 @@
   "motivo": "Propuesta de eliminar la representación de SONAMI en su directorio",
   "codigo": "SONAMI-CMM-ACT-2026-003",
   "fecha": "2026-06-25",
-  "id": "con-0026"
+  "id": "con-0029"
  },
  {
   "origen": "CMM",
@@ -240,7 +267,7 @@
   "motivo": "Ejecuta el Estudio de Caracterización de la Mediana Minería",
   "codigo": "SONAMI-CMM-ACT-2026-003",
   "fecha": "2026-06-25",
-  "id": "con-0027"
+  "id": "con-0030"
  },
  {
   "origen": "SSG",
@@ -249,7 +276,7 @@
   "motivo": "Presentación de guías y colaboración en su actualización; volverá a la próxima sesión",
   "codigo": "SONAMI-SSG-ACT-2026-005",
   "fecha": "2026-07-03",
-  "id": "con-0028"
+  "id": "con-0031"
  },
  {
   "origen": "SSG",
@@ -258,7 +285,7 @@
   "motivo": "Secretaría técnica del subcomité: agenda de sesiones y canalización de consultas a Sernageomin",
   "codigo": "SONAMI-SSG-ACT-2026-005",
   "fecha": "2026-07-03",
-  "id": "con-0029"
+  "id": "con-0032"
  },
  {
   "origen": "SSU",
@@ -267,7 +294,7 @@
   "motivo": "Mesas de trabajo reactivadas para un documento gremial sobre los reglamentos retirados de la Ley SBAP",
   "codigo": "SONAMI-SSU-ACT-2026-004",
   "fecha": "2026-09-24",
-  "id": "con-0030"
+  "id": "con-0033"
  },
  {
   "origen": "SSU",
@@ -276,7 +303,7 @@
   "motivo": "Convocó a las empresas a aportar información al proceso de clasificación de especies",
   "codigo": "SONAMI-SSU-ACT-2026-004",
   "fecha": "2026-09-24",
-  "id": "con-0031"
+  "id": "con-0034"
  },
  {
   "origen": "SSU",
@@ -285,7 +312,7 @@
   "motivo": "Grupo de trabajo del subcomité sobre la especie y la norma lumínica",
   "codigo": "SONAMI-SSU-ACT-2026-004",
   "fecha": "2026-09-24",
-  "id": "con-0032"
+  "id": "con-0035"
  },
  {
   "origen": "SSU",
@@ -294,7 +321,7 @@
   "motivo": "Coordinación de horario: el comité Legal sesiona en la mañana",
   "codigo": "SONAMI-SSU-ACT-2026-004",
   "fecha": "2026-09-24",
-  "id": "con-0033"
+  "id": "con-0036"
  },
  {
   "origen": "SSU",
@@ -303,7 +330,7 @@
   "motivo": "Coordinación de horario: el comité de Medio Ambiente sesiona en la mañana",
   "codigo": "SONAMI-SSU-ACT-2026-004",
   "fecha": "2026-09-24",
-  "id": "con-0034"
+  "id": "con-0037"
  },
  {
   "origen": "CAA",
@@ -311,8 +338,8 @@
   "tipo": "tema compartido",
   "motivo": "Ley de Patrimonio Cultural",
   "codigo": null,
-  "fecha": "2026-11-26",
-  "id": "con-0035"
+  "fecha": "2026-12-10",
+  "id": "con-0038"
  },
  {
   "origen": "CAA",
@@ -320,8 +347,8 @@
   "tipo": "tema compartido",
   "motivo": "Ley de Reconstrucción",
   "codigo": null,
-  "fecha": "2026-11-26",
-  "id": "con-0036"
+  "fecha": "2026-12-10",
+  "id": "con-0039"
  },
  {
   "origen": "CAA",
@@ -329,8 +356,8 @@
   "tipo": "tema compartido",
   "motivo": "Ley 19.300 y su reforma",
   "codigo": null,
-  "fecha": "2026-11-26",
-  "id": "con-0037"
+  "fecha": "2026-12-10",
+  "id": "con-0040"
  },
  {
   "origen": "CAA",
@@ -339,7 +366,7 @@
   "motivo": "Ley 21.600 (SBAP) y reglamentos",
   "codigo": null,
   "fecha": "2026-11-26",
-  "id": "con-0038"
+  "id": "con-0041"
  },
  {
   "origen": "CAA",
@@ -348,7 +375,7 @@
   "motivo": "Norma lumínica (DS 1)",
   "codigo": null,
   "fecha": "2026-11-26",
-  "id": "con-0039"
+  "id": "con-0042"
  },
  {
   "origen": "CAA",
@@ -357,7 +384,7 @@
   "motivo": "Norma lumínica (DS 1)",
   "codigo": null,
   "fecha": "2026-11-26",
-  "id": "con-0040"
+  "id": "con-0043"
  },
  {
   "origen": "CMM",
@@ -366,7 +393,7 @@
   "motivo": "Norma lumínica (DS 1)",
   "codigo": null,
   "fecha": "2026-11-26",
-  "id": "con-0041"
+  "id": "con-0044"
  },
  {
   "origen": "CAA",
@@ -375,7 +402,7 @@
   "motivo": "Ley 21.770 (autorizaciones sectoriales)",
   "codigo": null,
   "fecha": "2026-11-26",
-  "id": "con-0042"
+  "id": "con-0045"
  },
  {
   "origen": "CAA",
@@ -384,6 +411,15 @@
   "motivo": "Reglamento de Seguridad Minera (DS 132)",
   "codigo": null,
   "fecha": "2026-11-26",
-  "id": "con-0043"
+  "id": "con-0046"
+ },
+ {
+  "origen": "CAA",
+  "destino": "SSU",
+  "tipo": "tema compartido",
+  "motivo": "PAS 146",
+  "codigo": null,
+  "fecha": "2026-12-10",
+  "id": "con-0047"
  }
 ]

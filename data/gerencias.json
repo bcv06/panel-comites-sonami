@@ -1,7 +1,7 @@
 [
  {
   "gerencia": "SONAMI (sin asignar)",
-  "presencias": 8,
+  "presencias": 9,
   "compromisos": 33,
   "abiertos": 33,
   "vencidos": 4,
@@ -19,7 +19,7 @@
  },
  {
   "gerencia": "Medio Ambiente",
-  "presencias": 8,
+  "presencias": 9,
   "compromisos": 9,
   "abiertos": 9,
   "vencidos": 1,
@@ -37,7 +37,7 @@
  },
  {
   "gerencia": "Pequeña Minería",
-  "presencias": 6,
+  "presencias": 7,
   "compromisos": 2,
   "abiertos": 2,
   "vencidos": 0,
@@ -55,7 +55,7 @@
  },
  {
   "gerencia": "Administración y Finanzas",
-  "presencias": 3,
+  "presencias": 4,
   "compromisos": 0,
   "abiertos": 0,
   "vencidos": 0,

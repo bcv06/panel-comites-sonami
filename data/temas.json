@@ -648,6 +648,102 @@
   "id": "tem-0054"
  },
  {
+  "codigo": "SONAMI-CAA-ACT-2026-021",
+  "sigla": "CAA",
+  "fecha": "2026-12-10",
+  "titulo": "Revisión y actualización de guías y criterios de evaluación del SEA",
+  "eje": "Evaluación ambiental y permisos",
+  "estado": "en seguimiento",
+  "normas": "PAS 142; PAS 146; PAS 151; Reglamento del SEIA (DS 40)",
+  "instituciones": "SEA; Ministerio del Medio Ambiente; Ministerio de Transportes y Telecomunicaciones",
+  "resumen": "De 28 criterios se revisaron 24 y se dieron de baja 2; siete guías integran criterios y se publicarán guías nuevas de los PAS 142 y 151 y de predicción de impactos, con carácter de recomendación.",
+  "id": "tem-0055"
+ },
+ {
+  "codigo": "SONAMI-CAA-ACT-2026-021",
+  "sigla": "CAA",
+  "fecha": "2026-12-10",
+  "titulo": "Consulta abierta de las guías y aplicación uniforme en regiones",
+  "eje": "Evaluación ambiental y permisos",
+  "estado": "en seguimiento",
+  "normas": "",
+  "instituciones": "SEA",
+  "resumen": "Las empresas pidieron un proceso de consulta más amplio que el correo y que las regiones no exijan las guías como obligatorias; la División Jurídica del SEA analiza la consulta.",
+  "id": "tem-0056"
+ },
+ {
+  "codigo": "SONAMI-CAA-ACT-2026-021",
+  "sigla": "CAA",
+  "fecha": "2026-12-10",
+  "titulo": "Participación ciudadana en el SEIA",
+  "eje": "Comunidades y territorio",
+  "estado": "informativo",
+  "normas": "Ley 19.300 y su reforma",
+  "instituciones": "SEA",
+  "resumen": "Hay 65 procesos activos con unos 9.000 observantes y 13.000 observaciones, cada vez más técnicas; el SEA estandariza momentos críticos y reportes.",
+  "id": "tem-0057"
+ },
+ {
+  "codigo": "SONAMI-CAA-ACT-2026-021",
+  "sigla": "CAA",
+  "fecha": "2026-12-10",
+  "titulo": "Modernización digital del SEIA e inteligencia artificial",
+  "eje": "Evaluación ambiental y permisos",
+  "estado": "informativo",
+  "normas": "",
+  "instituciones": "SEA",
+  "resumen": "Se modernizarán el sitio y la aplicación del SEIA y se usarán herramientas de inteligencia artificial con revisión humana, también para filtrar observaciones y enfrentar observaciones masivas generadas con IA.",
+  "id": "tem-0058"
+ },
+ {
+  "codigo": "SONAMI-CAA-ACT-2026-021",
+  "sigla": "CAA",
+  "fecha": "2026-12-10",
+  "titulo": "Cambios de la Ley de Reconstrucción a la Ley 19.300",
+  "eje": "Legislación y regulación sectorial",
+  "estado": "en seguimiento",
+  "normas": "Ley 19.300 y su reforma; Ley de Reconstrucción",
+  "instituciones": "SEA",
+  "resumen": "Se consultó por instrucciones para la evaluación con una Adenda menos y el reforzamiento de la rectoría técnica; el SEA analiza dictarlas.",
+  "id": "tem-0059"
+ },
+ {
+  "codigo": "SONAMI-CAA-ACT-2026-021",
+  "sigla": "CAA",
+  "fecha": "2026-12-10",
+  "titulo": "Reuniones previas al ingreso con los servicios evaluadores",
+  "eje": "Evaluación ambiental y permisos",
+  "estado": "tratado",
+  "normas": "",
+  "instituciones": "SEA",
+  "resumen": "Se pidió institucionalizarlas; el SEA indicó que no hay norma, pero promueve la buena práctica entre direcciones regionales.",
+  "id": "tem-0060"
+ },
+ {
+  "codigo": "SONAMI-CAA-ACT-2026-021",
+  "sigla": "CAA",
+  "fecha": "2026-12-10",
+  "titulo": "Diferenciación entre DIA y EIA",
+  "eje": "Legislación y regulación sectorial",
+  "estado": "informativo",
+  "normas": "Ley 19.300 y su reforma",
+  "instituciones": "SEA; Corte Suprema; SMA",
+  "resumen": "Se planteó un sistema menos preventivo; los expositores, a título personal, apoyaron simplificar la DIA, lo que requiere un cambio legal.",
+  "id": "tem-0061"
+ },
+ {
+  "codigo": "SONAMI-CAA-ACT-2026-021",
+  "sigla": "CAA",
+  "fecha": "2026-12-10",
+  "titulo": "Guía de patrimonio cultural y reforma de la ley de patrimonio",
+  "eje": "Comunidades y territorio",
+  "estado": "en seguimiento",
+  "normas": "Ley de Patrimonio Cultural",
+  "instituciones": "SEA; Consejo de Monumentos Nacionales; Ministerio de las Culturas; OAC",
+  "resumen": "La guía unificará los criterios de arqueología y paleontología con el Consejo de Monumentos Nacionales; se pidió articularla con el proyecto de ley de patrimonio cultural.",
+  "id": "tem-0062"
+ },
+ {
   "codigo": "SONAMI-CMM-ACT-2026-001",
   "sigla": "CMM",
   "fecha": "2026-06-24",
@@ -657,7 +753,7 @@
   "normas": "Plan Nacional de Erradicación de la Silicosis",
   "instituciones": "OIT; Mesa Nacional del Plan Nacional de Erradicación de la Silicosis",
   "resumen": "Se informó del encuentro tripartito anual y de los desafíos de sumar empleadores y gremios a las mesas regionales e integrar a la pequeña minería no asegurada.",
-  "id": "tem-0055"
+  "id": "tem-0063"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-001",
@@ -669,7 +765,7 @@
   "normas": "",
   "instituciones": "",
   "resumen": "Se acordó elegir Presidente, actualizar la lista de representantes y elaborar una propuesta de gobernanza con objetivos, roles y proceso de elección.",
-  "id": "tem-0056"
+  "id": "tem-0064"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-001",
@@ -681,7 +777,7 @@
   "normas": "",
   "instituciones": "",
   "resumen": "Se propuso un subcomité que adapte los tres focos estratégicos previos a gran, mediana y pequeña minería, con un plan a 18 meses.",
-  "id": "tem-0057"
+  "id": "tem-0065"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-001",
@@ -693,7 +789,7 @@
   "normas": "",
   "instituciones": "",
   "resumen": "Se planteó que el cambio de horario redujo la asistencia y se acordó evaluar volver al horario anterior; las sesiones serán el último miércoles de cada mes.",
-  "id": "tem-0058"
+  "id": "tem-0066"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-001",
@@ -705,7 +801,7 @@
   "normas": "",
   "instituciones": "",
   "resumen": "Se pidió retomar las actualizaciones normativas periódicas y se confirmó que se considerarán en próximas sesiones pese al cambio de proveedor.",
-  "id": "tem-0059"
+  "id": "tem-0067"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-001",
@@ -717,7 +813,7 @@
   "normas": "",
   "instituciones": "",
   "resumen": "Se pidió retomar los resúmenes de accidentabilidad; los reportes de seguridad, horas hombre y fatalidades están publicados en la web de SONAMI.",
-  "id": "tem-0060"
+  "id": "tem-0068"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-001",
@@ -729,7 +825,7 @@
   "normas": "",
   "instituciones": "",
   "resumen": "Se sugirió usar los resultados de la encuesta anterior para elegir temas como controles críticos, innovación y gestión de emergencias.",
-  "id": "tem-0061"
+  "id": "tem-0069"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-001",
@@ -741,7 +837,7 @@
   "normas": "",
   "instituciones": "",
   "resumen": "Se propusieron charlas sobre sistemas de gestión de seguridad (sistema DuPont) para la pequeña minería, con un enfoque que parta de la dirección ejecutiva.",
-  "id": "tem-0062"
+  "id": "tem-0070"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-003",
@@ -753,7 +849,7 @@
   "normas": "",
   "instituciones": "Plusmining",
   "resumen": "Se presentó el alcance, las cinco áreas de análisis y el proceso de ocho meses del estudio, y se recogieron sugerencias de nuevas variables.",
-  "id": "tem-0063"
+  "id": "tem-0071"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-003",
@@ -765,7 +861,7 @@
   "normas": "Código de Minería",
   "instituciones": "Chile Registros",
   "resumen": "La exposición se suspendió por fuerza mayor y se reprogramó para el comité de julio.",
-  "id": "tem-0064"
+  "id": "tem-0072"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-003",
@@ -777,7 +873,7 @@
   "normas": "Código de Minería; Ley 20.420; Ley 20.515; Ley 21.549",
   "instituciones": "",
   "resumen": "Se revisaron los efectos de las leyes de patentes y la postura gremial de volver al artículo 142 original frente a la propuesta del gobierno.",
-  "id": "tem-0065"
+  "id": "tem-0073"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-003",
@@ -789,7 +885,7 @@
   "normas": "Norma lumínica (DS 1)",
   "instituciones": "",
   "resumen": "Se mencionó como parte de la agenda legislativa sin profundizar.",
-  "id": "tem-0066"
+  "id": "tem-0074"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-003",
@@ -801,7 +897,7 @@
   "normas": "Ley de Patrimonio Cultural; Ley de Reconstrucción",
   "instituciones": "",
   "resumen": "Se revisaron las normas de patrimonio del proyecto de reconstrucción y las indicaciones del Ejecutivo para agilizar excavaciones y aprobaciones.",
-  "id": "tem-0067"
+  "id": "tem-0075"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-003",
@@ -813,7 +909,7 @@
   "normas": "ENAMI (gobierno corporativo)",
   "instituciones": "ENAMI; Ministerio de Minería; Ministerio de Hacienda; Alta Dirección Pública; OCDE",
   "resumen": "Se informó la propuesta de eliminar la representación de SONAMI en el directorio de ENAMI y los argumentos gremiales para mantenerla.",
-  "id": "tem-0068"
+  "id": "tem-0076"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-003",
@@ -825,7 +921,7 @@
   "normas": "Ley de Reconstrucción",
   "instituciones": "Ministerio del Medio Ambiente",
   "resumen": "Se informó que el proyecto de reconstrucción da cinco años para dictar los reglamentos y se planteó evaluar impugnar declaraciones anteriores.",
-  "id": "tem-0069"
+  "id": "tem-0077"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-003",
@@ -837,7 +933,7 @@
   "normas": "",
   "instituciones": "",
   "resumen": "Se abordaron la cena, la cumbre y la política de cobro de entradas.",
-  "id": "tem-0070"
+  "id": "tem-0078"
  },
  {
   "codigo": "SONAMI-SSG-ACT-2026-005",
@@ -849,7 +945,7 @@
   "normas": "Reglamento Interno de Orden, Higiene y Seguridad",
   "instituciones": "Dirección del Trabajo",
   "resumen": "Se discutió formalizar el uso de IA y cámaras en los reglamentos internos de orden, higiene y seguridad, o en un anexo, para evitar conflictos con sindicatos o la inspección del trabajo.",
-  "id": "tem-0071"
+  "id": "tem-0079"
  },
  {
   "codigo": "SONAMI-SSG-ACT-2026-005",
@@ -861,7 +957,7 @@
   "normas": "Guía de plantas hidrometalúrgicas de cobre; Ley 21.770 (autorizaciones sectoriales); Reglamento de Seguridad Minera (DS 132)",
   "instituciones": "Sernageomin",
   "resumen": "La guía ordena los requisitos ya vigentes del Reglamento de Seguridad Minera, introduce una admisibilidad técnica con 5 días hábiles para subsanar y se aplica a proyectos sobre 5.000 t/mes.",
-  "id": "tem-0072"
+  "id": "tem-0080"
  },
  {
   "codigo": "SONAMI-SSG-ACT-2026-005",
@@ -873,7 +969,7 @@
   "normas": "DS 248; Guía de depósitos de relaves",
   "instituciones": "Sernageomin",
   "resumen": "La guía fija criterios mínimos de diseño y cálculo de distancias peligrosas bajo el DS 248, y quedó abierta la situación de los depósitos en interior mina y el instructivo de modificación mayor.",
-  "id": "tem-0073"
+  "id": "tem-0081"
  },
  {
   "codigo": "SONAMI-SSG-ACT-2026-005",
@@ -885,7 +981,7 @@
   "normas": "",
   "instituciones": "",
   "resumen": "Se eligieron presidente y vicepresidente del subcomité, ambos representantes de empresas socias.",
-  "id": "tem-0074"
+  "id": "tem-0082"
  },
  {
   "codigo": "SONAMI-SSG-ACT-2026-005",
@@ -897,7 +993,7 @@
   "normas": "",
   "instituciones": "Sernageomin",
   "resumen": "Se informaron dos fatalidades en el año, alzas en las tasas de accidentabilidad y frecuencia, una caída del empleo total de 7,7% y preocupación por la demora en tipificar accidentes fatales.",
-  "id": "tem-0075"
+  "id": "tem-0083"
  },
  {
   "codigo": "SONAMI-SSG-ACT-2026-005",
@@ -909,7 +1005,7 @@
   "normas": "",
   "instituciones": "Sernageomin",
   "resumen": "Se acordó planificar las sesiones con más antelación, hacer presencial la del 29 de julio e invitar nuevamente a Sernageomin.",
-  "id": "tem-0076"
+  "id": "tem-0084"
  },
  {
   "codigo": "SONAMI-SSU-ACT-2026-004",
@@ -921,7 +1017,7 @@
   "normas": "",
   "instituciones": "",
   "resumen": "El horario de la tarde dificulta la asistencia de quienes trabajan en faena o por turnos, y se acordó una encuesta para evaluarlo.",
-  "id": "tem-0077"
+  "id": "tem-0085"
  },
  {
   "codigo": "SONAMI-SSU-ACT-2026-004",
@@ -933,7 +1029,7 @@
   "normas": "Ley 21.600 (SBAP) y reglamentos; Norma lumínica (DS 1); Reglamento de compensaciones de biodiversidad",
   "instituciones": "SBAP",
   "resumen": "El grupo aborda el impacto lumínico sobre los volantones, las restricciones operacionales por nuevos sitios de nidificación, la imposibilidad de rescate o relocalización y las futuras compensaciones bajo la Ley SBAP.",
-  "id": "tem-0078"
+  "id": "tem-0086"
  },
  {
   "codigo": "SONAMI-SSU-ACT-2026-004",
@@ -945,7 +1041,7 @@
   "normas": "Ley 21.600 (SBAP) y reglamentos",
   "instituciones": "Comité de Clasificación de Especies; Consejo de Ministros para la Sustentabilidad; Oficina de Permisos Sectoriales e Inversión (Ministerio de Economía); SOFOFA; UICN",
   "resumen": "La propuesta definitiva de 32 taxa reclasificó a la chinchilla de cola corta a Vulnerable gracias a líneas de base mineras, y queda pendiente su formalización en el Consejo de Ministros, sin representación minera en el comité de clasificación.",
-  "id": "tem-0079"
+  "id": "tem-0087"
  },
  {
   "codigo": "SONAMI-SSU-ACT-2026-004",
@@ -957,7 +1053,7 @@
   "normas": "Ley 19.300 y su reforma; Ley 21.600 (SBAP) y reglamentos; Planes RECOGE; Reglamento de compensaciones de biodiversidad; Reglamento de ecosistemas amenazados; Reglamento de sitios prioritarios; Reglamento de áreas degradadas y restauración ecológica; Reglamento del Comité Científico Asesor; Reglamento del Registro Público de Sanciones",
   "instituciones": "SBAP; Ministerio del Medio Ambiente; Contraloría; CONAF; SERNAFOR; CPC",
   "resumen": "Hubo remociones en el SBAP, el traspaso de áreas protegidas se postergó a marzo de 2027, el Ministerio retiró 43 decretos de Contraloría y se priorizaron los reglamentos de ecosistemas amenazados, compensaciones, áreas degradadas, sitios prioritarios y RECOGE.",
-  "id": "tem-0080"
+  "id": "tem-0088"
  },
  {
   "codigo": "SONAMI-SSU-ACT-2026-004",
@@ -969,7 +1065,7 @@
   "normas": "Norma lumínica (DS 1)",
   "instituciones": "",
   "resumen": "La revisión está en etapa inicial y se acordó monitorearla para que no choque con la seguridad laboral ni obligue a un nuevo recambio de luminarias.",
-  "id": "tem-0081"
+  "id": "tem-0089"
  },
  {
   "codigo": "SONAMI-SSU-ACT-2026-004",
@@ -981,6 +1077,6 @@
   "normas": "Ley 21.600 (SBAP) y reglamentos; PAS 146",
   "instituciones": "SAG",
   "resumen": "Se propuso vincular la excepción de investigación científica del art. 43 de la Ley SBAP con el PAS 146, y se comentó que la nueva categoría de la chinchilla facilitaría permisos de rescate según las guías del SAG.",
-  "id": "tem-0082"
+  "id": "tem-0090"
  }
 ]

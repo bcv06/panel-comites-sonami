@@ -14,25 +14,25 @@
   "ultima": "2026-11-26"
  },
  {
+  "norma": "Ley 19.300 y su reforma",
+  "comites": "CAA, SSU",
+  "n_comites": 2,
+  "menciones": 8,
+  "ultima": "2026-12-10"
+ },
+ {
   "norma": "Ley de Reconstrucción",
   "comites": "CAA, CMM",
   "n_comites": 2,
-  "menciones": 7,
-  "ultima": "2026-11-26"
+  "menciones": 8,
+  "ultima": "2026-12-10"
  },
  {
   "norma": "Ley de Patrimonio Cultural",
   "comites": "CAA, CMM",
   "n_comites": 2,
-  "menciones": 6,
-  "ultima": "2026-11-26"
- },
- {
-  "norma": "Ley 19.300 y su reforma",
-  "comites": "CAA, SSU",
-  "n_comites": 2,
-  "menciones": 5,
-  "ultima": "2026-11-26"
+  "menciones": 7,
+  "ultima": "2026-12-10"
  },
  {
   "norma": "Ley 21.770 (autorizaciones sectoriales)",
@@ -40,6 +40,13 @@
   "n_comites": 2,
   "menciones": 4,
   "ultima": "2026-11-26"
+ },
+ {
+  "norma": "PAS 146",
+  "comites": "CAA, SSU",
+  "n_comites": 2,
+  "menciones": 2,
+  "ultima": "2026-12-10"
  },
  {
   "norma": "Reglamento de Seguridad Minera (DS 132)",
@@ -68,6 +75,13 @@
   "n_comites": 1,
   "menciones": 3,
   "ultima": "2026-09-14"
+ },
+ {
+  "norma": "Reglamento del SEIA (DS 40)",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 3,
+  "ultima": "2026-12-10"
  },
  {
   "norma": "Código de Aguas",
@@ -110,13 +124,6 @@
   "n_comites": 1,
   "menciones": 2,
   "ultima": "2026-09-24"
- },
- {
-  "norma": "Reglamento del SEIA (DS 40)",
-  "comites": "CAA",
-  "n_comites": 1,
-  "menciones": 2,
-  "ultima": "2026-09-14"
  },
  {
   "norma": "DS 248",
@@ -273,11 +280,18 @@
   "ultima": "2026-11-26"
  },
  {
-  "norma": "PAS 146",
-  "comites": "SSU",
+  "norma": "PAS 142",
+  "comites": "CAA",
   "n_comites": 1,
   "menciones": 1,
-  "ultima": "2026-09-24"
+  "ultima": "2026-12-10"
+ },
+ {
+  "norma": "PAS 151",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1,
+  "ultima": "2026-12-10"
  },
  {
   "norma": "Plan Nacional de Erradicación de la Silicosis",

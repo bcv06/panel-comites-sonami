@@ -80,12 +80,20 @@
   "id": "pre-0010"
  },
  {
+  "codigo": "SONAMI-CAA-ACT-2026-021",
+  "sigla": "CAA",
+  "fecha": "2026-12-10",
+  "titulo": "Actualización de guías y criterios de evaluación, participación ciudadana y modernización del SEIA",
+  "institucion": "SEA",
+  "id": "pre-0011"
+ },
+ {
   "codigo": "SONAMI-CMM-ACT-2026-003",
   "sigla": "CMM",
   "fecha": "2026-06-25",
   "titulo": "Estudio de Caracterización de la Mediana Minería, segunda versión",
   "institucion": "Plusmining",
-  "id": "pre-0011"
+  "id": "pre-0012"
  },
  {
   "codigo": "SONAMI-CMM-ACT-2026-003",
@@ -93,7 +101,7 @@
   "fecha": "2026-06-25",
   "titulo": "Actualización legislativa",
   "institucion": "SONAMI",
-  "id": "pre-0012"
+  "id": "pre-0013"
  },
  {
   "codigo": "SONAMI-SSG-ACT-2026-005",
@@ -101,7 +109,7 @@
   "fecha": "2026-07-03",
   "titulo": "Guía de presentación de proyectos de plantas hidrometalúrgicas de cobre en faenas mineras",
   "institucion": "Sernageomin",
-  "id": "pre-0013"
+  "id": "pre-0014"
  },
  {
   "codigo": "SONAMI-SSG-ACT-2026-005",
@@ -109,7 +117,7 @@
   "fecha": "2026-07-03",
   "titulo": "Guía para la elaboración y presentación de proyectos de depósitos de relaves",
   "institucion": "Sernageomin",
-  "id": "pre-0014"
+  "id": "pre-0015"
  },
  {
   "codigo": "SONAMI-SSG-ACT-2026-005",
@@ -117,7 +125,7 @@
   "fecha": "2026-07-03",
   "titulo": "Estadísticas de accidentabilidad y empleo, junio 2026",
   "institucion": "SONAMI",
-  "id": "pre-0015"
+  "id": "pre-0016"
  },
  {
   "codigo": "SONAMI-SSU-ACT-2026-004",
@@ -125,6 +133,6 @@
   "fecha": "2026-09-24",
   "titulo": "Presentación de la sesión (21° Proceso de Clasificación de Especies y novedades del SBAP)",
   "institucion": "Sin dato",
-  "id": "pre-0016"
+  "id": "pre-0017"
  }
 ]

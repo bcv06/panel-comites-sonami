@@ -94,7 +94,7 @@
   "estado": "Calificado favorablemente; abierto el plazo de reclamación PAC (30 días desde la notificación)",
   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/10/44620/01/2916825.pdf",
   "comites": "CAA, SSU",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "928fdc031721"
  },
  {
@@ -164,7 +164,7 @@
   "estado": "",
   "url": "https://www.sea.gob.cl/noticias/sea-entrega-recomendaciones-para-planificar-el-ingreso-de-declaraciones-de-impacto",
   "comites": "CAA, SSU",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "0cf00ac2b135"
  },
  {
@@ -219,7 +219,7 @@
   "plazo": "",
   "estado": "investigación en curso",
   "url": "https://portal.sma.gob.cl/index.php/sma-dicta-nuevas-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces-y-avanza-con-expediente-de-investigacion/",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "aeba72bd452f"
  },
@@ -247,7 +247,7 @@
   "plazo": "",
   "estado": "vigente",
   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/07/44618/01/2913413.pdf",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "ddb71ba9c157"
  },
@@ -276,7 +276,7 @@
   "estado": "vigente",
   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/04/44616/01/2913340.pdf",
   "comites": "CAA, SSU",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "52d6bfc671a5"
  },
  {
@@ -304,7 +304,7 @@
   "estado": "procedimiento sancionatorio abierto",
   "url": "https://portal.sma.gob.cl/index.php/sma-formula-cinco-cargos-contra-compania-minera-cerro-colorado-ltda-por-incumplimientos-ambientales-en-fase-de-cierre-en-la-region-de-tarapaca/",
   "comites": "CAA, CMM",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "8aa95b0a4fb6"
  },
  {
@@ -345,7 +345,7 @@
   "plazo": "",
   "estado": "procedimiento sancionatorio abierto",
   "url": "https://portal.sma.gob.cl/index.php/sma-formula-cinco-cargos-contra-compania-minera-cerro-colorado-ltda-por-incumplimientos-ambientales-en-fase-de-cierre-en-la-region-de-tarapaca/",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "8aa95b0a4fb6"
  },
@@ -401,7 +401,7 @@
   "plazo": "",
   "estado": "investigación en curso",
   "url": "https://portal.sma.gob.cl/index.php/sma-dicta-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces-y-cita-a-declarar-a-representantes-de-la-empresa/",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "92d6e89b8e56"
  },
@@ -416,7 +416,7 @@
   "estado": "PAC abierta",
   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/02/44614/01/2910314.pdf",
   "comites": "CAA, SSU",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "0a8cf9edc1fe"
  },
  {
@@ -472,7 +472,7 @@
   "estado": "DIA con observaciones del CMN",
   "url": "https://www.monumentos.gob.cl/sites/default/files/2026-12/20261202%20Acta%20Sesi%C3%B3%20Ord%20ENV%20F.pdf",
   "comites": "CAA, CMM",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "79830e1bb061"
  },
  {
@@ -486,7 +486,7 @@
   "estado": "Conforme",
   "url": "https://www.monumentos.gob.cl/sites/default/files/2026-12/20261202%20Acta%20Sesi%C3%B3%20Ord%20ENV%20F.pdf",
   "comites": "CAA, CMM",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "c7f62ab03ba6"
  },
  {
@@ -500,7 +500,7 @@
   "estado": "ICE conforme",
   "url": "https://www.monumentos.gob.cl/sites/default/files/2026-12/20261202%20Acta%20Sesi%C3%B3%20Ord%20ENV%20F.pdf",
   "comites": "CAA, CMM",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "d87e7da6fbdf"
  },
  {
@@ -514,7 +514,7 @@
   "estado": "Conforme con condiciones; reparación pendiente",
   "url": "https://www.monumentos.gob.cl/sites/default/files/2026-12/20261202%20Acta%20Sesi%C3%B3%20Ord%20ENV%20F.pdf",
   "comites": "CAA, CMM",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "99abae9a3ca8"
  },
  {
@@ -528,7 +528,7 @@
   "estado": "Con observaciones",
   "url": "https://www.monumentos.gob.cl/sites/default/files/2026-12/20261202%20Acta%20Sesi%C3%B3%20Ord%20ENV%20F.pdf",
   "comites": "CAA, CMM",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "01ecddfdc2f3"
  },
  {
@@ -542,7 +542,7 @@
   "estado": "Instrucción de protección",
   "url": "https://www.monumentos.gob.cl/sites/default/files/2026-12/20261202%20Acta%20Sesi%C3%B3%20Ord%20ENV%20F.pdf",
   "comites": "CAA, CMM",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "6dd16631796a"
  },
  {
@@ -556,7 +556,7 @@
   "estado": "Permiso otorgado",
   "url": "https://www.monumentos.gob.cl/sites/default/files/2026-12/20261202%20Acta%20Sesi%C3%B3%20Ord%20ENV%20F.pdf",
   "comites": "CAA, CMM",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "30fb29a0e38c"
  },
  {
@@ -583,7 +583,7 @@
   "plazo": "",
   "estado": "Sentencia definitiva; disidencia parcial del ministro Alfaro",
   "url": "https://1ta.cl/primer-tribunal-ambiental-condena-a-quiborax-a-reparar-dano-ambiental-en-el-salar-de-surire-y-ordena-cese-definitivo-de-actividad-minera-en-el-monumento-natural/",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "762dda9c8df2"
  },
@@ -611,7 +611,7 @@
   "plazo": "2026-12-01",
   "estado": "cerrada",
   "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=citacionesComision&tipo_consulta=2",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "5e443ca36a66"
  },
@@ -640,7 +640,7 @@
   "estado": "Conforme con observación formal (nuevo informe firmado)",
   "url": "https://www.monumentos.gob.cl/sites/default/files/2026-11/20261104%20Acta%20Sesi%C3%B3n%20EXT%20ENV%20F.pdf",
   "comites": "CAA, CMM",
-  "posterior_a_sesion": true,
+  "posterior_a_sesion": false,
   "radar_id": "eb0afe5b1f15"
  },
  {
@@ -737,7 +737,7 @@
   "plazo": "2026-11-27",
   "estado": "cerrada",
   "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=16553-12",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "f03219ba3e1f"
  },
@@ -835,7 +835,7 @@
   "plazo": "2026-11-23",
   "estado": "cerrada",
   "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=citacionesComision&tipo_consulta=2",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "e2d8b8d8a5dd"
  },
@@ -877,7 +877,7 @@
   "plazo": "",
   "estado": "Cargos formulados; PdC Talabre aprobado (procedimiento suspendido)",
   "url": "https://portal.sma.gob.cl/index.php/calama-sma-formula-cargos-contra-codelco-ministro-hales-por-incumplimientos-en-control-de-emisiones/",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "871bf3d7815f"
  },
@@ -933,7 +933,7 @@
   "plazo": "",
   "estado": "Segundo trámite constitucional, Cámara de Diputados",
   "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=16552-12",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "4f219eb0ee32"
  },
@@ -1059,7 +1059,7 @@
   "plazo": "",
   "estado": "RCA suspendida por 30 días (prorrogables)",
   "url": "https://tribunalambiental.cl/tribunal-suspendio-por-30-del-proyecto-prospeccion-minera-el-alto/",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "97f0d2c0d0dd"
  },
@@ -1087,7 +1087,7 @@
   "plazo": "2026-11-10",
   "estado": "cerrada",
   "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=citacionesComision&tipo_consulta=2",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "5d486329e97b"
  },
@@ -1101,7 +1101,7 @@
   "plazo": "",
   "estado": "Segundo trámite (Senado), segundo informe de comisión; urgencia simple",
   "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=16553-12",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "cd72955bea97"
  },
@@ -1171,7 +1171,7 @@
   "plazo": "",
   "estado": "Fiscalización en curso",
   "url": "https://portal.sma.gob.cl/index.php/sma-requiere-informacion-a-la-division-andina-de-codelco-e-inicia-fiscalizacion-en-terreno-tras-incidente-con-relaves-en-faena-minera/",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "d6b46a246807"
  },
@@ -1297,7 +1297,7 @@
   "plazo": "",
   "estado": "Publicados; formalizan nombramientos ya vigentes",
   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/04/44590/01/2894820.pdf",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "3ee0b3509dca"
  },
@@ -1311,7 +1311,7 @@
   "plazo": "",
   "estado": "Presentado",
   "url": "https://sbap.gob.cl/sala-de-prensa/noticias-y-comunicados/detalle/2026/11/04/sbap-presenta-el-listado-%C3%BAnico-de-especies--herramienta-que--integra-informaci%C3%B3n-de-las-principales-bases-de-datos-de-especies-del-pa%C3%ADs",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "421f3ca00b7d"
  },
@@ -1339,7 +1339,7 @@
   "plazo": "",
   "estado": "Reclamación rechazada; RCA se mantiene",
   "url": "https://1ta.cl/primer-tribunal-ambiental-resuelve-reclamacion-interpuesta-por-junta-de-vecinos-el-molle-contra-proyecto-minero-arqueros/",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "89be72939f7b"
  },
@@ -1381,7 +1381,7 @@
   "plazo": "",
   "estado": "En estudio; medidas para mejor resolver",
   "url": "https://1ta.cl/primer-tribunal-ambiental-escucha-alegatos-en-reclamaciones-de-sindicatos-contra-la-aprobacion-de-modificaciones-operacionales-de-la-minera-escondida/",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "1b5a2efd6e6a"
  },
@@ -1451,7 +1451,7 @@
   "plazo": "",
   "estado": "Listado publicado",
   "url": "https://mma.gob.cl/ministerio-del-medio-ambiente-publica-listado-de-establecimientos-obligados-a-reportar-sus-emisiones/",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "afaee4b365c0"
  },
@@ -1605,7 +1605,7 @@
   "plazo": "",
   "estado": "Oficio enviado",
   "url": "https://www.camara.cl/verDoc.aspx?prmID=283669&prmTipo=DOCUMENTOOFICIOCOMISION",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "18f70d3616e7"
  },
@@ -1689,7 +1689,7 @@
   "plazo": "",
   "estado": "Evaluación reanudada; ICSARA Complementario pendiente",
   "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/21/44579/01/2887526.pdf",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "7e419f869e3b"
  },
@@ -1801,7 +1801,7 @@
   "plazo": "2026-10-26",
   "estado": "cerrada",
   "url": "https://www.camara.cl/legislacion/comisiones/resultado_detalle.aspx?prmId=4909&prmIdSesion=82317",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "7d7e7103d4b8"
  },
@@ -1899,7 +1899,7 @@
   "plazo": "",
   "estado": "",
   "url": "https://portal.sma.gob.cl/index.php/sma-extiende-advertencia-a-267-unidades-fiscalizables-mineras-para-reforzar-medidas-preventivas-ante-el-desierto-florido/",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "bd572cd977e5"
  },
@@ -2011,7 +2011,7 @@
   "plazo": "2026-11-02",
   "estado": "cerrada",
   "url": "https://mma.gob.cl/ministerio-del-medio-ambiente-constituyo-el-consejo-nacional-para-la-sustentabilidad-y-el-cambio-climatico-2026-2028/",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "6d9a154e1235"
  },
@@ -2179,7 +2179,7 @@
   "plazo": "",
   "estado": "",
   "url": "https://www.camara.cl/legislacion/comisiones/resultados.aspx?prmID=1719",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "a743f123d14f"
  },
@@ -2221,7 +2221,7 @@
   "plazo": "",
   "estado": "",
   "url": "https://www.senado.cl/actividad-legislativa/comisiones/193/23049",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "b14c2c6efd2c"
  },
@@ -2529,7 +2529,7 @@
   "plazo": "",
   "estado": "",
   "url": "https://www.senado.cl/actividad-legislativa/comisiones/193/22956",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "4327dcac4606"
  },
@@ -2753,7 +2753,7 @@
   "plazo": "",
   "estado": "",
   "url": "https://www.camara.cl/verDoc.aspx?prmTipo=DOCUMENTOOFICIOCOMISION&prmID=278090",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "5ea620b9cc3f"
  },
@@ -2865,7 +2865,7 @@
   "plazo": "",
   "estado": "",
   "url": "https://www.senado.cl/actividad-legislativa/comisiones/193/22860",
-  "comites": "",
+  "comites": "CAA",
   "posterior_a_sesion": false,
   "radar_id": "a44b3f12f684"
  },

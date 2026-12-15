@@ -3,7 +3,7 @@
   "institucion": "Ministerio del Medio Ambiente",
   "comites": "CAA, CMM, SSU",
   "n_comites": 3,
-  "menciones": 7
+  "menciones": 8
  },
  {
   "institucion": "Sernageomin",
@@ -51,7 +51,13 @@
   "institucion": "SEA",
   "comites": "CAA",
   "n_comites": 1,
-  "menciones": 6
+  "menciones": 14
+ },
+ {
+  "institucion": "OAC",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 4
  },
  {
   "institucion": "DGA",
@@ -60,7 +66,7 @@
   "menciones": 3
  },
  {
-  "institucion": "OAC",
+  "institucion": "Consejo de Monumentos Nacionales",
   "comites": "CAA",
   "n_comites": 1,
   "menciones": 3
@@ -79,12 +85,6 @@
  },
  {
   "institucion": "División de Planes y Normas",
-  "comites": "CAA",
-  "n_comites": 1,
-  "menciones": 2
- },
- {
-  "institucion": "Consejo de Monumentos Nacionales",
   "comites": "CAA",
   "n_comites": 1,
   "menciones": 2
@@ -127,6 +127,30 @@
  },
  {
   "institucion": "Tribunales Ambientales",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "Ministerio de Transportes y Telecomunicaciones",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "Corte Suprema",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "SMA",
+  "comites": "CAA",
+  "n_comites": 1,
+  "menciones": 1
+ },
+ {
+  "institucion": "Ministerio de las Culturas",
   "comites": "CAA",
   "n_comites": 1,
   "menciones": 1

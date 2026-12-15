@@ -2,8 +2,8 @@
  {
   "empresa": "SONAMI",
   "sigla": "CAA",
-  "sesiones": 5,
-  "asistencias": 30
+  "sesiones": 6,
+  "asistencias": 34
  },
  {
   "empresa": "Sin dato",
@@ -30,6 +30,12 @@
   "asistencias": 4
  },
  {
+  "empresa": "Cemin",
+  "sigla": "CAA",
+  "sesiones": 4,
+  "asistencias": 4
+ },
+ {
   "empresa": "EY",
   "sigla": "CMM",
   "sesiones": 2,
@@ -48,21 +54,27 @@
   "asistencias": 3
  },
  {
-  "empresa": "Cemin",
-  "sigla": "CAA",
-  "sesiones": 3,
-  "asistencias": 3
- },
- {
   "empresa": "Compañía Minera (nombre truncado)",
   "sigla": "CAA",
   "sesiones": 1,
   "asistencias": 3
  },
  {
+  "empresa": "Newmont",
+  "sigla": "CAA",
+  "sesiones": 3,
+  "asistencias": 3
+ },
+ {
   "empresa": "Puga Ortiz Abogados",
   "sigla": "CAA",
   "sesiones": 1,
+  "asistencias": 3
+ },
+ {
+  "empresa": "Rio Tinto",
+  "sigla": "CAA",
+  "sesiones": 2,
   "asistencias": 3
  },
  {
@@ -96,6 +108,18 @@
   "asistencias": 2
  },
  {
+  "empresa": "La Patagua",
+  "sigla": "CAA",
+  "sesiones": 2,
+  "asistencias": 2
+ },
+ {
+  "empresa": "Lundin Mining",
+  "sigla": "CAA",
+  "sesiones": 2,
+  "asistencias": 2
+ },
+ {
   "empresa": "Minera Carola",
   "sigla": "CAA",
   "sesiones": 2,
@@ -120,20 +144,8 @@
   "asistencias": 2
  },
  {
-  "empresa": "Newmont",
-  "sigla": "CAA",
-  "sesiones": 2,
-  "asistencias": 2
- },
- {
   "empresa": "Puga & Ortiz",
   "sigla": "SSG",
-  "sesiones": 1,
-  "asistencias": 2
- },
- {
-  "empresa": "Rio Tinto",
-  "sigla": "CAA",
   "sesiones": 1,
   "asistencias": 2
  },
@@ -145,8 +157,20 @@
  },
  {
   "empresa": "SCM Carola",
+  "sigla": "CAA",
+  "sesiones": 2,
+  "asistencias": 2
+ },
+ {
+  "empresa": "SCM Carola",
   "sigla": "CMM",
   "sesiones": 2,
+  "asistencias": 2
+ },
+ {
+  "empresa": "SEA",
+  "sigla": "CAA",
+  "sesiones": 1,
   "asistencias": 2
  },
  {
@@ -306,18 +330,6 @@
   "asistencias": 1
  },
  {
-  "empresa": "La Patagua",
-  "sigla": "CAA",
-  "sesiones": 1,
-  "asistencias": 1
- },
- {
-  "empresa": "Lundin Mining",
-  "sigla": "CAA",
-  "sesiones": 1,
-  "asistencias": 1
- },
- {
   "empresa": "MVC",
   "sigla": "CAA",
   "sesiones": 1,
@@ -379,12 +391,6 @@
  },
  {
   "empresa": "Richinto",
-  "sigla": "CAA",
-  "sesiones": 1,
-  "asistencias": 1
- },
- {
-  "empresa": "SCM Carola",
   "sigla": "CAA",
   "sesiones": 1,
   "asistencias": 1
